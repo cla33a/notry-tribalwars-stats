@@ -332,7 +332,7 @@ document.getElementById("rankClear").onclick=()=>{document.getElementById("rankS
  
 let importedRounds=[];
 let selectedMarket="US";
-const rankTable=document.querySelector(".ranking-table tbody");
+const rankTable=document.querySelector("#ranking .ranking-table tbody");
 function drawImported(){
  const q=document.getElementById("rankSearch").value.toLowerCase();
  const chosen=document.getElementById("rankRound").value;
@@ -357,7 +357,7 @@ function marketChanged(){
 [...rankCountries.children].forEach((b,i)=>{b.classList.toggle("active",communities[i].code==="US");b.addEventListener("click",()=>{selectedMarket=communities[i].code;marketChanged();});});
 for(const id of ["rankYear","rankRound","rankSearch"])document.getElementById(id).addEventListener(id==="rankSearch"?"input":"change",drawImported);
 document.getElementById("rankClear").addEventListener("click",drawImported);
-fetch("./player-results.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(d=>{importedRounds=d.rounds;marketChanged();drawArchive();populateProfiles();drawTribes();}).catch(()=>{rankTable.rows[0].cells[0].textContent="Unable to load imported results.";});
+fetch("./player-results.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(d=>{importedRounds=d.rounds;marketChanged();drawArchive();populateProfiles();drawTribes();}).catch(()=>{rankTable.replaceChildren();const td=rankTable.insertRow().insertCell();td.colSpan=5;td.textContent="Unable to load imported results.";});
 var globalRows=[];
 function drawGlobal(){
  refreshCommunityTimers();
