@@ -1,4 +1,6 @@
-import json, re, urllib.request
+import json, re, urllib.request, time
+from urllib.parse import urljoin, urlsplit
+from datetime import datetime, timezone
 from pathlib import Path
 from bs4 import BeautifulSoup
 
@@ -20,12 +22,57 @@ def parse(html):
         raise ValueError("Empty ranking")
     return players
 
-# Refresh only known rounds; never guess completion dates or round IDs.
-for r in data["rounds"]:
+DOMAINS = dict(RO="triburile.ro", US="tribalwars.us", UK="tribalwars.co.uk", DE="die-staemme.de", PL="plemiona.pl", BR="tribalwars.com.br", FR="guerretribale.fr", NL="tribalwars.nl", PT="tribalwars.com.pt", ES="guerrastribales.es", CZ="divokekmeny.cz", INT="tribalwars.net")
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent":"NoTry public ranking tracker"})
+    with urllib.request.urlopen(req, timeout=20) as response:
+        return response.read()
+def all_players(url):
+    pending, visited, players = [url], set(), {}
+    while pending:
+        page = pending.pop(0)
+        if page in visited:
+            continue
+        if len(visited) >= 500:
+            raise ValueError("Pagination safety limit")
+        visited.add(page)
+        html = fetch(page)
+        for p in parse(html):
+            players[p["player"]] = p
+        soup = BeautifulSoup(html, "html.parser")
+        for a in soup.select("a[href]"):
+            target = urljoin(page, a["href"])
+            u, base = urlsplit(target), urlsplit(url)
+            if u.netloc == base.netloc and u.path.rstrip("/") == base.path.rstrip("/") and u.query and target not in visited and target not in pending:
+                pending.append(target)
+        time.sleep(0.5)
+    return sorted(players.values(), key=lambda p:p["rank"])
+
+known = {(r["community"], str(r["round"])):r for r in data["rounds"]}
+schedule = Path("global-schedule.json")
+if schedule.exists():
+    for item in json.loads(schedule.read_text()):
+        market = str(item.get("country","")).upper()
+        market = {"NET":"INT","EN":"INT","GB":"UK"}.get(market,market)
+        rid = str(item.get("round",""))
+        if market not in DOMAINS or not rid.isdigit():
+            continue
+        try:
+            end = datetime.fromisoformat(item["end_date"].replace("Z","+00:00"))
+            if end > datetime.now(timezone.utc):
+                continue
+        except (ValueError, KeyError, TypeError):
+            continue
+        key = (market,rid)
+        r = known.setdefault(key,dict(community=market,round=rid,name=item.get("round_name",""),players=[]))
+        r.update(year=end.year,source=f"https://www.{DOMAINS[market]}/page/speed/round/{rid}/ranking/player")
+for key,r in known.items():
     try:
-        req = urllib.request.Request(r["source"], headers={"User-Agent":"NoTry public ranking tracker"})
-        with urllib.request.urlopen(req, timeout=20) as response:
-            r["players"] = parse(response.read())
+        fresh = all_players(r["source"])
+        if len(fresh) < len(r.get("players",[])):
+            raise ValueError("Ranking smaller than cached data")
+        r["players"] = fresh
+        print("Imported",key,len(fresh))
     except Exception as exc:
-        print("Retaining cached round", r["round"], str(exc))
-path.write_text(json.dumps(data, ensure_ascii=False, indent=2)+"\n")
+        print("Retaining cached round",key,str(exc))
+    path.write_text(json.dumps({"rounds":[x for x in known.values() if x.get("players")]},ensure_ascii=False,indent=2)+"\n")
