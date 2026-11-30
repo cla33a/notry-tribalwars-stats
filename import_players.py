@@ -66,12 +66,31 @@ if schedule.exists():
         key = (market,rid)
         r = known.setdefault(key,dict(community=market,round=rid,name=item.get("round_name",""),players=[]))
         r.update(year=end.year,source=f"https://www.{DOMAINS[market]}/page/speed/round/{rid}/ranking/player")
+# Persist official schedule IDs, including rounds not yet completed.
+queue_path = Path("round-queue.json")
+queue = json.loads(queue_path.read_text()) if queue_path.exists() else {}
+official = Path("rounds.json")
+if official.exists():
+    for source in json.loads(official.read_text()).get("sources",{}).values():
+        if source.get("error"):
+            continue
+        for item in source.get("rounds",[]):
+            market, rid = item.get("community"), str(item.get("id",""))
+            if market not in DOMAINS or not rid.isdigit():
+                continue
+            qkey = market+":"+rid
+            queue[qkey] = dict(community=market,round=rid,name=item.get("name",""),year=None,source=f"https://www.{DOMAINS[market]}/page/speed/round/{rid}/ranking/player",players=[])
+queue_path.write_text(json.dumps(queue,ensure_ascii=False,indent=2)+"\n")
+# Probe public rankings without assuming that an available ranking is final.
+for item in queue.values():
+    known.setdefault((item["community"],item["round"]),item)
 for key,r in known.items():
     try:
         fresh = all_players(r["source"])
         if len(fresh) < len(r.get("players",[])):
             raise ValueError("Ranking smaller than cached data")
         r["players"] = fresh
+        r["completionVerified"] = False
         print("Imported",key,len(fresh))
     except Exception as exc:
         print("Retaining cached round",key,str(exc))
