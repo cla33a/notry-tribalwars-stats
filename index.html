@@ -93,6 +93,7 @@ footer{
  .logo{font-size:29px}
  .stats{grid-template-columns:1fr}
 }
+.ranking-panel{background:linear-gradient(120deg,#1b1e26,#302719)}.podium{display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:end;gap:10px;text-align:center;margin:25px 0}.podium div{border:1px solid #82704e;background:#222630;border-radius:12px;padding:15px 5px}.podium div:nth-child(2){padding-top:38px;border-color:#d6ad58}.podium span{font-size:36px}.ranking-table{width:100%;border-collapse:collapse;min-width:450px}.ranking-table th,.ranking-table td{padding:14px;text-align:left;border-bottom:1px solid #514b3c}.ranking-table th{color:#d6ad58}
 </style>
 </head>
 
@@ -106,6 +107,7 @@ footer{
 
 <nav>
  <button class="active" data-section="rounds">Speed Rounds</button>
+ <button data-section="ranking">Player Ranking</button>
  <button data-section="communities">Communities</button>
  <button data-section="about">About</button>
 </nav>
@@ -163,6 +165,16 @@ footer{
  <div class="grid" id="communityList"></div>
 </section>
 
+<section id="ranking" class="hidden">
+<div class="grid"><div class="stat"><span>LATEST WINNER</span><strong>—</strong></div><div class="stat"><span>WEEKLY TOP PLAYER</span><strong>—</strong></div></div>
+<div class="panel ranking-panel">
+<span class="badge">HALL OF CHAMPIONS</span><h2>Speed Rankings</h2>
+<div id="rankCountries" class="filters"></div>
+<h3 style="text-align:center;color:#d6ad58">PLAYER OF THE YEAR</h3>
+<div class="podium"><div><span>🥈</span><h3>2nd</h3><p>—</p></div><div><span>🏆</span><h3>1st</h3><p>—</p></div><div><span>🥉</span><h3>3rd</h3><p>—</p></div></div>
+<div class="filters"><select id="rankYear" aria-label="Year"></select><select id="rankRound" aria-label="Round"><option>All rounds</option></select><select id="rankType" aria-label="Type"><option>All types</option></select><select id="rankCriterion" aria-label="Criterion"><option>All criteria</option></select><input id="rankSearch" placeholder="Search player..." aria-label="Search player"><button id="rankClear">Clear filters</button></div>
+<div style="overflow:auto"><table class="ranking-table"><thead><tr><th>Rank</th><th>Player</th><th>Rounds</th><th>Wins</th><th>Points</th></tr></thead><tbody><tr><td colspan="5">Player results source not connected yet. No verified rankings available.</td></tr></tbody></table></div>
+</div></section>
 <section id="communities" class="hidden">
  <h2>All Communities</h2>
  <div class="panel">
@@ -307,6 +319,11 @@ async function loadRounds(){
 search.addEventListener("input",renderRounds);
 country.addEventListener("change",renderRounds);
 loadRounds();setInterval(loadRounds,900000);
+const rankCountries=document.getElementById("rankCountries");
+for(const c of communities){const b=document.createElement("button");b.textContent=c.flag+" "+c.name;b.onclick=()=>{rankCountries.querySelectorAll("button").forEach(x=>x.classList.remove("active"));b.classList.add("active");};rankCountries.append(b);}
+rankCountries.firstElementChild.classList.add("active");
+const rankYear=document.getElementById("rankYear");rankYear.add(new Option(new Date().getFullYear()+" · current year",new Date().getFullYear()));
+document.getElementById("rankClear").onclick=()=>{document.getElementById("rankSearch").value="";for(const id of ["rankYear","rankRound","rankType","rankCriterion"])document.getElementById(id).selectedIndex=0;};
 </script>
 
 </body>
