@@ -179,7 +179,7 @@ footer{
 <div class="filters"><select id="rankYear" aria-label="Year"></select><select id="rankRound" aria-label="Round"><option>All rounds</option></select><select id="rankType" aria-label="Type"><option>All types</option></select><select id="rankCriterion" aria-label="Criterion"><option>All criteria</option></select><input id="rankSearch" placeholder="Search player..." aria-label="Search player"><button id="rankClear">Clear filters</button></div>
 <div style="overflow:auto"><table class="ranking-table"><thead><tr><th>Rank</th><th>Player</th><th>Rounds</th><th>Wins</th><th>Points</th></tr></thead><tbody><tr><td colspan="5">Player results source not connected yet. No verified rankings available.</td></tr></tbody></table></div>
 </div></section>
-<section id="tribes" class="hidden"><h2>Tribe Ranking</h2><div class="panel"><p class="status">Unofficial ranking based on the sum of members' NoTry points in imported rounds, not official tribe results.</p><div class="filters"><select id="tribeMarket" aria-label="Community"></select><input id="tribeSearch" placeholder="Search tribe"></div><div style="overflow:auto"><table class="ranking-table"><thead><tr><th>Rank</th><th>Community</th><th>Tribe</th><th>Players</th><th>Rounds</th><th>Player wins</th><th>NoTry points</th></tr></thead><tbody id="tribeRows"></tbody></table></div></div></section>
+<section id="tribes" class="hidden"><h2>Tribe Ranking</h2><div class="panel"><p class="status">Unofficial ranking based on the sum of members' NoTry points in imported rounds, not official tribe results.</p><div class="filters"><select id="tribeMarket" aria-label="Community"></select><input id="tribeSearch" placeholder="Search tribe"></div><div style="overflow:auto"><table class="ranking-table"><thead><tr><th>Rank</th><th>Community</th><th>Tribe</th><th>Players</th><th>Rounds</th><th>Player wins</th><th>NoTry points</th></tr></thead><tbody id="tribeRows"></tbody></table></div><h3>Official tribe results</h3><p id="officialTribeStatus">Loading official results…</p><div style="overflow:auto"><table class="ranking-table"><thead><tr><th>Market</th><th>Round</th><th>Rank</th><th>Tribe</th><th>Other official fields</th></tr></thead><tbody id="officialTribeRows"></tbody></table></div></div></section>
 <section id="profiles" class="hidden"><h2>Player Profiles</h2><div class="panel"><div class="filters"><input id="profileSearch" placeholder="Search player"><select id="profilePlayer" aria-label="Player"></select></div><div id="profileStats" class="stats"></div><p class="status">Based on imported results only. Round completion may be unverified.</p><div style="overflow:auto"><table class="ranking-table"><thead><tr><th>Round</th><th>Rank</th><th>Tribe</th><th>Game points</th><th>NoTry points</th></tr></thead><tbody id="profileHistory"></tbody></table></div></div></section>
 <section id="archive" class="hidden"><h2>Round Archive</h2><div class="panel"><p class="status">Imported player results; completion dates may be unverified.</p><div class="filters"><input id="archiveSearch" placeholder="Search round or community"></div><div id="archiveList"></div></div></section>
 <section id="communities" class="hidden">
@@ -358,7 +358,7 @@ function marketChanged(){
 for(const id of ["rankYear","rankRound","rankSearch"])document.getElementById(id).addEventListener(id==="rankSearch"?"input":"change",drawImported);
 document.getElementById("rankClear").addEventListener("click",drawImported);
 fetch("./player-results.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(d=>{importedRounds=d.rounds;marketChanged();drawArchive();populateProfiles();drawTribes();}).catch(()=>{rankTable.replaceChildren();const td=rankTable.insertRow().insertCell();td.colSpan=5;td.textContent="Unable to load imported results.";});
-var globalRows=[];
+var globalRows=[];var officialTimerRows=[];
 function drawGlobal(){
  refreshCommunityTimers();
  const target=document.getElementById("globalRows");target.replaceChildren();
@@ -373,8 +373,9 @@ function drawGlobal(){
  if(!target.rows.length){const td=target.insertRow().insertCell();td.colSpan=8;td.textContent="No schedule records for this filter.";}
 }
 async function loadGlobal(){
+ try{const response=await fetch("./rounds.json",{cache:"no-store"});if(response.ok){const data=await response.json();officialTimerRows=Object.values(data.sources||{}).filter(x=>!x.error).flatMap(x=>x.rounds||[]);}}catch(e){}
  try{const res=await fetch("./global-schedule.json",{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);globalRows=await res.json();document.getElementById("globalStatus").textContent=globalRows.length+" cached schedule records · Source: TWSpeeds · Status estimated from scheduled dates";drawGlobal();}
- catch(e){document.getElementById("globalStatus").textContent="Global schedule not synchronized yet.";drawGlobal();}
+ catch(e){document.getElementById("globalStatus").textContent="TWSpeeds unavailable; official server times shown on community cards when available.";drawGlobal();}
 }
 search.addEventListener("input",drawGlobal);country.addEventListener("change",drawGlobal);document.getElementById("globalState").addEventListener("change",drawGlobal);loadGlobal();setInterval(loadGlobal,900000);setInterval(drawGlobal,60000);
 function drawArchive(){
@@ -399,7 +400,7 @@ function refreshCommunityTimers(){
  const rows=(globalRows||[]).filter(r=>({NET:"INT",EN:"INT"}[r.country]||r.country)===el.dataset.market).map(r=>({...r,start:Date.parse(r.start_date),end:Date.parse(r.end_date)})).filter(r=>Number.isFinite(r.start)&&Number.isFinite(r.end)&&r.end>now).sort((a,b)=>a.start-b.start);
  const active=rows.filter(r=>r.start<=now).sort((a,b)=>a.end-b.end);
  const r=active[0]||rows[0];el.replaceChildren();
- if(!r){el.textContent="No scheduled round available";continue;}
+ if(!r){const fallback=(officialTimerRows||[]).filter(x=>x.community===el.dataset.market);const item=fallback.find(x=>x.status==="active")||fallback.find(x=>x.status==="upcoming");el.textContent=item?(item.status==="active"?"Scheduled end: "+item.end:"Scheduled start: "+item.start)+" · "+item.name+" (server time; countdown unavailable)":"No scheduled round available";continue;}
  const label=document.createElement("small");label.textContent=active.length?"ROUND ENDS IN":"NEXT ROUND STARTS IN";
  const timer=document.createElement("strong");const seconds=Math.max(0,Math.ceil(((active.length?r.end:r.start)-now)/1000));timer.textContent=[Math.floor(seconds/86400)+"d",String(Math.floor(seconds/3600)%24).padStart(2,"0"),String(Math.floor(seconds/60)%60).padStart(2,"0"),String(seconds%60).padStart(2,"0")].join(" : ");
  const name=document.createElement("small");name.textContent=r.round_name;el.append(label,timer,name);
@@ -441,6 +442,10 @@ function drawTribes(){
  if(!body.rows.length){const td=body.insertRow().insertCell();td.colSpan=7;td.textContent="No imported tribe data for this filter.";}
 }
 tribeMarket.addEventListener("change",drawTribes);document.getElementById("tribeSearch").addEventListener("input",drawTribes);document.querySelector('[data-section="tribes"]').addEventListener("click",drawTribes);
+let officialTribes=[];
+function drawOfficialTribes(){const body=document.getElementById("officialTribeRows");body.replaceChildren();const q=document.getElementById("tribeSearch").value.toLowerCase();for(const r of officialTribes){if(tribeMarket.value!=="all"&&r.community!==tribeMarket.value)continue;for(const t of r.tribes){if(!t.name.toLowerCase().includes(q))continue;const tr=body.insertRow();for(const v of [r.community,r.round,t.rank,t.name,t.fields.join(" · ")])tr.insertCell().textContent=v;}}}
+tribeMarket.addEventListener("change",drawOfficialTribes);document.getElementById("tribeSearch").addEventListener("input",drawOfficialTribes);
+fetch("./tribe-results.json").then(r=>{if(!r.ok)throw Error();return r.json();}).then(d=>{officialTribes=d.rounds;document.getElementById("officialTribeStatus").textContent=officialTribes.length+" imported rounds; completion unverified.";drawOfficialTribes();}).catch(()=>{document.getElementById("officialTribeStatus").textContent="Official tribe results not synchronized yet.";});
 </script>
 
 </body>
