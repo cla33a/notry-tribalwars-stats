@@ -368,14 +368,29 @@ function drawGlobal(){
  const status=now>=r.end?"finished":now>=r.start?"active":"upcoming";
  if((state!=="all"&&state!==status)||(country.value!=="all"&&country.value!==r.market)||!(r.round_name+" "+r.market).toLowerCase().includes(q))continue;
  const tr=target.insertRow();const progress=Math.max(0,Math.min(100,Math.floor(100*(now-r.start)/Math.max(1,r.end-r.start))));
- for(const v of [r.market,r.round_name,status==="active"?progress+"%":status,new Date(r.start).toLocaleString(),new Date(r.end).toLocaleString(),r.speed,r.speed_units,r.player_limit===-1?"No limit":r.player_limit])tr.insertCell().textContent=v;
+ for(const v of [r.market,r.round_name,(r.estimated?"~ ":"")+(status==="active"?progress+"%":status),new Date(r.start).toLocaleString(),new Date(r.end).toLocaleString(),r.speed,r.speed_units,r.player_limit===-1?"No limit":r.player_limit])tr.insertCell().textContent=v;
  }
  if(!target.rows.length){const td=target.insertRow().insertCell();td.colSpan=8;td.textContent="No schedule records for this filter.";}
 }
+function officialDate(raw,market,reference){
+ const zones={RO:"Europe/Bucharest",US:"America/New_York",UK:"Europe/London",DE:"Europe/Berlin",PL:"Europe/Warsaw",BR:"America/Sao_Paulo",FR:"Europe/Paris",NL:"Europe/Amsterdam",PT:"Europe/Lisbon",ES:"Europe/Madrid",CZ:"Europe/Prague",INT:"Europe/London"};
+ const zone=zones[market];if(!zone)return NaN;
+ const months={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12,dez:12,dic:12,lis:11,pro:12};
+ const t=raw.toLowerCase().trim();let m=t.match(/^(\d{1,2})\.(\d{1,2})\.(?:(\d{2,4})\s+|\s*)(\d{1,2}):(\d{2})$/);let day,month,year,hour,minute;
+ if(m){day=+m[1];month=+m[2];year=m[3]?+m[3]:null;hour=+m[4];minute=+m[5];if(year&&year<100)year+=2000;}
+ else{m=t.match(/^([a-z]+)\.?\s+(\d{1,2}),?\s+(\d{1,2}):(\d{2})$/);if(!m)return NaN;month=months[m[1]];day=+m[2];hour=+m[3];minute=+m[4];}
+ if(!month)return NaN;
+ const ref=new Date(reference);if(!year){year=ref.getUTCFullYear();if(month===1&&ref.getUTCMonth()===11)year++;if(month===12&&ref.getUTCMonth()===0)year--;}
+ const wall=Date.UTC(year,month-1,day,hour,minute);let guess=wall;
+ const fmt=new Intl.DateTimeFormat("en-GB",{timeZone:zone,year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric",hourCycle:"h23"});
+ for(let i=0;i<3;i++){const p=Object.fromEntries(fmt.formatToParts(new Date(guess)).map(x=>[x.type,x.value]));guess+=wall-Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute);}
+ return guess;
+}
+function officialSchedule(){return (officialTimerRows||[]).map(r=>{const start=officialDate(r.start,r.community,r.reference),end=officialDate(r.end,r.community,r.reference);return Number.isFinite(start)&&Number.isFinite(end)&&end>start?{country:r.community,round:r.id,round_name:r.name,start_date:new Date(start).toISOString(),end_date:new Date(end).toISOString(),speed:"—",speed_units:"—",player_limit:"—",estimated:true}:null;}).filter(Boolean);}
 async function loadGlobal(){
- try{const response=await fetch("./rounds.json",{cache:"no-store"});if(response.ok){const data=await response.json();officialTimerRows=Object.values(data.sources||{}).filter(x=>!x.error).flatMap(x=>x.rounds||[]);}}catch(e){}
- try{const res=await fetch("./global-schedule.json",{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);globalRows=await res.json();document.getElementById("globalStatus").textContent=globalRows.length+" cached schedule records · Source: TWSpeeds · Status estimated from scheduled dates";drawGlobal();}
- catch(e){document.getElementById("globalStatus").textContent="TWSpeeds unavailable; official server times shown on community cards when available.";drawGlobal();}
+ try{const response=await fetch("./rounds.json",{cache:"no-store"});if(response.ok){const data=await response.json();officialTimerRows=Object.values(data.sources||{}).filter(x=>!x.error).flatMap(x=>(x.rounds||[]).map(r=>({...r,reference:x.checked||data.updated})));}}catch(e){}
+ try{const res=await fetch("./global-schedule.json",{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);globalRows=await res.json();const keys=new Set(globalRows.map(r=>({NET:"INT",EN:"INT"}[r.country]||r.country)+":"+r.round));globalRows.push(...officialSchedule().filter(r=>!keys.has(r.country+":"+r.round)));document.getElementById("globalStatus").textContent=globalRows.length+" cached schedule records · Source: TWSpeeds · Status estimated from scheduled dates";drawGlobal();}
+ catch(e){globalRows=officialSchedule();document.getElementById("globalStatus").textContent="Official schedule fallback · time zones estimated, not verified";drawGlobal();}
 }
 search.addEventListener("input",drawGlobal);country.addEventListener("change",drawGlobal);document.getElementById("globalState").addEventListener("change",drawGlobal);loadGlobal();setInterval(loadGlobal,900000);setInterval(drawGlobal,60000);
 function drawArchive(){
@@ -401,7 +416,7 @@ function refreshCommunityTimers(){
  const active=rows.filter(r=>r.start<=now).sort((a,b)=>a.end-b.end);
  const r=active[0]||rows[0];el.replaceChildren();
  if(!r){const fallback=(officialTimerRows||[]).filter(x=>x.community===el.dataset.market);const item=fallback.find(x=>x.status==="active")||fallback.find(x=>x.status==="upcoming");el.textContent=item?(item.status==="active"?"Scheduled end: "+item.end:"Scheduled start: "+item.start)+" · "+item.name+" (server time; countdown unavailable)":"No scheduled round available";continue;}
- const label=document.createElement("small");label.textContent=active.length?"ROUND ENDS IN":"NEXT ROUND STARTS IN";
+ const label=document.createElement("small");label.textContent=(r.estimated?"ESTIMATED · ":"")+(active.length?"ROUND ENDS IN":"NEXT ROUND STARTS IN");
  const timer=document.createElement("strong");const seconds=Math.max(0,Math.ceil(((active.length?r.end:r.start)-now)/1000));timer.textContent=[Math.floor(seconds/86400)+"d",String(Math.floor(seconds/3600)%24).padStart(2,"0"),String(Math.floor(seconds/60)%60).padStart(2,"0"),String(seconds%60).padStart(2,"0")].join(" : ");
  const name=document.createElement("small");name.textContent=r.round_name;el.append(label,timer,name);
  }
