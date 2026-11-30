@@ -109,6 +109,7 @@ footer{
 <nav>
  <button class="active" data-section="rounds">Speed Rounds</button>
  <button data-section="ranking">Player Ranking</button>
+ <button data-section="tribes">Tribe Ranking</button>
  <button data-section="profiles">Player Profiles</button>
  <button data-section="archive">Round Archive</button>
  <button data-section="communities">Communities</button>
@@ -178,6 +179,7 @@ footer{
 <div class="filters"><select id="rankYear" aria-label="Year"></select><select id="rankRound" aria-label="Round"><option>All rounds</option></select><select id="rankType" aria-label="Type"><option>All types</option></select><select id="rankCriterion" aria-label="Criterion"><option>All criteria</option></select><input id="rankSearch" placeholder="Search player..." aria-label="Search player"><button id="rankClear">Clear filters</button></div>
 <div style="overflow:auto"><table class="ranking-table"><thead><tr><th>Rank</th><th>Player</th><th>Rounds</th><th>Wins</th><th>Points</th></tr></thead><tbody><tr><td colspan="5">Player results source not connected yet. No verified rankings available.</td></tr></tbody></table></div>
 </div></section>
+<section id="tribes" class="hidden"><h2>Tribe Ranking</h2><div class="panel"><p class="status">Unofficial ranking based on the sum of members' NoTry points in imported rounds, not official tribe results.</p><div class="filters"><select id="tribeMarket" aria-label="Community"></select><input id="tribeSearch" placeholder="Search tribe"></div><div style="overflow:auto"><table class="ranking-table"><thead><tr><th>Rank</th><th>Community</th><th>Tribe</th><th>Players</th><th>Rounds</th><th>Player wins</th><th>NoTry points</th></tr></thead><tbody id="tribeRows"></tbody></table></div></div></section>
 <section id="profiles" class="hidden"><h2>Player Profiles</h2><div class="panel"><div class="filters"><input id="profileSearch" placeholder="Search player"><select id="profilePlayer" aria-label="Player"></select></div><div id="profileStats" class="stats"></div><p class="status">Based on imported results only. Round completion may be unverified.</p><div style="overflow:auto"><table class="ranking-table"><thead><tr><th>Round</th><th>Rank</th><th>Tribe</th><th>Game points</th><th>NoTry points</th></tr></thead><tbody id="profileHistory"></tbody></table></div></div></section>
 <section id="archive" class="hidden"><h2>Round Archive</h2><div class="panel"><p class="status">Imported player results; completion dates may be unverified.</p><div class="filters"><input id="archiveSearch" placeholder="Search round or community"></div><div id="archiveList"></div></div></section>
 <section id="communities" class="hidden">
@@ -355,7 +357,7 @@ function marketChanged(){
 [...rankCountries.children].forEach((b,i)=>{b.classList.toggle("active",communities[i].code==="US");b.addEventListener("click",()=>{selectedMarket=communities[i].code;marketChanged();});});
 for(const id of ["rankYear","rankRound","rankSearch"])document.getElementById(id).addEventListener(id==="rankSearch"?"input":"change",drawImported);
 document.getElementById("rankClear").addEventListener("click",drawImported);
-fetch("./player-results.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(d=>{importedRounds=d.rounds;marketChanged();drawArchive();populateProfiles();}).catch(()=>{rankTable.rows[0].cells[0].textContent="Unable to load imported results.";});
+fetch("./player-results.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(d=>{importedRounds=d.rounds;marketChanged();drawArchive();populateProfiles();drawTribes();}).catch(()=>{rankTable.rows[0].cells[0].textContent="Unable to load imported results.";});
 var globalRows=[];
 function drawGlobal(){
  refreshCommunityTimers();
@@ -422,6 +424,23 @@ function drawProfile(){
 document.getElementById("profileSearch").addEventListener("input",populateProfiles);
 document.getElementById("profilePlayer").addEventListener("change",drawProfile);
 document.querySelector('[data-section="profiles"]').addEventListener("click",populateProfiles);
+const tribeMarket=document.getElementById("tribeMarket");
+tribeMarket.add(new Option("All communities","all"));for(const c of communities)tribeMarket.add(new Option(c.name,c.code));
+function drawTribes(){
+ const body=document.getElementById("tribeRows"), q=document.getElementById("tribeSearch").value.trim().toLowerCase(), groups=new Map();body.replaceChildren();
+ for(const r of importedRounds){
+ if(tribeMarket.value!=="all"&&r.community!==tribeMarket.value)continue;
+ const seen=new Set();
+ for(const p of r.players){
+ const tag=(p.tribe||"").trim();if(!tag||seen.has(p.player)||!Number.isInteger(p.rank)||p.rank<1)continue;seen.add(p.player);
+ const key=JSON.stringify([r.community,tag]);const g=groups.get(key)||{market:r.community,tag,players:new Set(),rounds:new Set(),wins:0,points:0};
+ g.players.add(p.player);g.rounds.add(String(r.round));g.wins+=Number(p.rank===1);g.points+=profilePoints(p.rank);groups.set(key,g);
+ }}
+ const sorted=[...groups.values()].sort((a,b)=>b.points-a.points||b.wins-a.wins||a.tag.localeCompare(b.tag)||a.market.localeCompare(b.market));
+ sorted.forEach((g,i)=>{if(!g.tag.toLowerCase().includes(q))return;const tr=body.insertRow();for(const v of [i+1,g.market,g.tag,g.players.size,g.rounds.size,g.wins,g.points])tr.insertCell().textContent=v;});
+ if(!body.rows.length){const td=body.insertRow().insertCell();td.colSpan=7;td.textContent="No imported tribe data for this filter.";}
+}
+tribeMarket.addEventListener("change",drawTribes);document.getElementById("tribeSearch").addEventListener("input",drawTribes);document.querySelector('[data-section="tribes"]').addEventListener("click",drawTribes);
 </script>
 
 </body>
