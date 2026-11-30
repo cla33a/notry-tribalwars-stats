@@ -159,7 +159,7 @@ footer{
   </div>
  </div>
 
- <h2>Communities</h2>
+ <div class="panel"><div class="status" id="syncStatus">Loading schedule...</div><h2>Active Rounds</h2><div class="grid" id="activeRounds"></div><h2>Upcoming Rounds</h2><div class="grid" id="upcomingRounds"></div><p class="status">Times are shown as published by each community. Check the official schedule for timezone details.</p></div><h2>Communities</h2>
  <div class="grid" id="communityList"></div>
 </section>
 
@@ -276,6 +276,37 @@ document.getElementById("communityNames").textContent=
  communities.map(c=>c.flag+" "+c.name).join(" · ");
 
 render();
+let schedule = null;
+function renderRounds(){
+ if(!schedule) return;
+ const q=search.value.toLowerCase(), selected=country.value;
+ for(const [status,id] of [["active","activeRounds"],["upcoming","upcomingRounds"]]){
+  const target=document.getElementById(id);
+  target.replaceChildren();
+  const sources=Object.values(schedule.sources||{});
+  const rows=sources.flatMap(s=>s.rounds.map(r=>({...r,stale:!!s.error}))).filter(r=>r.status===status&&(selected==="all"||r.community===selected)&&[r.name,r.community,communities.find(c=>c.code===r.community)?.name].join(" ").toLowerCase().includes(q));
+  for(const r of rows){
+   const card=document.createElement("article");card.className="community";
+   const h=document.createElement("h3");h.textContent=r.community+" · #"+r.id+" "+r.name;card.append(h);
+   const p=document.createElement("p");p.textContent="Start: "+r.start+" | End: "+r.end+(r.stale?" · Cached data":"");card.append(p);
+   const a=document.createElement("a");const c=communities.find(c=>c.code===r.community);a.href="https://www."+c.domain+"/page/speed/rounds/"+(status==="active"?"p":"future");a.textContent="Official schedule";a.target="_blank";a.rel="noopener noreferrer";card.append(a);target.append(card);
+  }
+  if(!rows.length)target.textContent="No verified rounds available for this filter.";
+ }
+}
+async function loadRounds(){
+ try{
+  const res=await fetch("./rounds.json",{cache:"no-store"});
+  if(!res.ok)throw Error("HTTP "+res.status);
+  schedule=await res.json();
+  const sources=Object.values(schedule.sources||{}), failed=sources.filter(s=>s.error).length;
+  document.getElementById("syncStatus").textContent=schedule.updated?"Last sync attempt: "+new Date(schedule.updated).toLocaleString()+" · "+failed+" source errors / "+sources.length:"Waiting for first synchronization";
+  renderRounds();
+ }catch(e){document.getElementById("syncStatus").textContent="Schedule unavailable: "+e.message;}
+}
+search.addEventListener("input",renderRounds);
+country.addEventListener("change",renderRounds);
+loadRounds();setInterval(loadRounds,900000);
 </script>
 
 </body>
