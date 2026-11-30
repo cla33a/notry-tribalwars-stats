@@ -324,6 +324,35 @@ for(const c of communities){const b=document.createElement("button");b.textConte
 rankCountries.firstElementChild.classList.add("active");
 const rankYear=document.getElementById("rankYear");rankYear.add(new Option(new Date().getFullYear()+" · current year",new Date().getFullYear()));
 document.getElementById("rankClear").onclick=()=>{document.getElementById("rankSearch").value="";for(const id of ["rankYear","rankRound","rankType","rankCriterion"])document.getElementById(id).selectedIndex=0;};
+ 
+let importedRounds=[];
+let selectedMarket="US";
+const rankTable=document.querySelector(".ranking-table tbody");
+function drawImported(){
+ const q=document.getElementById("rankSearch").value.toLowerCase();
+ const chosen=document.getElementById("rankRound").value;
+ const year=rankYear.value;
+ const rounds=importedRounds.filter(r=>r.community===selectedMarket&&(chosen==="all"||r.round===chosen)&&(year==="all"||String(r.year)===year));
+ const players=new Map();
+ for(const r of rounds)for(const p of r.players){
+ const v=players.get(p.player)||{name:p.player,rounds:0,wins:0,points:0};
+ v.rounds++;v.wins+=Number(p.rank===1);v.points+=p.rank===1?100:p.rank===2?70:p.rank===3?50:p.rank<=10?25:p.rank<=20?10:0;players.set(p.player,v);
+ }
+ const sorted=[...players.values()].sort((a,b)=>b.points-a.points||b.wins-a.wins||a.name.localeCompare(b.name));
+ rankTable.replaceChildren();
+ sorted.forEach((p,i)=>{if(!p.name.toLowerCase().includes(q))return;const tr=rankTable.insertRow();for(const v of [i+1,p.name,p.rounds,p.wins,p.points])tr.insertCell().textContent=v;});
+ if(!rankTable.rows.length){const td=rankTable.insertRow().insertCell();td.colSpan=5;td.textContent="No imported results for this filter.";}
+ const podium=document.querySelectorAll(".podium p");[1,0,2].forEach((n,i)=>podium[i].textContent=year==="all"?"—":sorted[n]?sorted[n].name+" · "+sorted[n].points:"—");
+}
+function marketChanged(){
+ const sel=document.getElementById("rankRound");sel.replaceChildren(new Option("All rounds","all"));
+ for(const r of importedRounds.filter(r=>r.community===selectedMarket))sel.add(new Option("#"+r.round+" "+r.name,r.round));
+ rankYear.replaceChildren(new Option("All years / undated","all"));for(const y of new Set(importedRounds.filter(r=>r.community===selectedMarket&&r.year).map(r=>r.year)))rankYear.add(new Option(y,y));drawImported();
+}
+[...rankCountries.children].forEach((b,i)=>{b.classList.toggle("active",communities[i].code==="US");b.addEventListener("click",()=>{selectedMarket=communities[i].code;marketChanged();});});
+for(const id of ["rankYear","rankRound","rankSearch"])document.getElementById(id).addEventListener(id==="rankSearch"?"input":"change",drawImported);
+document.getElementById("rankClear").addEventListener("click",drawImported);
+fetch("./player-results.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(d=>{importedRounds=d.rounds;marketChanged();}).catch(()=>{rankTable.rows[0].cells[0].textContent="Unable to load imported results.";});
 </script>
 
 </body>
