@@ -109,6 +109,7 @@ footer{
 <nav>
  <button class="active" data-section="rounds">Speed Rounds</button>
  <button data-section="ranking">Player Ranking</button>
+ <button data-section="profiles">Player Profiles</button>
  <button data-section="archive">Round Archive</button>
  <button data-section="communities">Communities</button>
  <button data-section="about">About</button>
@@ -177,6 +178,7 @@ footer{
 <div class="filters"><select id="rankYear" aria-label="Year"></select><select id="rankRound" aria-label="Round"><option>All rounds</option></select><select id="rankType" aria-label="Type"><option>All types</option></select><select id="rankCriterion" aria-label="Criterion"><option>All criteria</option></select><input id="rankSearch" placeholder="Search player..." aria-label="Search player"><button id="rankClear">Clear filters</button></div>
 <div style="overflow:auto"><table class="ranking-table"><thead><tr><th>Rank</th><th>Player</th><th>Rounds</th><th>Wins</th><th>Points</th></tr></thead><tbody><tr><td colspan="5">Player results source not connected yet. No verified rankings available.</td></tr></tbody></table></div>
 </div></section>
+<section id="profiles" class="hidden"><h2>Player Profiles</h2><div class="panel"><div class="filters"><input id="profileSearch" placeholder="Search player"><select id="profilePlayer" aria-label="Player"></select></div><div id="profileStats" class="stats"></div><p class="status">Based on imported results only. Round completion may be unverified.</p><div style="overflow:auto"><table class="ranking-table"><thead><tr><th>Round</th><th>Rank</th><th>Tribe</th><th>Game points</th><th>NoTry points</th></tr></thead><tbody id="profileHistory"></tbody></table></div></div></section>
 <section id="archive" class="hidden"><h2>Round Archive</h2><div class="panel"><p class="status">Imported player results; completion dates may be unverified.</p><div class="filters"><input id="archiveSearch" placeholder="Search round or community"></div><div id="archiveList"></div></div></section>
 <section id="communities" class="hidden">
  <h2>All Communities</h2>
@@ -353,7 +355,7 @@ function marketChanged(){
 [...rankCountries.children].forEach((b,i)=>{b.classList.toggle("active",communities[i].code==="US");b.addEventListener("click",()=>{selectedMarket=communities[i].code;marketChanged();});});
 for(const id of ["rankYear","rankRound","rankSearch"])document.getElementById(id).addEventListener(id==="rankSearch"?"input":"change",drawImported);
 document.getElementById("rankClear").addEventListener("click",drawImported);
-fetch("./player-results.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(d=>{importedRounds=d.rounds;marketChanged();drawArchive();}).catch(()=>{rankTable.rows[0].cells[0].textContent="Unable to load imported results.";});
+fetch("./player-results.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(d=>{importedRounds=d.rounds;marketChanged();drawArchive();populateProfiles();}).catch(()=>{rankTable.rows[0].cells[0].textContent="Unable to load imported results.";});
 var globalRows=[];
 function drawGlobal(){
  refreshCommunityTimers();
@@ -402,6 +404,24 @@ function refreshCommunityTimers(){
  }
 }
 setInterval(refreshCommunityTimers,1000);refreshCommunityTimers();
+function profilePoints(n){return n===1?100:n===2?70:n===3?50:n<=10?25:n<=20?10:0;}
+function populateProfiles(){
+ const sel=document.getElementById("profilePlayer"), previous=sel.value,q=document.getElementById("profileSearch").value.toLowerCase(), names=new Map();
+ for(const r of importedRounds)for(const p of r.players){const key=JSON.stringify([r.community,p.player]);if(p.player.toLowerCase().includes(q))names.set(key,r.community+" · "+p.player);}
+ sel.replaceChildren(new Option("Select player",""));for(const [key,label] of [...names].sort((a,b)=>a[1].localeCompare(b[1])))sel.add(new Option(label,key));
+ if(names.has(previous))sel.value=previous;else if(names.size===1)sel.selectedIndex=1;drawProfile();
+}
+function drawProfile(){
+ const value=document.getElementById("profilePlayer").value, stats=document.getElementById("profileStats"), body=document.getElementById("profileHistory");stats.replaceChildren();body.replaceChildren();
+ if(!value){const td=body.insertRow().insertCell();td.colSpan=5;td.textContent="Select a player to view history.";return;}
+ const [market,name]=JSON.parse(value), rows=importedRounds.filter(r=>r.community===market).flatMap(r=>r.players.filter(p=>p.player===name).map(p=>({r,p})));
+ for(const [label,n] of [["ROUNDS",rows.length],["WINS",rows.filter(x=>x.p.rank===1).length],["PODIUMS",rows.filter(x=>x.p.rank<=3).length],["NOTRY POINTS",rows.reduce((sum,x)=>sum+profilePoints(x.p.rank),0)]]){
+ const card=document.createElement("div");card.className="stat";const strong=document.createElement("strong"), span=document.createElement("span");strong.textContent=n;span.textContent=label;card.append(strong,span);stats.append(card);}
+ for(const {r,p} of rows){const tr=body.insertRow();for(const v of ["#"+r.round+" "+r.name,p.rank,p.tribe,p.gamePoints,profilePoints(p.rank)])tr.insertCell().textContent=v??"—";}
+}
+document.getElementById("profileSearch").addEventListener("input",populateProfiles);
+document.getElementById("profilePlayer").addEventListener("change",drawProfile);
+document.querySelector('[data-section="profiles"]').addEventListener("click",populateProfiles);
 </script>
 
 </body>
