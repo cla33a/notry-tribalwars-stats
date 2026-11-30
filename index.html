@@ -1,177 +1,482 @@
-
+```html
 <!DOCTYPE html>
 <html lang="ro">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#111318">
-  <title>NoTry Tribal Wars STATS</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: #111318;
-      color: #eee9df;
-      font-family: Arial, sans-serif;
-    }
-    header {
-      padding: 24px;
-      background: #191c23;
-      border-bottom: 1px solid #9b7838;
-      text-align: center;
-    }
-    .logo {
-      color: #d6ad58;
-      font-size: 34px;
-      font-weight: bold;
-      letter-spacing: 3px;
-    }
-    header p { color: #aaa; letter-spacing: 3px; }
-    nav {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      padding: 18px;
-      background: #20232b;
-    }
-    button, select, input {
-      background: #292e38;
-      color: #eee;
-      border: 1px solid #514b3c;
-      border-radius: 5px;
-      padding: 12px;
-    }
-    button { cursor: pointer; }
-    button:hover, button.active {
-      background: #8c692d;
-      color: white;
-    }
-    main { max-width: 1200px; margin: 30px auto; padding: 16px; }
-    h2 { color: #d6ad58; }
-    .filters {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin: 20px 0;
-    }
-    .filters select, .filters input { flex: 1; min-width: 150px; }
-    .panel {
-      background: #1b1e26;
-      border: 1px solid #393a3c;
-      border-radius: 8px;
-      padding: 20px;
-      margin-bottom: 20px;
-    }
-    table { width: 100%; border-collapse: collapse; }
-    th, td {
-      text-align: left;
-      padding: 13px 10px;
-      border-bottom: 1px solid #343741;
-    }
-    th { color: #d6ad58; }
-    .status { color: #aaa; padding: 18px 0; }
-    footer {
-      text-align: center;
-      color: #777;
-      padding: 30px;
-    }
-    @media(max-width:600px) {
-      .logo { font-size: 25px; }
-      th, td { padding: 9px 5px; font-size: 12px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111318">
+<title>NoTry Tribal Wars STATS</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#111318;color:#eee9df;
+ font-family:Arial,sans-serif
+}
+header{
+ padding:25px;background:#191c23;
+ border-bottom:1px solid #9b7838;text-align:center
+}
+.logo{
+ color:#d6ad58;font-size:36px;font-weight:bold;
+ letter-spacing:4px
+}
+header p{color:#aaa;letter-spacing:3px}
+nav{
+ display:flex;justify-content:center;flex-wrap:wrap;
+ gap:10px;padding:17px;background:#20232b
+}
+button,select,input{
+ background:#292e38;color:#eee;
+ border:1px solid #514b3c;border-radius:5px;
+ padding:12px
+}
+button{cursor:pointer}
+button:hover,button.active{
+ background:#8c692d;color:white
+}
+main{max-width:1250px;margin:30px auto;padding:16px}
+h2{color:#d6ad58}
+.panel{
+ background:#1b1e26;border:1px solid #393a3c;
+ border-radius:8px;padding:20px;margin-bottom:20px
+}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.filters select,.filters input{flex:1;min-width:150px}
+table{width:100%;border-collapse:collapse;white-space:nowrap}
+th,td{
+ text-align:left;padding:13px 10px;
+ border-bottom:1px solid #343741
+}
+th{color:#d6ad58;cursor:pointer}
+tr:hover td{background:#292e38}
+.status{color:#aaa;padding:15px 0}
+.stats{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:12px;margin-bottom:20px
+}
+.stat{
+ background:#222630;border:1px solid #49402f;
+ border-radius:7px;padding:17px;text-align:center
+}
+.stat strong{display:block;color:#d6ad58;font-size:23px}
+.stat span{font-size:12px;color:#aaa}
+.pagination{
+ display:flex;gap:10px;justify-content:center;
+ align-items:center;margin-top:18px
+}
+footer{text-align:center;color:#777;padding:30px}
+@media(max-width:600px){
+ .logo{font-size:26px}
+ th,td{padding:9px 6px;font-size:12px}
+ .stats{grid-template-columns:1fr}
+}
+</style>
 </head>
+
 <body>
-  <header>
-    <div class="logo">NoTry</div>
-    <p>TRIBAL WARS STATS</p>
-  </header>
+<header>
+ <div class="logo">NoTry</div>
+ <p>TRIBAL WARS STATS</p>
+</header>
 
-  <nav>
-    <button class="active" data-tab="players">Players</button>
-    <button data-tab="tribes">Tribes</button>
-    <button data-tab="villages">Villages</button>
-  </nav>
+<nav>
+ <button class="active" data-tab="players">Players</button>
+ <button data-tab="tribes">Tribes</button>
+ <button data-tab="villages">Villages</button>
+</nav>
 
-  <main>
-    <h2>Global Rankings</h2>
-    <div class="panel">
-      <div class="filters">
-        <select id="market">
-          <option value="">Select market</option>
-          <option value="ro">Romania</option>
-          <option value="us">United States</option>
-          <option value="uk">United Kingdom</option>
-          <option value="de">Germany</option>
-          <option value="pl">Poland</option>
-          <option value="br">Brazil</option>
-          <option value="fr">France</option>
-          <option value="nl">Netherlands</option>
-        </select>
-        <select id="world">
-          <option value="">Select world</option>
-        </select>
-        <input id="search" placeholder="Search player or tribe...">
-      </div>
-      <div id="status" class="status">
-        Select a market and world to load statistics.
-      </div>
-    </div>
+<main>
+ <h2>Global Rankings</h2>
 
-    <div class="panel">
-      <h2 id="tableTitle">Player Rankings</h2>
-      <div style="overflow-x:auto">
-        <table>
-          <thead id="tableHead">
-            <tr>
-              <th>Rank</th>
-              <th>Name</th>
-              <th>Points</th>
-              <th>Villages</th>
-            </tr>
-          </thead>
-          <tbody id="results">
-            <tr><td colspan="4">Waiting for data connection...</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </main>
+ <div class="panel">
+  <div class="filters">
+   <select id="market">
+    <option value="ro">🇷🇴 Romania</option>
+    <option value="us">🇺🇸 United States</option>
+    <option value="uk">🇬🇧 United Kingdom</option>
+    <option value="de">🇩🇪 Germany</option>
+    <option value="pl">🇵🇱 Poland</option>
+    <option value="br">🇧🇷 Brazil</option>
+    <option value="fr">🇫🇷 France</option>
+    <option value="nl">🇳🇱 Netherlands</option>
+   </select>
 
-  <footer>
-    NoTry Tribal Wars STATS · Global Statistics
-  </footer>
+   <select id="world">
+    <option value="">Loading worlds...</option>
+   </select>
 
-  <script>
-    let currentTab = "players";
+   <input id="search" placeholder="Search player, tribe or village...">
+  </div>
 
-    document.querySelectorAll("nav button").forEach(button => {
-      button.addEventListener("click", () => {
-        document.querySelectorAll("nav button")
-          .forEach(b => b.classList.remove("active"));
+  <div id="status" class="status">
+   Connecting to Tribal Wars...
+  </div>
+ </div>
 
-        button.classList.add("active");
-        currentTab = button.dataset.tab;
+ <div class="stats">
+  <div class="stat">
+   <strong id="playerCount">-</strong>
+   <span>PLAYERS</span>
+  </div>
+  <div class="stat">
+   <strong id="tribeCount">-</strong>
+   <span>TRIBES</span>
+  </div>
+  <div class="stat">
+   <strong id="villageCount">-</strong>
+   <span>VILLAGES</span>
+  </div>
+ </div>
 
-        document.getElementById("tableTitle").textContent =
-          currentTab.charAt(0).toUpperCase() + currentTab.slice(1)
-          + " Rankings";
-      });
-    });
+ <div class="panel">
+  <h2 id="tableTitle">Player Rankings</h2>
 
-    document.getElementById("market").addEventListener("change", () => {
-      document.getElementById("status").textContent =
-        "Market selected. Waiting for world list API connection.";
-    });
+  <div style="overflow-x:auto">
+   <table>
+    <thead id="tableHead"></thead>
+    <tbody id="results"></tbody>
+   </table>
+  </div>
 
-    document.getElementById("search").addEventListener("input", e => {
-      const query = e.target.value.toLowerCase();
-      document.querySelectorAll("#results tr").forEach(row => {
-        row.style.display = row.textContent.toLowerCase()
-          .includes(query) ? "" : "none";
-      });
-    });
-  </script>
+  <div class="pagination">
+   <button id="prev">Previous</button>
+   <span id="pageInfo">Page 1</span>
+   <button id="next">Next</button>
+  </div>
+ </div>
+</main>
+
+<footer>
+ NoTry Tribal Wars STATS · Global Statistics
+</footer>
+
+<script>
+const $ = id => document.getElementById(id);
+
+let currentTab = "players";
+let players = [];
+let tribes = [];
+let villages = [];
+let page = 1;
+let sortKey = "rank";
+let sortDirection = 1;
+const pageSize = 100;
+let worldURL = "";
+
+const markets = {
+ ro: "triburile.ro",
+ us: "tribalwars.us",
+ uk: "tribalwars.co.uk",
+ de: "die-staemme.de",
+ pl: "plemiona.pl",
+ br: "tribalwars.com.br",
+ fr: "guerretribale.fr",
+ nl: "tribalwars.nl"
+};
+
+function decode(value){
+ try{return decodeURIComponent(value.replace(/\+/g," "))}
+ catch{return value}
+}
+
+async function getText(url){
+ const response = await fetch(url);
+ if(!response.ok) throw new Error("HTTP "+response.status);
+ return response.text();
+}
+
+async function getWorlds(market){
+ const domain = markets[market];
+ const endpoints = [
+  `https://www.${domain}/backend/get_servers.php`,
+  `https://www.${domain}/backend/get_servers_csv.php`
+ ];
+
+ let data = null;
+
+ for(const endpoint of endpoints){
+  try{
+   data = await getText(endpoint);
+   if(data) break;
+  }catch(e){}
+ }
+
+ if(!data) throw new Error(
+  "Nu am putut încărca lista lumilor. Verifică conexiunea."
+ );
+
+ const worlds = data.trim().split(/\r?\n/)
+  .map(line=>{
+   const fields = line.split(",");
+   return {
+    id: fields[0],
+    name: decode(fields[1] || fields[0]),
+    url: (fields[2] || "").trim()
+   };
+  })
+  .filter(w=>w.id && w.url.startsWith("http"));
+
+ if(!worlds.length) throw new Error(
+  "Lista lumilor are un format necunoscut."
+ );
+
+ return worlds;
+}
+
+function parseCSV(data){
+ return data.trim().split(/\r?\n/).map(line=>
+  line.split(",")
+ );
+}
+
+async function loadWorld(url){
+ worldURL = url.replace(/\/$/,"");
+
+ $("status").textContent = "Loading world statistics...";
+ $("results").innerHTML = "";
+ $("playerCount").textContent = "-";
+ $("tribeCount").textContent = "-";
+ $("villageCount").textContent = "-";
+
+ try{
+  const [pData,tData,vData] = await Promise.all([
+   getText(worldURL+"/map/player.txt"),
+   getText(worldURL+"/map/ally.txt"),
+   getText(worldURL+"/map/village.txt")
+  ]);
+
+  players = parseCSV(pData).map(r=>({
+   id:r[0],
+   name:decode(r[1] || ""),
+   tribeId:r[2],
+   villages:Number(r[3]) || 0,
+   points:Number(r[4]) || 0,
+   rank:Number(r[5]) || 0
+  }));
+
+  tribes = parseCSV(tData).map(r=>({
+   id:r[0],
+   name:decode(r[1] || ""),
+   tag:decode(r[2] || ""),
+   members:Number(r[3]) || 0,
+   villages:Number(r[4]) || 0,
+   points:Number(r[5]) || 0,
+   totalPoints:Number(r[6]) || 0,
+   rank:Number(r[7]) || 0
+  }));
+
+  villages = parseCSV(vData).map(r=>({
+   id:r[0],
+   name:decode(r[1] || ""),
+   x:r[2],
+   y:r[3],
+   playerId:r[4],
+   points:Number(r[5]) || 0,
+   rank:Number(r[6]) || 0
+  }));
+
+  $("playerCount").textContent=players.length.toLocaleString("ro-RO");
+  $("tribeCount").textContent=tribes.length.toLocaleString("ro-RO");
+  $("villageCount").textContent=villages.length.toLocaleString("ro-RO");
+
+  $("status").textContent =
+   "Connected · "+worldURL+" · "+
+   "Data loaded successfully";
+
+  page=1;
+  render();
+
+ }catch(error){
+  $("status").textContent =
+   "Data loading failed: "+error.message+
+   ". Este posibil ca serverul să nu permită conexiuni CORS.";
+  $("results").innerHTML =
+   '<tr><td colspan="5">Unable to load statistics.</td></tr>';
+ }
+}
+
+function getRows(){
+ if(currentTab==="players") return players;
+ if(currentTab==="tribes") return tribes;
+ return villages;
+}
+
+function render(){
+ const query=$("search").value.toLowerCase();
+ const rows=getRows();
+
+ let filtered=rows.filter(item=>{
+  let text=Object.values(item).join(" ").toLowerCase();
+
+  if(currentTab==="players"){
+   const tribe=tribes.find(t=>t.id===item.tribeId);
+   text+=" "+(tribe?.name || "")+" "+(tribe?.tag || "");
+  }
+
+  if(currentTab==="villages"){
+   const owner=players.find(p=>p.id===item.playerId);
+   text+=" "+(owner?.name || "Barbarian");
+  }
+
+  return text.includes(query);
+ });
+
+ filtered.sort((a,b)=>{
+  const x=a[sortKey] ?? 0;
+  const y=b[sortKey] ?? 0;
+  return (typeof x==="string"
+   ? x.localeCompare(y)
+   : x-y)*sortDirection;
+ });
+
+ const totalPages=Math.max(1,Math.ceil(filtered.length/pageSize));
+ page=Math.min(page,totalPages);
+
+ const start=(page-1)*pageSize;
+ const visible=filtered.slice(start,start+pageSize);
+
+ let columns=[];
+
+ if(currentTab==="players"){
+  columns=[
+   ["rank","Rank"],["name","Player"],
+   ["tribeId","Tribe"],["points","Points"],
+   ["villages","Villages"]
+  ];
+ }else if(currentTab==="tribes"){
+  columns=[
+   ["rank","Rank"],["tag","Tag"],
+   ["name","Tribe"],["members","Members"],
+   ["villages","Villages"],["points","Points"]
+  ];
+ }else{
+  columns=[
+   ["rank","Rank"],["name","Village"],
+   ["playerId","Owner"],["x","X"],
+   ["y","Y"],["points","Points"]
+  ];
+ }
+
+ $("tableHead").innerHTML="<tr>"+
+  columns.map(c=>`<th data-sort="${c[0]}">${c[1]} ↕</th>`).join("")+
+  "</tr>";
+
+ $("results").innerHTML=visible.map(item=>{
+  return "<tr>"+columns.map(c=>{
+   let value=item[c[0]] ?? "-";
+
+   if(currentTab==="players" && c[0]==="tribeId"){
+    const tribe=tribes.find(t=>t.id===value);
+    value=tribe ? tribe.tag : "-";
+   }
+
+   if(currentTab==="villages" && c[0]==="playerId"){
+    const player=players.find(p=>p.id===value);
+    value=player ? player.name : "Barbarian";
+   }
+
+   if(typeof value==="number") value=value.toLocaleString("ro-RO");
+
+   return `<td>${escapeHTML(String(value))}</td>`;
+  }).join("")+"</tr>";
+ }).join("");
+
+ if(!visible.length){
+  $("results").innerHTML=
+   `<tr><td colspan="${columns.length}">No results found.</td></tr>`;
+ }
+
+ $("pageInfo").textContent=
+  `Page ${page} / ${totalPages} · ${filtered.length.toLocaleString("ro-RO")} results`;
+
+ $("prev").disabled=page<=1;
+ $("next").disabled=page>=totalPages;
+}
+
+function escapeHTML(str){
+ return str.replace(/[&<>"']/g,c=>({
+  "&":"&amp;","<":"&lt;",">":"&gt;",
+  '"':"&quot;","'":"&#39;"
+ }[c]));
+}
+
+document.querySelectorAll("nav button").forEach(button=>{
+ button.addEventListener("click",()=>{
+  document.querySelectorAll("nav button")
+   .forEach(b=>b.classList.remove("active"));
+
+  button.classList.add("active");
+  currentTab=button.dataset.tab;
+  page=1;
+
+  $("tableTitle").textContent=
+   currentTab.charAt(0).toUpperCase()+
+   currentTab.slice(1)+" Rankings";
+
+  render();
+ });
+});
+
+$("market").addEventListener("change",async()=>{
+ const market=$("market").value;
+ const worldSelect=$("world");
+
+ worldSelect.innerHTML='<option value="">Loading...</option>';
+
+ try{
+  const worlds=await getWorlds(market);
+
+  worldSelect.innerHTML=
+   '<option value="">Select world</option>'+
+   worlds.map(w=>
+    `<option value="${escapeHTML(w.url)}">${escapeHTML(w.name)}</option>`
+   ).join("");
+
+  $("status").textContent=
+   worlds.length+" worlds found. Select a world.";
+
+ }catch(error){
+  worldSelect.innerHTML='<option value="">No worlds available</option>';
+  $("status").textContent=error.message;
+ }
+});
+
+$("world").addEventListener("change",()=>{
+ if($("world").value) loadWorld($("world").value);
+});
+
+$("search").addEventListener("input",()=>{
+ page=1;
+ render();
+});
+
+$("prev").addEventListener("click",()=>{
+ if(page>1){page--;render()}
+});
+
+$("next").addEventListener("click",()=>{
+ page++;render();
+});
+
+$("tableHead").addEventListener("click",e=>{
+ const th=e.target.closest("th[data-sort]");
+ if(!th)return;
+
+ const key=th.dataset.sort;
+
+ if(sortKey===key) sortDirection*=-1;
+ else{
+  sortKey=key;
+  sortDirection=1;
+ }
+
+ render();
+});
+
+// Initial world list: Romania
+$("market").dispatchEvent(new Event("change"));
+</script>
 </body>
 </html>
+```
