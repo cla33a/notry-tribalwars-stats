@@ -94,6 +94,7 @@ footer{
  .stats{grid-template-columns:1fr}
 }
 .ranking-panel{background:linear-gradient(120deg,#1b1e26,#302719)}.podium{display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:end;gap:10px;text-align:center;margin:25px 0}.podium div{border:1px solid #82704e;background:#222630;border-radius:12px;padding:15px 5px}.podium div:nth-child(2){padding-top:38px;border-color:#d6ad58}.podium span{font-size:36px}.ranking-table{width:100%;border-collapse:collapse;min-width:450px}.ranking-table th,.ranking-table td{padding:14px;text-align:left;border-bottom:1px solid #514b3c}.ranking-table th{color:#d6ad58}
+.community-timer{margin-top:12px;padding:12px;background:#171a21;border:1px solid #514b3c;border-radius:6px}.community-timer strong{display:block;color:#d6ad58;font-size:23px;font-variant-numeric:tabular-nums;margin:6px 0}.community-timer small{display:block;color:#aaa;overflow-wrap:anywhere}
 </style>
 </head>
 
@@ -254,14 +255,12 @@ function render(){
    <h3>${c.flag} ${c.name}</h3>
    <span class="badge">${c.code}</span>
    <p>${c.domain}</p>
-   <a href="https://www.${c.domain}/page/speed/rounds/p"
-      target="_blank" rel="noopener noreferrer">
-      Open Speed Rounds ↗
-   </a>
+   <div class="community-timer" data-market="${c.code}"><span>Waiting for schedule…</span></div>
   </article>
  `).join("");
 
  document.getElementById("total").textContent=filtered.length;
+ if(typeof refreshCommunityTimers==="function") refreshCommunityTimers();
 
  if(!filtered.length){
   list.innerHTML="<p>No communities found.</p>";
@@ -355,8 +354,9 @@ function marketChanged(){
 for(const id of ["rankYear","rankRound","rankSearch"])document.getElementById(id).addEventListener(id==="rankSearch"?"input":"change",drawImported);
 document.getElementById("rankClear").addEventListener("click",drawImported);
 fetch("./player-results.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(d=>{importedRounds=d.rounds;marketChanged();drawArchive();}).catch(()=>{rankTable.rows[0].cells[0].textContent="Unable to load imported results.";});
-let globalRows=[];
+var globalRows=[];
 function drawGlobal(){
+ refreshCommunityTimers();
  const target=document.getElementById("globalRows");target.replaceChildren();
  const now=Date.now(), q=search.value.toLowerCase(), state=document.getElementById("globalState").value;
  const rows=globalRows.map(r=>({...r,market:r.country==="NET"||r.country==="EN"?"INT":r.country,start:Date.parse(r.start_date),end:Date.parse(r.end_date)})).filter(r=>Number.isFinite(r.start)&&Number.isFinite(r.end)).sort((a,b)=>a.start-b.start);
@@ -389,6 +389,19 @@ function drawArchive(){
 }
 document.getElementById("archiveSearch").addEventListener("input",drawArchive);
 document.querySelector('[data-section="archive"]').addEventListener("click",drawArchive);
+function refreshCommunityTimers(){
+ const now=Date.now();
+ for(const el of document.querySelectorAll(".community-timer")){
+ const rows=(globalRows||[]).filter(r=>({NET:"INT",EN:"INT"}[r.country]||r.country)===el.dataset.market).map(r=>({...r,start:Date.parse(r.start_date),end:Date.parse(r.end_date)})).filter(r=>Number.isFinite(r.start)&&Number.isFinite(r.end)&&r.end>now).sort((a,b)=>a.start-b.start);
+ const active=rows.filter(r=>r.start<=now).sort((a,b)=>a.end-b.end);
+ const r=active[0]||rows[0];el.replaceChildren();
+ if(!r){el.textContent="No scheduled round available";continue;}
+ const label=document.createElement("small");label.textContent=active.length?"ROUND ENDS IN":"NEXT ROUND STARTS IN";
+ const timer=document.createElement("strong");const seconds=Math.max(0,Math.ceil(((active.length?r.end:r.start)-now)/1000));timer.textContent=[Math.floor(seconds/86400)+"d",String(Math.floor(seconds/3600)%24).padStart(2,"0"),String(Math.floor(seconds/60)%60).padStart(2,"0"),String(seconds%60).padStart(2,"0")].join(" : ");
+ const name=document.createElement("small");name.textContent=r.round_name;el.append(label,timer,name);
+ }
+}
+setInterval(refreshCommunityTimers,1000);refreshCommunityTimers();
 </script>
 
 </body>
