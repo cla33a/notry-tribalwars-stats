@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <title>NoTry Tribal Wars STATS</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #111318;
+      color: #eee9df;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      padding: 24px;
+      background: #191c23;
+      border-bottom: 1px solid #9b7838;
+      text-align: center;
+    }
+    .logo {
+      color: #d6ad58;
+      font-size: 34px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+    header p { color: #aaa; letter-spacing: 3px; }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 18px;
+      background: #20232b;
+    }
+    button, select, input {
+      background: #292e38;
+      color: #eee;
+      border: 1px solid #514b3c;
+      border-radius: 5px;
+      padding: 12px;
+    }
+    button { cursor: pointer; }
+    button:hover, button.active {
+      background: #8c692d;
+      color: white;
+    }
+    main { max-width: 1200px; margin: 30px auto; padding: 16px; }
+    h2 { color: #d6ad58; }
+    .filters {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 20px 0;
+    }
+    .filters select, .filters input { flex: 1; min-width: 150px; }
+    .panel {
+      background: #1b1e26;
+      border: 1px solid #393a3c;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    table { width: 100%; border-collapse: collapse; }
+    th, td {
+      text-align: left;
+      padding: 13px 10px;
+      border-bottom: 1px solid #343741;
+    }
+    th { color: #d6ad58; }
+    .status { color: #aaa; padding: 18px 0; }
+    footer {
+      text-align: center;
+      color: #777;
+      padding: 30px;
+    }
+    @media(max-width:600px) {
+      .logo { font-size: 25px; }
+      th, td { padding: 9px 5px; font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">NoTry</div>
+    <p>TRIBAL WARS STATS</p>
+  </header>
+
+  <nav>
+    <button class="active" data-tab="players">Players</button>
+    <button data-tab="tribes">Tribes</button>
+    <button data-tab="villages">Villages</button>
+  </nav>
+
+  <main>
+    <h2>Global Rankings</h2>
+    <div class="panel">
+      <div class="filters">
+        <select id="market">
+          <option value="">Select market</option>
+          <option value="ro">Romania</option>
+          <option value="us">United States</option>
+          <option value="uk">United Kingdom</option>
+          <option value="de">Germany</option>
+          <option value="pl">Poland</option>
+          <option value="br">Brazil</option>
+          <option value="fr">France</option>
+          <option value="nl">Netherlands</option>
+        </select>
+        <select id="world">
+          <option value="">Select world</option>
+        </select>
+        <input id="search" placeholder="Search player or tribe...">
+      </div>
+      <div id="status" class="status">
+        Select a market and world to load statistics.
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2 id="tableTitle">Player Rankings</h2>
+      <div style="overflow-x:auto">
+        <table>
+          <thead id="tableHead">
+            <tr>
+              <th>Rank</th>
+              <th>Name</th>
+              <th>Points</th>
+              <th>Villages</th>
+            </tr>
+          </thead>
+          <tbody id="results">
+            <tr><td colspan="4">Waiting for data connection...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    NoTry Tribal Wars STATS · Global Statistics
+  </footer>
+
+  <script>
+    let currentTab = "players";
+
+    document.querySelectorAll("nav button").forEach(button => {
+      button.addEventListener("click", () => {
+        document.querySelectorAll("nav button")
+          .forEach(b => b.classList.remove("active"));
+
+        button.classList.add("active");
+        currentTab = button.dataset.tab;
+
+        document.getElementById("tableTitle").textContent =
+          currentTab.charAt(0).toUpperCase() + currentTab.slice(1)
+          + " Rankings";
+      });
+    });
+
+    document.getElementById("market").addEventListener("change", () => {
+      document.getElementById("status").textContent =
+        "Market selected. Waiting for world list API connection.";
+    });
+
+    document.getElementById("search").addEventListener("input", e => {
+      const query = e.target.value.toLowerCase();
+      document.querySelectorAll("#results tr").forEach(row => {
+        row.style.display = row.textContent.toLowerCase()
+          .includes(query) ? "" : "none";
+      });
+    });
+  </script>
+</body>
+</html>
