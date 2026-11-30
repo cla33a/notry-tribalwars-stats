@@ -108,6 +108,7 @@ footer{
 <nav>
  <button class="active" data-section="rounds">Speed Rounds</button>
  <button data-section="ranking">Player Ranking</button>
+ <button data-section="archive">Round Archive</button>
  <button data-section="communities">Communities</button>
  <button data-section="about">About</button>
 </nav>
@@ -175,6 +176,7 @@ footer{
 <div class="filters"><select id="rankYear" aria-label="Year"></select><select id="rankRound" aria-label="Round"><option>All rounds</option></select><select id="rankType" aria-label="Type"><option>All types</option></select><select id="rankCriterion" aria-label="Criterion"><option>All criteria</option></select><input id="rankSearch" placeholder="Search player..." aria-label="Search player"><button id="rankClear">Clear filters</button></div>
 <div style="overflow:auto"><table class="ranking-table"><thead><tr><th>Rank</th><th>Player</th><th>Rounds</th><th>Wins</th><th>Points</th></tr></thead><tbody><tr><td colspan="5">Player results source not connected yet. No verified rankings available.</td></tr></tbody></table></div>
 </div></section>
+<section id="archive" class="hidden"><h2>Round Archive</h2><div class="panel"><p class="status">Imported player results; completion dates may be unverified.</p><div class="filters"><input id="archiveSearch" placeholder="Search round or community"></div><div id="archiveList"></div></div></section>
 <section id="communities" class="hidden">
  <h2>All Communities</h2>
  <div class="panel">
@@ -352,7 +354,7 @@ function marketChanged(){
 [...rankCountries.children].forEach((b,i)=>{b.classList.toggle("active",communities[i].code==="US");b.addEventListener("click",()=>{selectedMarket=communities[i].code;marketChanged();});});
 for(const id of ["rankYear","rankRound","rankSearch"])document.getElementById(id).addEventListener(id==="rankSearch"?"input":"change",drawImported);
 document.getElementById("rankClear").addEventListener("click",drawImported);
-fetch("./player-results.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(d=>{importedRounds=d.rounds;marketChanged();}).catch(()=>{rankTable.rows[0].cells[0].textContent="Unable to load imported results.";});
+fetch("./player-results.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(d=>{importedRounds=d.rounds;marketChanged();drawArchive();}).catch(()=>{rankTable.rows[0].cells[0].textContent="Unable to load imported results.";});
 let globalRows=[];
 function drawGlobal(){
  const target=document.getElementById("globalRows");target.replaceChildren();
@@ -371,6 +373,22 @@ async function loadGlobal(){
  catch(e){document.getElementById("globalStatus").textContent="Global schedule not synchronized yet.";drawGlobal();}
 }
 search.addEventListener("input",drawGlobal);country.addEventListener("change",drawGlobal);document.getElementById("globalState").addEventListener("change",drawGlobal);loadGlobal();setInterval(loadGlobal,900000);setInterval(drawGlobal,60000);
+function drawArchive(){
+ const root=document.getElementById("archiveList");root.replaceChildren();
+ const q=document.getElementById("archiveSearch").value.toLowerCase();
+ for(const r of importedRounds){
+ if(!(r.community+" "+r.round+" "+r.name).toLowerCase().includes(q))continue;
+ const detail=document.createElement("details");detail.className="panel";
+ const title=document.createElement("summary");title.textContent=r.community+" · #"+r.round+" "+r.name+" · "+r.players.length+" players";detail.append(title);
+ const wrap=document.createElement("div");wrap.style.overflow="auto";const table=document.createElement("table");table.className="ranking-table";
+ const header=table.createTHead().insertRow();for(const label of ["Rank","Player","Tribe","Game points","Villages"]) {const th=document.createElement("th");th.textContent=label;header.append(th);}
+ const body=table.createTBody();for(const p of [...r.players].sort((a,b)=>a.rank-b.rank)){const tr=body.insertRow();for(const v of [p.rank,p.player,p.tribe,p.gamePoints,p.villages])tr.insertCell().textContent=v??"—";}
+ wrap.append(table);detail.append(wrap);root.append(detail);
+ }
+ if(!root.children.length)root.textContent="No imported rounds match.";
+}
+document.getElementById("archiveSearch").addEventListener("input",drawArchive);
+document.querySelector('[data-section="archive"]').addEventListener("click",drawArchive);
 </script>
 
 </body>
