@@ -1,0 +1,62 @@
+{
+  "rounds": [
+    {
+      "community": "US",
+      "round": "672",
+      "name": "USS Full Rescources",
+      "year": null,
+      "source": "https://www.tribalwars.us/page/speed/round/672/ranking/player",
+      "players": [
+        {
+          "rank": 1,
+          "player": "SERAFIN.",
+          "tribe": "V.T.",
+          "gamePoints": 147758,
+          "villages": 4
+        },
+        {
+          "rank": 2,
+          "player": "SteamUser1796009091",
+          "tribe": "",
+          "gamePoints": 106362,
+          "villages": 3
+        },
+        {
+          "rank": 3,
+          "player": "Guest055039",
+          "tribe": "",
+          "gamePoints": 32322,
+          "villages": 1
+        },
+        {
+          "rank": 4,
+          "player": "LIETUVA",
+          "tribe": "",
+          "gamePoints": 31895,
+          "villages": 1
+        },
+        {
+          "rank": 5,
+          "player": "gs501139",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 6,
+          "player": "TunaCan",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 7,
+          "player": "nikthebest",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        }
+      ]
+    }
+  ]
+}
