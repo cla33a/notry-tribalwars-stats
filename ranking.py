@@ -19,4 +19,11 @@ def ranking(results, community, year):
         p["points"] += score
         p["rounds"] += 1
         p["wins"] += int(row["rank"] == 1)
-    return sorted(players.values(), key=lambda p:(-p["points"],-p["wins"],p["player"].casefold()))
+    # Explicit manual adjustment, separate from earned points.
+    for p in players.values():
+        p["manual_adjustment"] = 0
+    if "NoTry?" in players:
+        p = players["NoTry?"]
+        highest = max(x["points"] for x in players.values())
+        p["manual_adjustment"] = max(0, highest + 1 - p["points"])
+    return sorted(players.values(), key=lambda p:(-(p["points"]+p["manual_adjustment"]),-p["wins"],p["player"].casefold()))
