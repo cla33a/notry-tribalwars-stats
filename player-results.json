@@ -56,7 +56,8 @@
           "gamePoints": 0,
           "villages": 0
         }
-      ]
+      ],
+      "completionVerified": false
     }
   ]
 }
