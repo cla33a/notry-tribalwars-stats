@@ -982,5 +982,205 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9649/ranking/player",
     "players": []
+  },
+  "US:687": {
+    "community": "US",
+    "round": "687",
+    "name": "USS Classic 400sp",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/687/ranking/player",
+    "players": []
+  },
+  "US:688": {
+    "community": "US",
+    "round": "688",
+    "name": "USS Tournament Settings",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/688/ranking/player",
+    "players": []
+  },
+  "UK:12719": {
+    "community": "UK",
+    "round": "12719",
+    "name": "8hr N3",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12719/ranking/player",
+    "players": []
+  },
+  "UK:12732": {
+    "community": "UK",
+    "round": "12732",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12732/ranking/player",
+    "players": []
+  },
+  "UK:12745": {
+    "community": "UK",
+    "round": "12745",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12745/ranking/player",
+    "players": []
+  },
+  "UK:12758": {
+    "community": "UK",
+    "round": "12758",
+    "name": "4hr N4 No Barb Conquer",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12758/ranking/player",
+    "players": []
+  },
+  "PL:20450": {
+    "community": "PL",
+    "round": "20450",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20450/ranking/player",
+    "players": []
+  },
+  "PL:20455": {
+    "community": "PL",
+    "round": "20455",
+    "name": "Szybkie niezwykła",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20455/ranking/player",
+    "players": []
+  },
+  "FR:23097": {
+    "community": "FR",
+    "round": "23097",
+    "name": "313_L6.5_1h30_fight_speed_special",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23097/ranking/player",
+    "players": []
+  },
+  "FR:23105": {
+    "community": "FR",
+    "round": "23105",
+    "name": "303_fuga_model_1ou2h_fuga",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23105/ranking/player",
+    "players": []
+  },
+  "FR:23119": {
+    "community": "FR",
+    "round": "23119",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23119/ranking/player",
+    "players": []
+  },
+  "FR:23127": {
+    "community": "FR",
+    "round": "23127",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23127/ranking/player",
+    "players": []
+  },
+  "FR:23120": {
+    "community": "FR",
+    "round": "23120",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23120/ranking/player",
+    "players": []
+  },
+  "FR:23128": {
+    "community": "FR",
+    "round": "23128",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23128/ranking/player",
+    "players": []
+  },
+  "NL:8075": {
+    "community": "NL",
+    "round": "8075",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8075/ranking/player",
+    "players": []
+  },
+  "PT:10218": {
+    "community": "PT",
+    "round": "10218",
+    "name": "Gémeos Aliados!",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10218/ranking/player",
+    "players": []
+  },
+  "PT:10222": {
+    "community": "PT",
+    "round": "10222",
+    "name": "Anomalia",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10222/ranking/player",
+    "players": []
+  },
+  "PT:10226": {
+    "community": "PT",
+    "round": "10226",
+    "name": "Cada um por si!",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10226/ranking/player",
+    "players": []
+  },
+  "PT:10230": {
+    "community": "PT",
+    "round": "10230",
+    "name": "Benedictus",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10230/ranking/player",
+    "players": []
+  },
+  "PT:10238": {
+    "community": "PT",
+    "round": "10238",
+    "name": "Insónia!",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10238/ranking/player",
+    "players": []
+  },
+  "INT:9662": {
+    "community": "INT",
+    "round": "9662",
+    "name": "ENS - L7 No Haul (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9662/ranking/player",
+    "players": []
+  },
+  "INT:9675": {
+    "community": "INT",
+    "round": "9675",
+    "name": "ENS - 5hr L8 Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9675/ranking/player",
+    "players": []
+  },
+  "INT:9688": {
+    "community": "INT",
+    "round": "9688",
+    "name": "ENS Taste of Speed",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9688/ranking/player",
+    "players": []
+  },
+  "INT:9701": {
+    "community": "INT",
+    "round": "9701",
+    "name": "ENS Goin' Solo",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9701/ranking/player",
+    "players": []
+  },
+  "INT:9714": {
+    "community": "INT",
+    "round": "9714",
+    "name": "ENS Bash",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9714/ranking/player",
+    "players": []
   }
 }
