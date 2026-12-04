@@ -1386,7 +1386,7 @@
   "CZ:25775": {
     "community": "CZ",
     "round": "25775",
-    "name": "26-10xx Mikulášský turnaj 2.kolo (4)",
+    "name": "26-1102 Mikulášský turnaj 2.kolo (4)",
     "year": null,
     "source": "https://www.divokekmeny.cz/page/speed/round/25775/ranking/player",
     "players": []
@@ -1437,6 +1437,174 @@
     "name": "ENS - L7 No Haul (3hrs)",
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9792/ranking/player",
+    "players": []
+  },
+  "US:694": {
+    "community": "US",
+    "round": "694",
+    "name": "USS Cheap Nobles",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/694/ranking/player",
+    "players": []
+  },
+  "US:695": {
+    "community": "US",
+    "round": "695",
+    "name": "USS Fast Bash",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/695/ranking/player",
+    "players": []
+  },
+  "PL:20475": {
+    "community": "PL",
+    "round": "20475",
+    "name": "Szybkie niezwykła",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20475/ranking/player",
+    "players": []
+  },
+  "PL:20371": {
+    "community": "PL",
+    "round": "20371",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20371/ranking/player",
+    "players": []
+  },
+  "BR:13249": {
+    "community": "BR",
+    "round": "13249",
+    "name": "Velhos tempos",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13249/ranking/player",
+    "players": []
+  },
+  "FR:23132": {
+    "community": "FR",
+    "round": "23132",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23132/ranking/player",
+    "players": []
+  },
+  "FR:23142": {
+    "community": "FR",
+    "round": "23142",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23142/ranking/player",
+    "players": []
+  },
+  "FR:23133": {
+    "community": "FR",
+    "round": "23133",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23133/ranking/player",
+    "players": []
+  },
+  "FR:23143": {
+    "community": "FR",
+    "round": "23143",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23143/ranking/player",
+    "players": []
+  },
+  "FR:23134": {
+    "community": "FR",
+    "round": "23134",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23134/ranking/player",
+    "players": []
+  },
+  "FR:23144": {
+    "community": "FR",
+    "round": "23144",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23144/ranking/player",
+    "players": []
+  },
+  "FR:23135": {
+    "community": "FR",
+    "round": "23135",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23135/ranking/player",
+    "players": []
+  },
+  "FR:23145": {
+    "community": "FR",
+    "round": "23145",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23145/ranking/player",
+    "players": []
+  },
+  "FR:23136": {
+    "community": "FR",
+    "round": "23136",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23136/ranking/player",
+    "players": []
+  },
+  "FR:23146": {
+    "community": "FR",
+    "round": "23146",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23146/ranking/player",
+    "players": []
+  },
+  "NL:8077": {
+    "community": "NL",
+    "round": "8077",
+    "name": "NLS (Bash)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8077/ranking/player",
+    "players": []
+  },
+  "CZ:25779": {
+    "community": "CZ",
+    "round": "25779",
+    "name": "26-1101 Noční Blesk (3)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25779/ranking/player",
+    "players": []
+  },
+  "CZ:25780": {
+    "community": "CZ",
+    "round": "25780",
+    "name": "26-1102 Mikulášský turnaj 3.kolo (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25780/ranking/player",
+    "players": []
+  },
+  "INT:9805": {
+    "community": "INT",
+    "round": "9805",
+    "name": "ENS - Big Tribe Battle (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9805/ranking/player",
+    "players": []
+  },
+  "INT:9818": {
+    "community": "INT",
+    "round": "9818",
+    "name": "ENS Noble Madness",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9818/ranking/player",
+    "players": []
+  },
+  "INT:9831": {
+    "community": "INT",
+    "round": "9831",
+    "name": "ENS Ultra",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9831/ranking/player",
     "players": []
   }
 }
