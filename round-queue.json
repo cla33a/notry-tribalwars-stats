@@ -1386,7 +1386,7 @@
   "CZ:25775": {
     "community": "CZ",
     "round": "25775",
-    "name": "26-1102 Mikulášský turnaj 2.kolo (4)",
+    "name": "26-1103 Mikulášský turnaj 2.kolo (4)",
     "year": null,
     "source": "https://www.divokekmeny.cz/page/speed/round/25775/ranking/player",
     "players": []
@@ -1570,7 +1570,7 @@
   "CZ:25779": {
     "community": "CZ",
     "round": "25779",
-    "name": "26-1101 Noční Blesk (3)",
+    "name": "26-1102 Noční Blesk (3)",
     "year": null,
     "source": "https://www.divokekmeny.cz/page/speed/round/25779/ranking/player",
     "players": []
@@ -1578,7 +1578,7 @@
   "CZ:25780": {
     "community": "CZ",
     "round": "25780",
-    "name": "26-1102 Mikulášský turnaj 3.kolo (4)",
+    "name": "26-1104 Mikulášský turnaj 3.kolo (4)",
     "year": null,
     "source": "https://www.divokekmeny.cz/page/speed/round/25780/ranking/player",
     "players": []
@@ -1605,6 +1605,70 @@
     "name": "ENS Ultra",
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9831/ranking/player",
+    "players": []
+  },
+  "US:696": {
+    "community": "US",
+    "round": "696",
+    "name": "USS Double trouble",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/696/ranking/player",
+    "players": []
+  },
+  "PL:20376": {
+    "community": "PL",
+    "round": "20376",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20376/ranking/player",
+    "players": []
+  },
+  "BR:13254": {
+    "community": "BR",
+    "round": "13254",
+    "name": "Bash Round",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13254/ranking/player",
+    "players": []
+  },
+  "BR:13230": {
+    "community": "BR",
+    "round": "13230",
+    "name": "Insônia N9",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13230/ranking/player",
+    "players": []
+  },
+  "ES:12297": {
+    "community": "ES",
+    "round": "12297",
+    "name": "Los Conquistadores",
+    "year": null,
+    "source": "https://www.guerrastribales.es/page/speed/round/12297/ranking/player",
+    "players": []
+  },
+  "CZ:25781": {
+    "community": "CZ",
+    "round": "25781",
+    "name": "26-1105 Bleskový den (24)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25781/ranking/player",
+    "players": []
+  },
+  "INT:9844": {
+    "community": "INT",
+    "round": "9844",
+    "name": "ENS - Solo Bash (2 Village)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9844/ranking/player",
+    "players": []
+  },
+  "INT:9857": {
+    "community": "INT",
+    "round": "9857",
+    "name": "ENS - Classic (3hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9857/ranking/player",
     "players": []
   }
 }
