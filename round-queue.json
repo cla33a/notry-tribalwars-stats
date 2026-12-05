@@ -1758,5 +1758,45 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9870/ranking/player",
     "players": []
+  },
+  "PL:20386": {
+    "community": "PL",
+    "round": "20386",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20386/ranking/player",
+    "players": []
+  },
+  "ES:12228": {
+    "community": "ES",
+    "round": "12228",
+    "name": "Zumbizada",
+    "year": null,
+    "source": "https://www.guerrastribales.es/page/speed/round/12228/ranking/player",
+    "players": []
+  },
+  "ES:12251": {
+    "community": "ES",
+    "round": "12251",
+    "name": "Gustaf Imperium",
+    "year": null,
+    "source": "https://www.guerrastribales.es/page/speed/round/12251/ranking/player",
+    "players": []
+  },
+  "INT:9884": {
+    "community": "INT",
+    "round": "9884",
+    "name": "ENS - Quick Battle (2hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9884/ranking/player",
+    "players": []
+  },
+  "INT:9897": {
+    "community": "INT",
+    "round": "9897",
+    "name": "ENS - L8 24hr Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9897/ranking/player",
+    "players": []
   }
 }
