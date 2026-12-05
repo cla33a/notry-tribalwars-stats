@@ -1798,5 +1798,85 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9897/ranking/player",
     "players": []
+  },
+  "US:698": {
+    "community": "US",
+    "round": "698",
+    "name": "USS Full Rescources",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/698/ranking/player",
+    "players": []
+  },
+  "UK:12823": {
+    "community": "UK",
+    "round": "12823",
+    "name": "8hr N1",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12823/ranking/player",
+    "players": []
+  },
+  "PL:20391": {
+    "community": "PL",
+    "round": "20391",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20391/ranking/player",
+    "players": []
+  },
+  "PL:20396": {
+    "community": "PL",
+    "round": "20396",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20396/ranking/player",
+    "players": []
+  },
+  "NL:8079": {
+    "community": "NL",
+    "round": "8079",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8079/ranking/player",
+    "players": []
+  },
+  "PT:10214": {
+    "community": "PT",
+    "round": "10214",
+    "name": "A noitada!",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10214/ranking/player",
+    "players": []
+  },
+  "PT:10219": {
+    "community": "PT",
+    "round": "10219",
+    "name": "Gémeos Aliados!",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10219/ranking/player",
+    "players": []
+  },
+  "ES:12229": {
+    "community": "ES",
+    "round": "12229",
+    "name": "Zumbizada",
+    "year": null,
+    "source": "https://www.guerrastribales.es/page/speed/round/12229/ranking/player",
+    "players": []
+  },
+  "INT:9910": {
+    "community": "INT",
+    "round": "9910",
+    "name": "ENS - Chaos (2hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9910/ranking/player",
+    "players": []
+  },
+  "INT:9923": {
+    "community": "INT",
+    "round": "9923",
+    "name": "ENS Taste of Speed",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9923/ranking/player",
+    "players": []
   }
 }
