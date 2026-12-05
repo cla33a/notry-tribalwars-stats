@@ -1670,5 +1670,93 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9857/ranking/player",
     "players": []
+  },
+  "US:697": {
+    "community": "US",
+    "round": "697",
+    "name": "USS BIG",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/697/ranking/player",
+    "players": []
+  },
+  "PL:20381": {
+    "community": "PL",
+    "round": "20381",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20381/ranking/player",
+    "players": []
+  },
+  "BR:13235": {
+    "community": "BR",
+    "round": "13235",
+    "name": "Desafiador",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13235/ranking/player",
+    "players": []
+  },
+  "BR:13240": {
+    "community": "BR",
+    "round": "13240",
+    "name": "O Carnificador",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13240/ranking/player",
+    "players": []
+  },
+  "BR:13245": {
+    "community": "BR",
+    "round": "13245",
+    "name": "Em Equipe",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13245/ranking/player",
+    "players": []
+  },
+  "FR:23137": {
+    "community": "FR",
+    "round": "23137",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23137/ranking/player",
+    "players": []
+  },
+  "FR:23147": {
+    "community": "FR",
+    "round": "23147",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23147/ranking/player",
+    "players": []
+  },
+  "NL:8078": {
+    "community": "NL",
+    "round": "8078",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8078/ranking/player",
+    "players": []
+  },
+  "PT:10234": {
+    "community": "PT",
+    "round": "10234",
+    "name": "Krampus",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10234/ranking/player",
+    "players": []
+  },
+  "ES:12205": {
+    "community": "ES",
+    "round": "12205",
+    "name": "Cheap",
+    "year": null,
+    "source": "https://www.guerrastribales.es/page/speed/round/12205/ranking/player",
+    "players": []
+  },
+  "INT:9870": {
+    "community": "INT",
+    "round": "9870",
+    "name": "ENS - Chaos (2hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9870/ranking/player",
+    "players": []
   }
 }
