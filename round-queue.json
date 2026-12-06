@@ -1998,5 +1998,93 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9962/ranking/player",
     "players": []
+  },
+  "UK:12862": {
+    "community": "UK",
+    "round": "12862",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12862/ranking/player",
+    "players": []
+  },
+  "UK:12875": {
+    "community": "UK",
+    "round": "12875",
+    "name": "6hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12875/ranking/player",
+    "players": []
+  },
+  "PL:20411": {
+    "community": "PL",
+    "round": "20411",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20411/ranking/player",
+    "players": []
+  },
+  "NL:8081": {
+    "community": "NL",
+    "round": "8081",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8081/ranking/player",
+    "players": []
+  },
+  "CZ:25782": {
+    "community": "CZ",
+    "round": "25782",
+    "name": "26-1106 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25782/ranking/player",
+    "players": []
+  },
+  "CZ:25783": {
+    "community": "CZ",
+    "round": "25783",
+    "name": "26-1107 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25783/ranking/player",
+    "players": []
+  },
+  "CZ:25784": {
+    "community": "CZ",
+    "round": "25784",
+    "name": "26-1108 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25784/ranking/player",
+    "players": []
+  },
+  "CZ:25785": {
+    "community": "CZ",
+    "round": "25785",
+    "name": "26-1109 UltraBlesk (6)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25785/ranking/player",
+    "players": []
+  },
+  "CZ:25786": {
+    "community": "CZ",
+    "round": "25786",
+    "name": "26-1110 Noční Blesk (3)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25786/ranking/player",
+    "players": []
+  },
+  "INT:9975": {
+    "community": "INT",
+    "round": "9975",
+    "name": "ENS Barbler",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9975/ranking/player",
+    "players": []
+  },
+  "INT:9988": {
+    "community": "INT",
+    "round": "9988",
+    "name": "ENS - L7 No Haul (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9988/ranking/player",
+    "players": []
   }
 }
