@@ -1974,5 +1974,29 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9949/ranking/player",
     "players": []
+  },
+  "US:700": {
+    "community": "US",
+    "round": "700",
+    "name": "USS Insomnia",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/700/ranking/player",
+    "players": []
+  },
+  "UK:12849": {
+    "community": "UK",
+    "round": "12849",
+    "name": "4hr N1",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12849/ranking/player",
+    "players": []
+  },
+  "INT:9962": {
+    "community": "INT",
+    "round": "9962",
+    "name": "ENS - L8 12hr Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9962/ranking/player",
+    "players": []
   }
 }

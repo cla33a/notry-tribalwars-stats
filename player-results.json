@@ -30347,6 +30347,948 @@
         }
       ],
       "completionVerified": false
+    },
+    {
+      "community": "ES",
+      "round": "12292",
+      "name": "Lealdad Loopy",
+      "year": null,
+      "source": "https://www.guerrastribales.es/page/speed/round/12292/ranking/player",
+      "players": [
+        {
+          "rank": 1,
+          "player": "anass188",
+          "tribe": "",
+          "gamePoints": 33660,
+          "villages": 8
+        },
+        {
+          "rank": 2,
+          "player": "-InsertCoin.",
+          "tribe": "BULT",
+          "gamePoints": 19873,
+          "villages": 5
+        },
+        {
+          "rank": 3,
+          "player": "Invitado186972",
+          "tribe": "",
+          "gamePoints": 1154,
+          "villages": 1
+        },
+        {
+          "rank": 4,
+          "player": "hahaha",
+          "tribe": "",
+          "gamePoints": 1143,
+          "villages": 1
+        },
+        {
+          "rank": 5,
+          "player": "Sorelina",
+          "tribe": "",
+          "gamePoints": 1078,
+          "villages": 1
+        },
+        {
+          "rank": 6,
+          "player": "sinespacio",
+          "tribe": "",
+          "gamePoints": 1027,
+          "villages": 1
+        },
+        {
+          "rank": 7,
+          "player": "kabuum",
+          "tribe": "",
+          "gamePoints": 947,
+          "villages": 1
+        },
+        {
+          "rank": 8,
+          "player": "BARMONSTER",
+          "tribe": "",
+          "gamePoints": 929,
+          "villages": 1
+        },
+        {
+          "rank": 9,
+          "player": "goku08",
+          "tribe": "",
+          "gamePoints": 926,
+          "villages": 1
+        },
+        {
+          "rank": 10,
+          "player": "djfonty",
+          "tribe": "",
+          "gamePoints": 924,
+          "villages": 1
+        },
+        {
+          "rank": 11,
+          "player": "Aldair",
+          "tribe": "",
+          "gamePoints": 920,
+          "villages": 1
+        },
+        {
+          "rank": 12,
+          "player": "jon son",
+          "tribe": "",
+          "gamePoints": 897,
+          "villages": 1
+        },
+        {
+          "rank": 13,
+          "player": "cholo1000",
+          "tribe": "",
+          "gamePoints": 856,
+          "villages": 1
+        },
+        {
+          "rank": 14,
+          "player": "Kenin157",
+          "tribe": "Happy",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 15,
+          "player": "Salma Kan",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 16,
+          "player": "ChloeGraceMoretz",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 17,
+          "player": "Adryan93",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 18,
+          "player": "argh",
+          "tribe": "ESMRLO",
+          "gamePoints": 0,
+          "villages": 0
+        }
+      ],
+      "completionVerified": false
+    },
+    {
+      "community": "US",
+      "round": "688",
+      "name": "USS Tournament Settings",
+      "year": null,
+      "source": "https://www.tribalwars.us/page/speed/round/688/ranking/player",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Marcelonani",
+          "tribe": "LOUCOS",
+          "gamePoints": 25703,
+          "villages": 9
+        },
+        {
+          "rank": 2,
+          "player": "poor",
+          "tribe": "LOUCOS",
+          "gamePoints": 5948,
+          "villages": 1
+        },
+        {
+          "rank": 3,
+          "player": "Lisa",
+          "tribe": "",
+          "gamePoints": 200,
+          "villages": 1
+        },
+        {
+          "rank": 4,
+          "player": "JKSPORTSROCKET",
+          "tribe": "",
+          "gamePoints": 80,
+          "villages": 1
+        },
+        {
+          "rank": 5,
+          "player": "SWISS GIRL",
+          "tribe": "",
+          "gamePoints": 71,
+          "villages": 1
+        },
+        {
+          "rank": 6,
+          "player": "gs501139",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 7,
+          "player": "master chef",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 8,
+          "player": "Xyxz",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 9,
+          "player": "smitando2",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 10,
+          "player": "adyfera",
+          "tribe": "WLC",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 11,
+          "player": "FlagGuy",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 12,
+          "player": "ferdi8877",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        }
+      ],
+      "completionVerified": false
+    },
+    {
+      "community": "US",
+      "round": "689",
+      "name": "USS Elimination",
+      "year": null,
+      "source": "https://www.tribalwars.us/page/speed/round/689/ranking/player",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Happy14",
+          "tribe": "Putin",
+          "gamePoints": 35346,
+          "villages": 7
+        },
+        {
+          "rank": 2,
+          "player": "panda master full time",
+          "tribe": "OCM-",
+          "gamePoints": 5772,
+          "villages": 1
+        },
+        {
+          "rank": 3,
+          "player": "SERAFIN.",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 4,
+          "player": "Guest052113",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 5,
+          "player": "nikthebest",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 6,
+          "player": "Malak.ru",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 7,
+          "player": "SteamUser1796009091",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 8,
+          "player": "BlendsBiggestCo",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        }
+      ],
+      "completionVerified": false
+    },
+    {
+      "community": "PL",
+      "round": "20465",
+      "name": "Szybkie nocne",
+      "year": null,
+      "source": "https://www.plemiona.pl/page/speed/round/20465/ranking/player",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Chelsea 8",
+          "tribe": "dd",
+          "gamePoints": 26074,
+          "villages": 5
+        },
+        {
+          "rank": 2,
+          "player": "Drmaas",
+          "tribe": "Www",
+          "gamePoints": 16066,
+          "villages": 4
+        },
+        {
+          "rank": 3,
+          "player": "Przepraszam Cie",
+          "tribe": "dd",
+          "gamePoints": 11059,
+          "villages": 5
+        },
+        {
+          "rank": 4,
+          "player": "Dziegietnia31",
+          "tribe": "ZCMC",
+          "gamePoints": 7888,
+          "villages": 2
+        },
+        {
+          "rank": 5,
+          "player": ".NiePoznajesz0na61??",
+          "tribe": "LS",
+          "gamePoints": 4813,
+          "villages": 2
+        },
+        {
+          "rank": 6,
+          "player": "Anunaki",
+          "tribe": "ZCMC",
+          "gamePoints": 4731,
+          "villages": 1
+        },
+        {
+          "rank": 7,
+          "player": "B0N3R0",
+          "tribe": "B0N0",
+          "gamePoints": 4526,
+          "villages": 1
+        },
+        {
+          "rank": 8,
+          "player": "Sugalak",
+          "tribe": "Www",
+          "gamePoints": 3143,
+          "villages": 3
+        },
+        {
+          "rank": 9,
+          "player": "Ona2.0",
+          "tribe": "LS",
+          "gamePoints": 2652,
+          "villages": 1
+        },
+        {
+          "rank": 10,
+          "player": "Kacper II",
+          "tribe": "",
+          "gamePoints": 2242,
+          "villages": 1
+        },
+        {
+          "rank": 11,
+          "player": "PoprostuTumek95",
+          "tribe": "",
+          "gamePoints": 1770,
+          "villages": 1
+        },
+        {
+          "rank": 12,
+          "player": "Ramiroshi",
+          "tribe": "",
+          "gamePoints": 1550,
+          "villages": 1
+        },
+        {
+          "rank": 13,
+          "player": "xVINI7",
+          "tribe": "",
+          "gamePoints": 1146,
+          "villages": 1
+        },
+        {
+          "rank": 14,
+          "player": "ElChapo99",
+          "tribe": "PL",
+          "gamePoints": 975,
+          "villages": 1
+        },
+        {
+          "rank": 15,
+          "player": "yaruciak1",
+          "tribe": "",
+          "gamePoints": 919,
+          "villages": 1
+        },
+        {
+          "rank": 16,
+          "player": "pycek29",
+          "tribe": "",
+          "gamePoints": 752,
+          "villages": 1
+        },
+        {
+          "rank": 17,
+          "player": "czemppp",
+          "tribe": "",
+          "gamePoints": 679,
+          "villages": 1
+        },
+        {
+          "rank": 18,
+          "player": "wader882",
+          "tribe": "",
+          "gamePoints": 671,
+          "villages": 1
+        },
+        {
+          "rank": 19,
+          "player": "fiilez",
+          "tribe": "",
+          "gamePoints": 643,
+          "villages": 1
+        },
+        {
+          "rank": 20,
+          "player": "Lik3",
+          "tribe": "",
+          "gamePoints": 637,
+          "villages": 1
+        },
+        {
+          "rank": 21,
+          "player": "2025lorddzik",
+          "tribe": "",
+          "gamePoints": 596,
+          "villages": 1
+        },
+        {
+          "rank": 22,
+          "player": "Prosto..",
+          "tribe": "",
+          "gamePoints": 540,
+          "villages": 1
+        },
+        {
+          "rank": 23,
+          "player": "Kkappsell",
+          "tribe": "",
+          "gamePoints": 532,
+          "villages": 1
+        },
+        {
+          "rank": 24,
+          "player": "Risayer",
+          "tribe": "",
+          "gamePoints": 526,
+          "villages": 1
+        },
+        {
+          "rank": 25,
+          "player": "Chiro",
+          "tribe": "",
+          "gamePoints": 521,
+          "villages": 1
+        },
+        {
+          "rank": 26,
+          "player": "Ziemniaczek2137",
+          "tribe": "",
+          "gamePoints": 465,
+          "villages": 1
+        },
+        {
+          "rank": 27,
+          "player": "Reusss357",
+          "tribe": "",
+          "gamePoints": 461,
+          "villages": 1
+        },
+        {
+          "rank": 28,
+          "player": "ShoOociK",
+          "tribe": "",
+          "gamePoints": 453,
+          "villages": 1
+        },
+        {
+          "rank": 29,
+          "player": "Akatsuki*",
+          "tribe": "",
+          "gamePoints": 443,
+          "villages": 1
+        },
+        {
+          "rank": 30,
+          "player": "Miki12",
+          "tribe": "",
+          "gamePoints": 433,
+          "villages": 1
+        },
+        {
+          "rank": 31,
+          "player": "vvojtaspl",
+          "tribe": "",
+          "gamePoints": 425,
+          "villages": 1
+        },
+        {
+          "rank": 32,
+          "player": "tschieba",
+          "tribe": "",
+          "gamePoints": 419,
+          "villages": 1
+        },
+        {
+          "rank": 33,
+          "player": "Spajzer",
+          "tribe": "",
+          "gamePoints": 419,
+          "villages": 1
+        },
+        {
+          "rank": 34,
+          "player": "EspaceKing",
+          "tribe": "",
+          "gamePoints": 415,
+          "villages": 1
+        },
+        {
+          "rank": 35,
+          "player": "Patryk gasior",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 36,
+          "player": "Rariko",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 37,
+          "player": "Boberpatryk",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        }
+      ],
+      "completionVerified": false
+    },
+    {
+      "community": "FR",
+      "round": "23143",
+      "name": "103 Duck template :10vs10",
+      "year": null,
+      "source": "https://www.guerretribale.fr/page/speed/round/23143/ranking/player",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Millionaire",
+          "tribe": "Bibi(:",
+          "gamePoints": 3333,
+          "villages": 1
+        },
+        {
+          "rank": 2,
+          "player": "iamnotMillo",
+          "tribe": "Bibi(:",
+          "gamePoints": 3172,
+          "villages": 1
+        },
+        {
+          "rank": 3,
+          "player": "Leoplus",
+          "tribe": "Bibi(:",
+          "gamePoints": 2755,
+          "villages": 1
+        },
+        {
+          "rank": 4,
+          "player": "Morana Battory",
+          "tribe": "dsadsa",
+          "gamePoints": 1023,
+          "villages": 1
+        },
+        {
+          "rank": 5,
+          "player": "profu71",
+          "tribe": "dsadsa",
+          "gamePoints": 962,
+          "villages": 1
+        },
+        {
+          "rank": 6,
+          "player": "- Mr . President *",
+          "tribe": "dsadsa",
+          "gamePoints": 642,
+          "villages": 1
+        }
+      ],
+      "completionVerified": false
+    },
+    {
+      "community": "INT",
+      "round": "9818",
+      "name": "ENS Noble Madness",
+      "year": null,
+      "source": "https://www.tribalwars.net/page/speed/round/9818/ranking/player",
+      "players": [
+        {
+          "rank": 1,
+          "player": "UcanZi",
+          "tribe": "POLICE",
+          "gamePoints": 46843,
+          "villages": 14
+        },
+        {
+          "rank": 2,
+          "player": "Huskay38",
+          "tribe": "POLICE",
+          "gamePoints": 29871,
+          "villages": 10
+        },
+        {
+          "rank": 3,
+          "player": "xXrize53Xx",
+          "tribe": "POLICE",
+          "gamePoints": 4610,
+          "villages": 1
+        },
+        {
+          "rank": 4,
+          "player": "quenerin",
+          "tribe": "",
+          "gamePoints": 845,
+          "villages": 1
+        },
+        {
+          "rank": 5,
+          "player": "Skyer",
+          "tribe": "",
+          "gamePoints": 834,
+          "villages": 1
+        },
+        {
+          "rank": 6,
+          "player": "NEIBRAVO",
+          "tribe": "",
+          "gamePoints": 818,
+          "villages": 1
+        },
+        {
+          "rank": 7,
+          "player": "shadowred2023",
+          "tribe": "",
+          "gamePoints": 692,
+          "villages": 1
+        },
+        {
+          "rank": 8,
+          "player": "VEGAN",
+          "tribe": "",
+          "gamePoints": 668,
+          "villages": 1
+        },
+        {
+          "rank": 9,
+          "player": "ferdieken",
+          "tribe": "",
+          "gamePoints": 656,
+          "villages": 1
+        },
+        {
+          "rank": 10,
+          "player": "danewclinton",
+          "tribe": "",
+          "gamePoints": 630,
+          "villages": 1
+        },
+        {
+          "rank": 11,
+          "player": "Orochimaru-sama",
+          "tribe": "",
+          "gamePoints": 606,
+          "villages": 1
+        },
+        {
+          "rank": 12,
+          "player": "Guest421721",
+          "tribe": "",
+          "gamePoints": 604,
+          "villages": 1
+        },
+        {
+          "rank": 13,
+          "player": "dark siver",
+          "tribe": "",
+          "gamePoints": 593,
+          "villages": 1
+        },
+        {
+          "rank": 14,
+          "player": "JKSPORTSROCKET",
+          "tribe": "",
+          "gamePoints": 571,
+          "villages": 1
+        },
+        {
+          "rank": 15,
+          "player": "bhlw",
+          "tribe": "",
+          "gamePoints": 567,
+          "villages": 1
+        },
+        {
+          "rank": 16,
+          "player": "Rommalxii",
+          "tribe": "",
+          "gamePoints": 563,
+          "villages": 1
+        },
+        {
+          "rank": 17,
+          "player": "Flying Dutchman",
+          "tribe": "",
+          "gamePoints": 553,
+          "villages": 1
+        },
+        {
+          "rank": 18,
+          "player": "ueeppa",
+          "tribe": "",
+          "gamePoints": 548,
+          "villages": 1
+        },
+        {
+          "rank": 19,
+          "player": "RobertGerm",
+          "tribe": "",
+          "gamePoints": 530,
+          "villages": 1
+        },
+        {
+          "rank": 20,
+          "player": "coeppi",
+          "tribe": "",
+          "gamePoints": 524,
+          "villages": 1
+        },
+        {
+          "rank": 21,
+          "player": "Winters32",
+          "tribe": "",
+          "gamePoints": 524,
+          "villages": 1
+        },
+        {
+          "rank": 22,
+          "player": "tschieba",
+          "tribe": "",
+          "gamePoints": 524,
+          "villages": 1
+        },
+        {
+          "rank": 23,
+          "player": "KINGOFALBA",
+          "tribe": "TURK",
+          "gamePoints": 524,
+          "villages": 1
+        },
+        {
+          "rank": 24,
+          "player": "Nulis011",
+          "tribe": "",
+          "gamePoints": 524,
+          "villages": 1
+        },
+        {
+          "rank": 25,
+          "player": "endocrine",
+          "tribe": "",
+          "gamePoints": 524,
+          "villages": 1
+        },
+        {
+          "rank": 26,
+          "player": "oceanown96",
+          "tribe": "",
+          "gamePoints": 524,
+          "villages": 1
+        },
+        {
+          "rank": 27,
+          "player": "taksh2055",
+          "tribe": "",
+          "gamePoints": 524,
+          "villages": 1
+        },
+        {
+          "rank": 28,
+          "player": "nightkiss",
+          "tribe": "",
+          "gamePoints": 524,
+          "villages": 1
+        },
+        {
+          "rank": 29,
+          "player": "Speedy*",
+          "tribe": "",
+          "gamePoints": 524,
+          "villages": 1
+        },
+        {
+          "rank": 30,
+          "player": "Adrian1395",
+          "tribe": "",
+          "gamePoints": 524,
+          "villages": 1
+        },
+        {
+          "rank": 31,
+          "player": "Mr.Rabbit",
+          "tribe": "",
+          "gamePoints": 524,
+          "villages": 1
+        },
+        {
+          "rank": 32,
+          "player": "hhfg",
+          "tribe": "",
+          "gamePoints": 524,
+          "villages": 1
+        },
+        {
+          "rank": 33,
+          "player": "RONNY HO",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 34,
+          "player": "RyanPutter",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 35,
+          "player": "Torkoal",
+          "tribe": "AVG",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 36,
+          "player": "astrea.TR",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 37,
+          "player": "funny555",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 38,
+          "player": "Goofy**",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 39,
+          "player": "suiangel",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 40,
+          "player": "2301*",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 41,
+          "player": "shiraki01",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 42,
+          "player": "Gronk53",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 43,
+          "player": "HeavenlyDemon",
+          "tribe": "AVG",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 44,
+          "player": "WillyJ2",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 45,
+          "player": "Saus Kacang",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        }
+      ],
+      "completionVerified": false
     }
   ]
 }
