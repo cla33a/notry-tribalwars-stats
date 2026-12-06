@@ -2086,5 +2086,69 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9988/ranking/player",
     "players": []
+  },
+  "US:701": {
+    "community": "US",
+    "round": "701",
+    "name": "USS Simple Round",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/701/ranking/player",
+    "players": []
+  },
+  "US:702": {
+    "community": "US",
+    "round": "702",
+    "name": "USS Elimination",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/702/ranking/player",
+    "players": []
+  },
+  "UK:12888": {
+    "community": "UK",
+    "round": "12888",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12888/ranking/player",
+    "players": []
+  },
+  "PL:20416": {
+    "community": "PL",
+    "round": "20416",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20416/ranking/player",
+    "players": []
+  },
+  "FR:23139": {
+    "community": "FR",
+    "round": "23139",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23139/ranking/player",
+    "players": []
+  },
+  "NL:8082": {
+    "community": "NL",
+    "round": "8082",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8082/ranking/player",
+    "players": []
+  },
+  "INT:10001": {
+    "community": "INT",
+    "round": "10001",
+    "name": "ENS - Big Tribe Battle (4hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10001/ranking/player",
+    "players": []
+  },
+  "INT:10014": {
+    "community": "INT",
+    "round": "10014",
+    "name": "ENS - Quick Battle (2hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10014/ranking/player",
+    "players": []
   }
 }
