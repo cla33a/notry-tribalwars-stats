@@ -1878,5 +1878,101 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9923/ranking/player",
     "players": []
+  },
+  "US:699": {
+    "community": "US",
+    "round": "699",
+    "name": "USS Tournament Settings",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/699/ranking/player",
+    "players": []
+  },
+  "UK:12836": {
+    "community": "UK",
+    "round": "12836",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12836/ranking/player",
+    "players": []
+  },
+  "PL:20401": {
+    "community": "PL",
+    "round": "20401",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20401/ranking/player",
+    "players": []
+  },
+  "PL:20406": {
+    "community": "PL",
+    "round": "20406",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20406/ranking/player",
+    "players": []
+  },
+  "BR:13173": {
+    "community": "BR",
+    "round": "13173",
+    "name": "Os Conquistadores!",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13173/ranking/player",
+    "players": []
+  },
+  "FR:23138": {
+    "community": "FR",
+    "round": "23138",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23138/ranking/player",
+    "players": []
+  },
+  "FR:23148": {
+    "community": "FR",
+    "round": "23148",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23148/ranking/player",
+    "players": []
+  },
+  "NL:8080": {
+    "community": "NL",
+    "round": "8080",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8080/ranking/player",
+    "players": []
+  },
+  "PT:10223": {
+    "community": "PT",
+    "round": "10223",
+    "name": "Anomalia",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10223/ranking/player",
+    "players": []
+  },
+  "ES:12252": {
+    "community": "ES",
+    "round": "12252",
+    "name": "Gustaf Imperium",
+    "year": null,
+    "source": "https://www.guerrastribales.es/page/speed/round/12252/ranking/player",
+    "players": []
+  },
+  "INT:9936": {
+    "community": "INT",
+    "round": "9936",
+    "name": "ENS - Solo Bash (2 Village)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9936/ranking/player",
+    "players": []
+  },
+  "INT:9949": {
+    "community": "INT",
+    "round": "9949",
+    "name": "ENS - Classic (3hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9949/ranking/player",
+    "players": []
   }
 }
