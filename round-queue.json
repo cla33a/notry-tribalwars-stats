@@ -2150,5 +2150,37 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/10014/ranking/player",
     "players": []
+  },
+  "US:703": {
+    "community": "US",
+    "round": "703",
+    "name": "USS Instabuild",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/703/ranking/player",
+    "players": []
+  },
+  "UK:12901": {
+    "community": "UK",
+    "round": "12901",
+    "name": "5 day N7",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12901/ranking/player",
+    "players": []
+  },
+  "ES:12253": {
+    "community": "ES",
+    "round": "12253",
+    "name": "Gustaf Imperium",
+    "year": null,
+    "source": "https://www.guerrastribales.es/page/speed/round/12253/ranking/player",
+    "players": []
+  },
+  "INT:10027": {
+    "community": "INT",
+    "round": "10027",
+    "name": "ENS - Classic (3hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10027/ranking/player",
+    "players": []
   }
 }
