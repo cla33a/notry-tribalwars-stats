@@ -2182,5 +2182,45 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/10027/ranking/player",
     "players": []
+  },
+  "UK:12914": {
+    "community": "UK",
+    "round": "12914",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12914/ranking/player",
+    "players": []
+  },
+  "UK:12927": {
+    "community": "UK",
+    "round": "12927",
+    "name": "6hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12927/ranking/player",
+    "players": []
+  },
+  "UK:12940": {
+    "community": "UK",
+    "round": "12940",
+    "name": "7hr N1",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12940/ranking/player",
+    "players": []
+  },
+  "PL:20421": {
+    "community": "PL",
+    "round": "20421",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20421/ranking/player",
+    "players": []
+  },
+  "PL:20426": {
+    "community": "PL",
+    "round": "20426",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20426/ranking/player",
+    "players": []
   }
 }
