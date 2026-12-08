@@ -2222,5 +2222,109 @@
     "year": null,
     "source": "https://www.plemiona.pl/page/speed/round/20426/ranking/player",
     "players": []
+  },
+  "US:704": {
+    "community": "US",
+    "round": "704",
+    "name": "USS Simple level 3",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/704/ranking/player",
+    "players": []
+  },
+  "US:705": {
+    "community": "US",
+    "round": "705",
+    "name": "USS Full Build",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/705/ranking/player",
+    "players": []
+  },
+  "US:706": {
+    "community": "US",
+    "round": "706",
+    "name": "USS Cheap Nobles",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/706/ranking/player",
+    "players": []
+  },
+  "UK:12953": {
+    "community": "UK",
+    "round": "12953",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12953/ranking/player",
+    "players": []
+  },
+  "PL:20431": {
+    "community": "PL",
+    "round": "20431",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20431/ranking/player",
+    "players": []
+  },
+  "NL:8083": {
+    "community": "NL",
+    "round": "8083",
+    "name": "NLS (Kata)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8083/ranking/player",
+    "players": []
+  },
+  "PT:10227": {
+    "community": "PT",
+    "round": "10227",
+    "name": "Cada um por si!",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10227/ranking/player",
+    "players": []
+  },
+  "CZ:25787": {
+    "community": "CZ",
+    "round": "25787",
+    "name": "26-1111 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25787/ranking/player",
+    "players": []
+  },
+  "CZ:25788": {
+    "community": "CZ",
+    "round": "25788",
+    "name": "26-1112 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25788/ranking/player",
+    "players": []
+  },
+  "CZ:25789": {
+    "community": "CZ",
+    "round": "25789",
+    "name": "26-1113 Seznamovací (6)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25789/ranking/player",
+    "players": []
+  },
+  "CZ:25790": {
+    "community": "CZ",
+    "round": "25790",
+    "name": "26-1114 Noční Blesk (3)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25790/ranking/player",
+    "players": []
+  },
+  "INT:10040": {
+    "community": "INT",
+    "round": "10040",
+    "name": "ENS Goin' Solo",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10040/ranking/player",
+    "players": []
+  },
+  "INT:10053": {
+    "community": "INT",
+    "round": "10053",
+    "name": "ENS No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10053/ranking/player",
+    "players": []
   }
 }
