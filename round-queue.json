@@ -2326,5 +2326,77 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/10053/ranking/player",
     "players": []
+  },
+  "UK:12966": {
+    "community": "UK",
+    "round": "12966",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12966/ranking/player",
+    "players": []
+  },
+  "UK:12979": {
+    "community": "UK",
+    "round": "12979",
+    "name": "4hr HP 5 village start",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12979/ranking/player",
+    "players": []
+  },
+  "PL:20436": {
+    "community": "PL",
+    "round": "20436",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20436/ranking/player",
+    "players": []
+  },
+  "PL:20441": {
+    "community": "PL",
+    "round": "20441",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20441/ranking/player",
+    "players": []
+  },
+  "PT:10231": {
+    "community": "PT",
+    "round": "10231",
+    "name": "Benedictus",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10231/ranking/player",
+    "players": []
+  },
+  "PT:10239": {
+    "community": "PT",
+    "round": "10239",
+    "name": "Insónia!",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10239/ranking/player",
+    "players": []
+  },
+  "PT:10235": {
+    "community": "PT",
+    "round": "10235",
+    "name": "Krampus",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10235/ranking/player",
+    "players": []
+  },
+  "INT:10066": {
+    "community": "INT",
+    "round": "10066",
+    "name": "ENS Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10066/ranking/player",
+    "players": []
+  },
+  "INT:10079": {
+    "community": "INT",
+    "round": "10079",
+    "name": "ENS Cata",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10079/ranking/player",
+    "players": []
   }
 }
