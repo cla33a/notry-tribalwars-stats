@@ -2478,5 +2478,45 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/10092/ranking/player",
     "players": []
+  },
+  "UK:13018": {
+    "community": "UK",
+    "round": "13018",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13018/ranking/player",
+    "players": []
+  },
+  "UK:13031": {
+    "community": "UK",
+    "round": "13031",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13031/ranking/player",
+    "players": []
+  },
+  "PL:20451": {
+    "community": "PL",
+    "round": "20451",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20451/ranking/player",
+    "players": []
+  },
+  "INT:10105": {
+    "community": "INT",
+    "round": "10105",
+    "name": "ENS - Solo Bash (2 Village)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10105/ranking/player",
+    "players": []
+  },
+  "INT:10118": {
+    "community": "INT",
+    "round": "10118",
+    "name": "ENS Cluster",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10118/ranking/player",
+    "players": []
   }
 }
