@@ -2398,5 +2398,85 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/10079/ranking/player",
     "players": []
+  },
+  "US:707": {
+    "community": "US",
+    "round": "707",
+    "name": "USS Blood and Bone",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/707/ranking/player",
+    "players": []
+  },
+  "UK:12992": {
+    "community": "UK",
+    "round": "12992",
+    "name": "8hr N3",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12992/ranking/player",
+    "players": []
+  },
+  "UK:13005": {
+    "community": "UK",
+    "round": "13005",
+    "name": "6hr N1 No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13005/ranking/player",
+    "players": []
+  },
+  "PL:20446": {
+    "community": "PL",
+    "round": "20446",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20446/ranking/player",
+    "players": []
+  },
+  "NL:8084": {
+    "community": "NL",
+    "round": "8084",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8084/ranking/player",
+    "players": []
+  },
+  "CZ:25791": {
+    "community": "CZ",
+    "round": "25791",
+    "name": "26-1115 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25791/ranking/player",
+    "players": []
+  },
+  "CZ:25792": {
+    "community": "CZ",
+    "round": "25792",
+    "name": "26-1116 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25792/ranking/player",
+    "players": []
+  },
+  "CZ:25793": {
+    "community": "CZ",
+    "round": "25793",
+    "name": "26-1117 UltraBlesk (5)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25793/ranking/player",
+    "players": []
+  },
+  "CZ:25794": {
+    "community": "CZ",
+    "round": "25794",
+    "name": "26-1118 Blesk (3)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25794/ranking/player",
+    "players": []
+  },
+  "INT:10092": {
+    "community": "INT",
+    "round": "10092",
+    "name": "ENS - Quick Battle (2hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10092/ranking/player",
+    "players": []
   }
 }
