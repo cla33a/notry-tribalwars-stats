@@ -2518,5 +2518,125 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/10118/ranking/player",
     "players": []
+  },
+  "US:708": {
+    "community": "US",
+    "round": "708",
+    "name": "USS Smart Farm",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/708/ranking/player",
+    "players": []
+  },
+  "US:709": {
+    "community": "US",
+    "round": "709",
+    "name": "USS BIG",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/709/ranking/player",
+    "players": []
+  },
+  "US:710": {
+    "community": "US",
+    "round": "710",
+    "name": "USS No Pain No Gain",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/710/ranking/player",
+    "players": []
+  },
+  "PL:20456": {
+    "community": "PL",
+    "round": "20456",
+    "name": "Szybkie niezwykła",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20456/ranking/player",
+    "players": []
+  },
+  "PL:20461": {
+    "community": "PL",
+    "round": "20461",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20461/ranking/player",
+    "players": []
+  },
+  "BR:13258": {
+    "community": "BR",
+    "round": "13258",
+    "name": "Rodada Reservada",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13258/ranking/player",
+    "players": []
+  },
+  "NL:8085": {
+    "community": "NL",
+    "round": "8085",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8085/ranking/player",
+    "players": []
+  },
+  "CZ:25795": {
+    "community": "CZ",
+    "round": "25795",
+    "name": "26-1119 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25795/ranking/player",
+    "players": []
+  },
+  "CZ:25796": {
+    "community": "CZ",
+    "round": "25796",
+    "name": "26-1120 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25796/ranking/player",
+    "players": []
+  },
+  "CZ:25797": {
+    "community": "CZ",
+    "round": "25797",
+    "name": "26-1121 Překvapení (5)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25797/ranking/player",
+    "players": []
+  },
+  "CZ:25798": {
+    "community": "CZ",
+    "round": "25798",
+    "name": "26-1122 MiniBlesk (2:40)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25798/ranking/player",
+    "players": []
+  },
+  "INT:10131": {
+    "community": "INT",
+    "round": "10131",
+    "name": "ENS Ultra",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10131/ranking/player",
+    "players": []
+  },
+  "INT:10144": {
+    "community": "INT",
+    "round": "10144",
+    "name": "ENS - Big Tribe Battle (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10144/ranking/player",
+    "players": []
+  },
+  "INT:10157": {
+    "community": "INT",
+    "round": "10157",
+    "name": "ENS - Quick Battle (2hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10157/ranking/player",
+    "players": []
+  },
+  "INT:10170": {
+    "community": "INT",
+    "round": "10170",
+    "name": "ENS - Chaos (2hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10170/ranking/player",
+    "players": []
   }
 }
