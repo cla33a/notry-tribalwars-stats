@@ -2638,5 +2638,101 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/10170/ranking/player",
     "players": []
+  },
+  "US:711": {
+    "community": "US",
+    "round": "711",
+    "name": "USS Taste of Speed",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/711/ranking/player",
+    "players": []
+  },
+  "PL:20466": {
+    "community": "PL",
+    "round": "20466",
+    "name": "Szybkie nocne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20466/ranking/player",
+    "players": []
+  },
+  "PL:20471": {
+    "community": "PL",
+    "round": "20471",
+    "name": "Szybkie dzienne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20471/ranking/player",
+    "players": []
+  },
+  "PL:20476": {
+    "community": "PL",
+    "round": "20476",
+    "name": "Szybkie niezwykła",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20476/ranking/player",
+    "players": []
+  },
+  "NL:8086": {
+    "community": "NL",
+    "round": "8086",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8086/ranking/player",
+    "players": []
+  },
+  "CZ:25799": {
+    "community": "CZ",
+    "round": "25799",
+    "name": "26-1123 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25799/ranking/player",
+    "players": []
+  },
+  "CZ:25800": {
+    "community": "CZ",
+    "round": "25800",
+    "name": "26-1124 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25800/ranking/player",
+    "players": []
+  },
+  "CZ:25801": {
+    "community": "CZ",
+    "round": "25801",
+    "name": "26-1125 MaxiBlesk (6)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25801/ranking/player",
+    "players": []
+  },
+  "CZ:25802": {
+    "community": "CZ",
+    "round": "25802",
+    "name": "26-1126 MiniBlesk (2)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25802/ranking/player",
+    "players": []
+  },
+  "INT:10183": {
+    "community": "INT",
+    "round": "10183",
+    "name": "ENS Bash",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10183/ranking/player",
+    "players": []
+  },
+  "INT:10196": {
+    "community": "INT",
+    "round": "10196",
+    "name": "ENS Taste of Speed",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10196/ranking/player",
+    "players": []
+  },
+  "INT:10209": {
+    "community": "INT",
+    "round": "10209",
+    "name": "ENS Lvl 3 Cluster No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10209/ranking/player",
+    "players": []
   }
 }
