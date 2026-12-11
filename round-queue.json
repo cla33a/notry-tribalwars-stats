@@ -2734,5 +2734,45 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/10209/ranking/player",
     "players": []
+  },
+  "US:712": {
+    "community": "US",
+    "round": "712",
+    "name": "USS Full Rescources",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/712/ranking/player",
+    "players": []
+  },
+  "US:713": {
+    "community": "US",
+    "round": "713",
+    "name": "USS Madness",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/713/ranking/player",
+    "players": []
+  },
+  "INT:10222": {
+    "community": "INT",
+    "round": "10222",
+    "name": "ENS Noble Madness",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10222/ranking/player",
+    "players": []
+  },
+  "INT:10235": {
+    "community": "INT",
+    "round": "10235",
+    "name": "ENS - Barbler (4hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10235/ranking/player",
+    "players": []
+  },
+  "INT:10248": {
+    "community": "INT",
+    "round": "10248",
+    "name": "ENS - Quick Battle (2hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10248/ranking/player",
+    "players": []
   }
 }
