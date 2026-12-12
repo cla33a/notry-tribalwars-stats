@@ -2774,5 +2774,141 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/10248/ranking/player",
     "players": []
+  },
+  "US:714": {
+    "community": "US",
+    "round": "714",
+    "name": "USS Double trouble",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/714/ranking/player",
+    "players": []
+  },
+  "US:715": {
+    "community": "US",
+    "round": "715",
+    "name": "USS Classic 400sp",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/715/ranking/player",
+    "players": []
+  },
+  "US:716": {
+    "community": "US",
+    "round": "716",
+    "name": "USS Instabuild",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/716/ranking/player",
+    "players": []
+  },
+  "BR:13250": {
+    "community": "BR",
+    "round": "13250",
+    "name": "Velhos tempos",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13250/ranking/player",
+    "players": []
+  },
+  "BR:13255": {
+    "community": "BR",
+    "round": "13255",
+    "name": "Bash Round",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13255/ranking/player",
+    "players": []
+  },
+  "BR:13231": {
+    "community": "BR",
+    "round": "13231",
+    "name": "Insônia N9",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13231/ranking/player",
+    "players": []
+  },
+  "BR:13236": {
+    "community": "BR",
+    "round": "13236",
+    "name": "Desafiador",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13236/ranking/player",
+    "players": []
+  },
+  "BR:13241": {
+    "community": "BR",
+    "round": "13241",
+    "name": "O Carnificador",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13241/ranking/player",
+    "players": []
+  },
+  "NL:8087": {
+    "community": "NL",
+    "round": "8087",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8087/ranking/player",
+    "players": []
+  },
+  "CZ:25803": {
+    "community": "CZ",
+    "round": "25803",
+    "name": "26-1127 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25803/ranking/player",
+    "players": []
+  },
+  "CZ:25804": {
+    "community": "CZ",
+    "round": "25804",
+    "name": "26-1128 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25804/ranking/player",
+    "players": []
+  },
+  "CZ:25805": {
+    "community": "CZ",
+    "round": "25805",
+    "name": "26-1129 Bleskový den (24)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25805/ranking/player",
+    "players": []
+  },
+  "INT:10261": {
+    "community": "INT",
+    "round": "10261",
+    "name": "ENS Multi Village (2 Villages)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10261/ranking/player",
+    "players": []
+  },
+  "INT:10274": {
+    "community": "INT",
+    "round": "10274",
+    "name": "ENS - L8 12hr Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10274/ranking/player",
+    "players": []
+  },
+  "INT:10287": {
+    "community": "INT",
+    "round": "10287",
+    "name": "ENS Taste of Speed",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10287/ranking/player",
+    "players": []
+  },
+  "INT:10300": {
+    "community": "INT",
+    "round": "10300",
+    "name": "ENS Goin' Solo",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10300/ranking/player",
+    "players": []
+  },
+  "INT:10313": {
+    "community": "INT",
+    "round": "10313",
+    "name": "ENS - Chaos (2hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10313/ranking/player",
+    "players": []
   }
 }
