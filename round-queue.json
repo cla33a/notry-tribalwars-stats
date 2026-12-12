@@ -2910,5 +2910,125 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/10313/ranking/player",
     "players": []
+  },
+  "US:717": {
+    "community": "US",
+    "round": "717",
+    "name": "USS Simple Round",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/717/ranking/player",
+    "players": []
+  },
+  "BR:13246": {
+    "community": "BR",
+    "round": "13246",
+    "name": "Em Equipe",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13246/ranking/player",
+    "players": []
+  },
+  "FR:23150": {
+    "community": "FR",
+    "round": "23150",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23150/ranking/player",
+    "players": []
+  },
+  "FR:23151": {
+    "community": "FR",
+    "round": "23151",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23151/ranking/player",
+    "players": []
+  },
+  "FR:23152": {
+    "community": "FR",
+    "round": "23152",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23152/ranking/player",
+    "players": []
+  },
+  "FR:23153": {
+    "community": "FR",
+    "round": "23153",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23153/ranking/player",
+    "players": []
+  },
+  "FR:23154": {
+    "community": "FR",
+    "round": "23154",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23154/ranking/player",
+    "players": []
+  },
+  "FR:23155": {
+    "community": "FR",
+    "round": "23155",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23155/ranking/player",
+    "players": []
+  },
+  "FR:23156": {
+    "community": "FR",
+    "round": "23156",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23156/ranking/player",
+    "players": []
+  },
+  "FR:23157": {
+    "community": "FR",
+    "round": "23157",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23157/ranking/player",
+    "players": []
+  },
+  "NL:8088": {
+    "community": "NL",
+    "round": "8088",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8088/ranking/player",
+    "players": []
+  },
+  "NL:8089": {
+    "community": "NL",
+    "round": "8089",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8089/ranking/player",
+    "players": []
+  },
+  "INT:10326": {
+    "community": "INT",
+    "round": "10326",
+    "name": "ENS - Big Tribe Battle (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10326/ranking/player",
+    "players": []
+  },
+  "INT:10339": {
+    "community": "INT",
+    "round": "10339",
+    "name": "ENS - Solo Bash (2 Village)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10339/ranking/player",
+    "players": []
+  },
+  "INT:10352": {
+    "community": "INT",
+    "round": "10352",
+    "name": "ENS - Classic (3hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10352/ranking/player",
+    "players": []
   }
 }
