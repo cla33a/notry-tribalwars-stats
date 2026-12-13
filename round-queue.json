@@ -3030,5 +3030,45 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/10352/ranking/player",
     "players": []
+  },
+  "US:718": {
+    "community": "US",
+    "round": "718",
+    "name": "USS Fast Bash",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/718/ranking/player",
+    "players": []
+  },
+  "US:719": {
+    "community": "US",
+    "round": "719",
+    "name": "USS Cheap Nobles",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/719/ranking/player",
+    "players": []
+  },
+  "INT:10365": {
+    "community": "INT",
+    "round": "10365",
+    "name": "ENS - L7 No Haul (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10365/ranking/player",
+    "players": []
+  },
+  "INT:10378": {
+    "community": "INT",
+    "round": "10378",
+    "name": "ENS Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10378/ranking/player",
+    "players": []
+  },
+  "INT:10391": {
+    "community": "INT",
+    "round": "10391",
+    "name": "ENS - Quick Battle (2hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10391/ranking/player",
+    "players": []
   }
 }
