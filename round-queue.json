@@ -3070,5 +3070,165 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/10391/ranking/player",
     "players": []
+  },
+  "US:720": {
+    "community": "US",
+    "round": "720",
+    "name": "USS Full Build",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/720/ranking/player",
+    "players": []
+  },
+  "US:721": {
+    "community": "US",
+    "round": "721",
+    "name": "USS Blood and Bone",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/721/ranking/player",
+    "players": []
+  },
+  "PL:20477": {
+    "community": "PL",
+    "round": "20477",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20477/ranking/player",
+    "players": []
+  },
+  "PL:20482": {
+    "community": "PL",
+    "round": "20482",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20482/ranking/player",
+    "players": []
+  },
+  "PL:20487": {
+    "community": "PL",
+    "round": "20487",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20487/ranking/player",
+    "players": []
+  },
+  "PL:20492": {
+    "community": "PL",
+    "round": "20492",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20492/ranking/player",
+    "players": []
+  },
+  "PL:20497": {
+    "community": "PL",
+    "round": "20497",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20497/ranking/player",
+    "players": []
+  },
+  "PL:20502": {
+    "community": "PL",
+    "round": "20502",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20502/ranking/player",
+    "players": []
+  },
+  "PL:20507": {
+    "community": "PL",
+    "round": "20507",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20507/ranking/player",
+    "players": []
+  },
+  "PL:20512": {
+    "community": "PL",
+    "round": "20512",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20512/ranking/player",
+    "players": []
+  },
+  "PL:20517": {
+    "community": "PL",
+    "round": "20517",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20517/ranking/player",
+    "players": []
+  },
+  "PL:20522": {
+    "community": "PL",
+    "round": "20522",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20522/ranking/player",
+    "players": []
+  },
+  "BR:13259": {
+    "community": "BR",
+    "round": "13259",
+    "name": "Os Conquistadores!",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13259/ranking/player",
+    "players": []
+  },
+  "NL:8090": {
+    "community": "NL",
+    "round": "8090",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8090/ranking/player",
+    "players": []
+  },
+  "NL:8091": {
+    "community": "NL",
+    "round": "8091",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8091/ranking/player",
+    "players": []
+  },
+  "CZ:25808": {
+    "community": "CZ",
+    "round": "25808",
+    "name": "26-1132 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25808/ranking/player",
+    "players": []
+  },
+  "CZ:25809": {
+    "community": "CZ",
+    "round": "25809",
+    "name": "26-1133 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25809/ranking/player",
+    "players": []
+  },
+  "CZ:25810": {
+    "community": "CZ",
+    "round": "25810",
+    "name": "26-1134 RetroBlesk (5)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25810/ranking/player",
+    "players": []
+  },
+  "CZ:25811": {
+    "community": "CZ",
+    "round": "25811",
+    "name": "26-1135 Noční Blesk (3)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25811/ranking/player",
+    "players": []
+  },
+  "INT:10404": {
+    "community": "INT",
+    "round": "10404",
+    "name": "ENS - Chaos (2hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10404/ranking/player",
+    "players": []
   }
 }
