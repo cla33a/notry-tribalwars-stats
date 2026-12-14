@@ -3230,5 +3230,45 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/10404/ranking/player",
     "players": []
+  },
+  "US:722": {
+    "community": "US",
+    "round": "722",
+    "name": "USS Simple level 3",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/722/ranking/player",
+    "players": []
+  },
+  "PL:20527": {
+    "community": "PL",
+    "round": "20527",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20527/ranking/player",
+    "players": []
+  },
+  "INT:10417": {
+    "community": "INT",
+    "round": "10417",
+    "name": "ENS Taste of Speed",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10417/ranking/player",
+    "players": []
+  },
+  "INT:10430": {
+    "community": "INT",
+    "round": "10430",
+    "name": "ENS Noble Madness",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10430/ranking/player",
+    "players": []
+  },
+  "INT:10443": {
+    "community": "INT",
+    "round": "10443",
+    "name": "ENS - Solo Bash (2 Village)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/10443/ranking/player",
+    "players": []
   }
 }
