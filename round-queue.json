@@ -3270,5 +3270,157 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/10443/ranking/player",
     "players": []
+  },
+  "US:723": {
+    "community": "US",
+    "round": "723",
+    "name": "USS No Pain No Gain",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/723/ranking/player",
+    "players": []
+  },
+  "US:724": {
+    "community": "US",
+    "round": "724",
+    "name": "USS Smart Farm",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/724/ranking/player",
+    "players": []
+  },
+  "US:725": {
+    "community": "US",
+    "round": "725",
+    "name": "USS Elimination",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/725/ranking/player",
+    "players": []
+  },
+  "UK:13044": {
+    "community": "UK",
+    "round": "13044",
+    "name": "6hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13044/ranking/player",
+    "players": []
+  },
+  "UK:13057": {
+    "community": "UK",
+    "round": "13057",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13057/ranking/player",
+    "players": []
+  },
+  "UK:13070": {
+    "community": "UK",
+    "round": "13070",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13070/ranking/player",
+    "players": []
+  },
+  "PL:20532": {
+    "community": "PL",
+    "round": "20532",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20532/ranking/player",
+    "players": []
+  },
+  "PL:20538": {
+    "community": "PL",
+    "round": "20538",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20538/ranking/player",
+    "players": []
+  },
+  "PL:20543": {
+    "community": "PL",
+    "round": "20543",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20543/ranking/player",
+    "players": []
+  },
+  "NL:8092": {
+    "community": "NL",
+    "round": "8092",
+    "name": "NLS (Speed) Kerstronde",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8092/ranking/player",
+    "players": []
+  },
+  "CZ:25812": {
+    "community": "CZ",
+    "round": "25812",
+    "name": "26-1136 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25812/ranking/player",
+    "players": []
+  },
+  "CZ:25813": {
+    "community": "CZ",
+    "round": "25813",
+    "name": "26-1137 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25813/ranking/player",
+    "players": []
+  },
+  "CZ:25814": {
+    "community": "CZ",
+    "round": "25814",
+    "name": "26-1138 MaxiBlesk (6)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25814/ranking/player",
+    "players": []
+  },
+  "CZ:25815": {
+    "community": "CZ",
+    "round": "25815",
+    "name": "26-1139 MiniBlesk (2)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25815/ranking/player",
+    "players": []
+  },
+  "INT:8531": {
+    "community": "INT",
+    "round": "8531",
+    "name": "ENS - L7 No Haul (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8531/ranking/player",
+    "players": []
+  },
+  "INT:8544": {
+    "community": "INT",
+    "round": "8544",
+    "name": "ENS No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8544/ranking/player",
+    "players": []
+  },
+  "INT:8557": {
+    "community": "INT",
+    "round": "8557",
+    "name": "ENS - Chaos (2hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8557/ranking/player",
+    "players": []
+  },
+  "INT:8570": {
+    "community": "INT",
+    "round": "8570",
+    "name": "ENS - Barbler (4hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8570/ranking/player",
+    "players": []
+  },
+  "INT:8583": {
+    "community": "INT",
+    "round": "8583",
+    "name": "ENS - Big Tribe Battle (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8583/ranking/player",
+    "players": []
   }
 }
