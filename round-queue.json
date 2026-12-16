@@ -3566,5 +3566,45 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8648/ranking/player",
     "players": []
+  },
+  "UK:13135": {
+    "community": "UK",
+    "round": "13135",
+    "name": "4hr N1 No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13135/ranking/player",
+    "players": []
+  },
+  "PL:20558": {
+    "community": "PL",
+    "round": "20558",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20558/ranking/player",
+    "players": []
+  },
+  "PL:20563": {
+    "community": "PL",
+    "round": "20563",
+    "name": "Szybkie niezwykła",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20563/ranking/player",
+    "players": []
+  },
+  "INT:8661": {
+    "community": "INT",
+    "round": "8661",
+    "name": "ENS Barbler",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8661/ranking/player",
+    "players": []
+  },
+  "INT:8674": {
+    "community": "INT",
+    "round": "8674",
+    "name": "ENS - Quick Battle (2hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8674/ranking/player",
+    "players": []
   }
 }
