@@ -3422,5 +3422,149 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8583/ranking/player",
     "players": []
+  },
+  "US:726": {
+    "community": "US",
+    "round": "726",
+    "name": "USS Tournament Settings",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/726/ranking/player",
+    "players": []
+  },
+  "US:727": {
+    "community": "US",
+    "round": "727",
+    "name": "USS Taste of Speed",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/727/ranking/player",
+    "players": []
+  },
+  "US:728": {
+    "community": "US",
+    "round": "728",
+    "name": "USS Double trouble",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/728/ranking/player",
+    "players": []
+  },
+  "UK:13083": {
+    "community": "UK",
+    "round": "13083",
+    "name": "4hr N4 No barb conquer",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13083/ranking/player",
+    "players": []
+  },
+  "UK:13096": {
+    "community": "UK",
+    "round": "13096",
+    "name": "8hr N3 No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13096/ranking/player",
+    "players": []
+  },
+  "UK:13109": {
+    "community": "UK",
+    "round": "13109",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13109/ranking/player",
+    "players": []
+  },
+  "UK:13122": {
+    "community": "UK",
+    "round": "13122",
+    "name": "4hr N1 No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13122/ranking/player",
+    "players": []
+  },
+  "PL:20548": {
+    "community": "PL",
+    "round": "20548",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20548/ranking/player",
+    "players": []
+  },
+  "PL:20553": {
+    "community": "PL",
+    "round": "20553",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20553/ranking/player",
+    "players": []
+  },
+  "CZ:25816": {
+    "community": "CZ",
+    "round": "25816",
+    "name": "26-1140 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25816/ranking/player",
+    "players": []
+  },
+  "CZ:25817": {
+    "community": "CZ",
+    "round": "25817",
+    "name": "26-1141 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25817/ranking/player",
+    "players": []
+  },
+  "CZ:25818": {
+    "community": "CZ",
+    "round": "25818",
+    "name": "26-1142 Seznamovací (6)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25818/ranking/player",
+    "players": []
+  },
+  "CZ:25819": {
+    "community": "CZ",
+    "round": "25819",
+    "name": "26-1143 Noční Blesk (3)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25819/ranking/player",
+    "players": []
+  },
+  "INT:8596": {
+    "community": "INT",
+    "round": "8596",
+    "name": "ENS - Solo Bash (2 Village)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8596/ranking/player",
+    "players": []
+  },
+  "INT:8609": {
+    "community": "INT",
+    "round": "8609",
+    "name": "ENS - Classic (3hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8609/ranking/player",
+    "players": []
+  },
+  "INT:8622": {
+    "community": "INT",
+    "round": "8622",
+    "name": "ENS No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8622/ranking/player",
+    "players": []
+  },
+  "INT:8635": {
+    "community": "INT",
+    "round": "8635",
+    "name": "ENS - Quick Battle (2hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8635/ranking/player",
+    "players": []
+  },
+  "INT:8648": {
+    "community": "INT",
+    "round": "8648",
+    "name": "ENS - Chaos (2hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8648/ranking/player",
+    "players": []
   }
 }
