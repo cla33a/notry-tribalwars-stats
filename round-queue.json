@@ -3606,5 +3606,93 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8674/ranking/player",
     "players": []
+  },
+  "US:729": {
+    "community": "US",
+    "round": "729",
+    "name": "USS Simple Round",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/729/ranking/player",
+    "players": []
+  },
+  "US:730": {
+    "community": "US",
+    "round": "730",
+    "name": "USS Cheap Nobles",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/730/ranking/player",
+    "players": []
+  },
+  "UK:13148": {
+    "community": "UK",
+    "round": "13148",
+    "name": "8hr N3",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13148/ranking/player",
+    "players": []
+  },
+  "UK:13161": {
+    "community": "UK",
+    "round": "13161",
+    "name": "6hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13161/ranking/player",
+    "players": []
+  },
+  "PL:20568": {
+    "community": "PL",
+    "round": "20568",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20568/ranking/player",
+    "players": []
+  },
+  "CZ:25820": {
+    "community": "CZ",
+    "round": "25820",
+    "name": "26-1144 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25820/ranking/player",
+    "players": []
+  },
+  "CZ:25821": {
+    "community": "CZ",
+    "round": "25821",
+    "name": "26-1145 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25821/ranking/player",
+    "players": []
+  },
+  "CZ:25822": {
+    "community": "CZ",
+    "round": "25822",
+    "name": "26-1146 UltraBlesk (6)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25822/ranking/player",
+    "players": []
+  },
+  "CZ:25823": {
+    "community": "CZ",
+    "round": "25823",
+    "name": "26-1147 MiniBlesk (2:40)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25823/ranking/player",
+    "players": []
+  },
+  "INT:8687": {
+    "community": "INT",
+    "round": "8687",
+    "name": "ENS - L7 No Haul (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8687/ranking/player",
+    "players": []
+  },
+  "INT:8700": {
+    "community": "INT",
+    "round": "8700",
+    "name": "ENS Goin' Solo",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8700/ranking/player",
+    "players": []
   }
 }
