@@ -3694,5 +3694,29 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8700/ranking/player",
     "players": []
+  },
+  "US:731": {
+    "community": "US",
+    "round": "731",
+    "name": "USS Classic 400sp",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/731/ranking/player",
+    "players": []
+  },
+  "UK:13174": {
+    "community": "UK",
+    "round": "13174",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13174/ranking/player",
+    "players": []
+  },
+  "INT:8713": {
+    "community": "INT",
+    "round": "8713",
+    "name": "ENS Cata",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8713/ranking/player",
+    "players": []
   }
 }
