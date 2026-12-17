@@ -3718,5 +3718,29 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8713/ranking/player",
     "players": []
+  },
+  "UK:13187": {
+    "community": "UK",
+    "round": "13187",
+    "name": "5hr N9",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13187/ranking/player",
+    "players": []
+  },
+  "PL:20573": {
+    "community": "PL",
+    "round": "20573",
+    "name": "Szybkie nocne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20573/ranking/player",
+    "players": []
+  },
+  "INT:8726": {
+    "community": "INT",
+    "round": "8726",
+    "name": "ENS Taste of Speed",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8726/ranking/player",
+    "players": []
   }
 }
