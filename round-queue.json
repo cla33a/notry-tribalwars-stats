@@ -3742,5 +3742,69 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8726/ranking/player",
     "players": []
+  },
+  "UK:13200": {
+    "community": "UK",
+    "round": "13200",
+    "name": "5hr N3",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13200/ranking/player",
+    "players": []
+  },
+  "PL:20578": {
+    "community": "PL",
+    "round": "20578",
+    "name": "Szybkie dzienne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20578/ranking/player",
+    "players": []
+  },
+  "CZ:25824": {
+    "community": "CZ",
+    "round": "25824",
+    "name": "26-1148 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25824/ranking/player",
+    "players": []
+  },
+  "CZ:25825": {
+    "community": "CZ",
+    "round": "25825",
+    "name": "26-1149 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25825/ranking/player",
+    "players": []
+  },
+  "CZ:25826": {
+    "community": "CZ",
+    "round": "25826",
+    "name": "26-1150 Maxiaal (7)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25826/ranking/player",
+    "players": []
+  },
+  "CZ:25827": {
+    "community": "CZ",
+    "round": "25827",
+    "name": "26-1151 MiniBlesk (2)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25827/ranking/player",
+    "players": []
+  },
+  "INT:8739": {
+    "community": "INT",
+    "round": "8739",
+    "name": "ENS Lvl 3 Cluster No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8739/ranking/player",
+    "players": []
+  },
+  "INT:8752": {
+    "community": "INT",
+    "round": "8752",
+    "name": "ENS - Solo Bash (2 Village)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8752/ranking/player",
+    "players": []
   }
 }
