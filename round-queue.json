@@ -3806,5 +3806,29 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8752/ranking/player",
     "players": []
+  },
+  "US:732": {
+    "community": "US",
+    "round": "732",
+    "name": "USS Fast Bash",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/732/ranking/player",
+    "players": []
+  },
+  "UK:13213": {
+    "community": "UK",
+    "round": "13213",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13213/ranking/player",
+    "players": []
+  },
+  "PL:20583": {
+    "community": "PL",
+    "round": "20583",
+    "name": "Szybkie niezwykła",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20583/ranking/player",
+    "players": []
   }
 }
