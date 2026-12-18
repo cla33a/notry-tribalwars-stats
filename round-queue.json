@@ -3910,5 +3910,53 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8804/ranking/player",
     "players": []
+  },
+  "UK:13239": {
+    "community": "UK",
+    "round": "13239",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13239/ranking/player",
+    "players": []
+  },
+  "UK:13252": {
+    "community": "UK",
+    "round": "13252",
+    "name": "8hr N3",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13252/ranking/player",
+    "players": []
+  },
+  "PL:20483": {
+    "community": "PL",
+    "round": "20483",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20483/ranking/player",
+    "players": []
+  },
+  "BR:13256": {
+    "community": "BR",
+    "round": "13256",
+    "name": "Bash Round",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13256/ranking/player",
+    "players": []
+  },
+  "INT:8817": {
+    "community": "INT",
+    "round": "8817",
+    "name": "ENS No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8817/ranking/player",
+    "players": []
+  },
+  "INT:8830": {
+    "community": "INT",
+    "round": "8830",
+    "name": "ENS Noble Madness",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8830/ranking/player",
+    "players": []
   }
 }
