@@ -3958,5 +3958,61 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8830/ranking/player",
     "players": []
+  },
+  "US:735": {
+    "community": "US",
+    "round": "735",
+    "name": "USS Full Rescources",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/735/ranking/player",
+    "players": []
+  },
+  "US:736": {
+    "community": "US",
+    "round": "736",
+    "name": "USS Insomnia",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/736/ranking/player",
+    "players": []
+  },
+  "UK:13265": {
+    "community": "UK",
+    "round": "13265",
+    "name": "4hr N4 No barb conquer",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13265/ranking/player",
+    "players": []
+  },
+  "PL:20488": {
+    "community": "PL",
+    "round": "20488",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20488/ranking/player",
+    "players": []
+  },
+  "CZ:25828": {
+    "community": "CZ",
+    "round": "25828",
+    "name": "26-1152 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25828/ranking/player",
+    "players": []
+  },
+  "CZ:25829": {
+    "community": "CZ",
+    "round": "25829",
+    "name": "25-1153 Bleskový den (24)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25829/ranking/player",
+    "players": []
+  },
+  "INT:8843": {
+    "community": "INT",
+    "round": "8843",
+    "name": "ENS Cluster",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8843/ranking/player",
+    "players": []
   }
 }
