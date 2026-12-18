@@ -3878,5 +3878,37 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8778/ranking/player",
     "players": []
+  },
+  "PL:20478": {
+    "community": "PL",
+    "round": "20478",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20478/ranking/player",
+    "players": []
+  },
+  "BR:13251": {
+    "community": "BR",
+    "round": "13251",
+    "name": "Velhos tempos",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13251/ranking/player",
+    "players": []
+  },
+  "INT:8791": {
+    "community": "INT",
+    "round": "8791",
+    "name": "ENS Multi Village (2 Villages)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8791/ranking/player",
+    "players": []
+  },
+  "INT:8804": {
+    "community": "INT",
+    "round": "8804",
+    "name": "ENS - Chaos (2hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8804/ranking/player",
+    "players": []
   }
 }
