@@ -3830,5 +3830,29 @@
     "year": null,
     "source": "https://www.plemiona.pl/page/speed/round/20583/ranking/player",
     "players": []
+  },
+  "US:733": {
+    "community": "US",
+    "round": "733",
+    "name": "USS BIG",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/733/ranking/player",
+    "players": []
+  },
+  "PT:10242": {
+    "community": "PT",
+    "round": "10242",
+    "name": "Krampus",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10242/ranking/player",
+    "players": []
+  },
+  "INT:8765": {
+    "community": "INT",
+    "round": "8765",
+    "name": "ENS - 5hr L8 Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8765/ranking/player",
+    "players": []
   }
 }
