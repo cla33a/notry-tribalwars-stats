@@ -91762,6 +91762,93 @@
         }
       ],
       "completionVerified": false
+    },
+    {
+      "community": "US",
+      "round": "723",
+      "name": "USS No Pain No Gain",
+      "year": null,
+      "source": "https://www.tribalwars.us/page/speed/round/723/ranking/player",
+      "players": [
+        {
+          "rank": 1,
+          "player": "kenin",
+          "tribe": "LEGEND",
+          "gamePoints": 51347,
+          "villages": 19
+        },
+        {
+          "rank": 2,
+          "player": "SERAFIN.",
+          "tribe": "LEGEND",
+          "gamePoints": 22538,
+          "villages": 8
+        },
+        {
+          "rank": 3,
+          "player": "NoTry?",
+          "tribe": "",
+          "gamePoints": 2007,
+          "villages": 1
+        },
+        {
+          "rank": 4,
+          "player": "dummyy",
+          "tribe": "",
+          "gamePoints": 840,
+          "villages": 1
+        },
+        {
+          "rank": 5,
+          "player": "ferdi8877",
+          "tribe": "",
+          "gamePoints": 751,
+          "villages": 1
+        },
+        {
+          "rank": 6,
+          "player": "Cashmire11",
+          "tribe": "",
+          "gamePoints": 750,
+          "villages": 1
+        },
+        {
+          "rank": 7,
+          "player": "yugii",
+          "tribe": "",
+          "gamePoints": 690,
+          "villages": 1
+        },
+        {
+          "rank": 8,
+          "player": "Lady Gemini",
+          "tribe": "",
+          "gamePoints": 689,
+          "villages": 1
+        },
+        {
+          "rank": 9,
+          "player": "ThunThunSahur",
+          "tribe": "",
+          "gamePoints": 677,
+          "villages": 1
+        },
+        {
+          "rank": 10,
+          "player": "hide1971",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 11,
+          "player": "dfiru",
+          "tribe": "asdf",
+          "gamePoints": 0,
+          "villages": 0
+        }
+      ],
+      "completionVerified": false
     }
   ]
 }

@@ -3854,5 +3854,29 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8765/ranking/player",
     "players": []
+  },
+  "US:734": {
+    "community": "US",
+    "round": "734",
+    "name": "USS Simple level 3",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/734/ranking/player",
+    "players": []
+  },
+  "UK:13226": {
+    "community": "UK",
+    "round": "13226",
+    "name": "4hr N1",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13226/ranking/player",
+    "players": []
+  },
+  "INT:8778": {
+    "community": "INT",
+    "round": "8778",
+    "name": "ENS - Classic (3hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8778/ranking/player",
+    "players": []
   }
 }
