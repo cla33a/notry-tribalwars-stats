@@ -4014,5 +4014,29 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8843/ranking/player",
     "players": []
+  },
+  "US:737": {
+    "community": "US",
+    "round": "737",
+    "name": "USS Madness",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/737/ranking/player",
+    "players": []
+  },
+  "UK:13278": {
+    "community": "UK",
+    "round": "13278",
+    "name": "4hr N3",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13278/ranking/player",
+    "players": []
+  },
+  "INT:8856": {
+    "community": "INT",
+    "round": "8856",
+    "name": "ENS Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8856/ranking/player",
+    "players": []
   }
 }
