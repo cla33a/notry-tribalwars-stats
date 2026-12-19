@@ -4038,5 +4038,21 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8856/ranking/player",
     "players": []
+  },
+  "PL:20493": {
+    "community": "PL",
+    "round": "20493",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20493/ranking/player",
+    "players": []
+  },
+  "INT:8869": {
+    "community": "INT",
+    "round": "8869",
+    "name": "ENS Goin' Solo",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8869/ranking/player",
+    "players": []
   }
 }
