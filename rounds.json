@@ -1,42 +1,33 @@
 {
-  "updated": "2026-12-20T20:10:03.692588+00:00",
+  "updated": "2026-12-20T23:41:29.926764+00:00",
   "sources": {
     "RO:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-20T20:09:46.255479+00:00"
+      "checked": "2026-12-20T23:41:16.056739+00:00"
     },
     "RO:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-20T20:09:46.919836+00:00"
+      "checked": "2026-12-20T23:41:16.608547+00:00"
     },
     "US:active": {
-      "rounds": [
-        {
-          "id": "731",
-          "name": "USS Classic 400sp",
-          "community": "US",
-          "status": "active",
-          "start": "Dec 20, 12:00",
-          "end": "Dec 20, 16:00",
-          "url": "https://www.tribalwars.us/page/speed/rounds/p"
-        }
-      ],
-      "error": null,
-      "checked": "2026-12-20T20:09:47.204838+00:00"
-    },
-    "US:upcoming": {
       "rounds": [
         {
           "id": "732",
           "name": "USS Fast Bash",
           "community": "US",
-          "status": "upcoming",
+          "status": "active",
           "start": "Dec 20, 17:00",
           "end": "Dec 20, 20:00",
-          "url": "https://www.tribalwars.us/page/speed/rounds/future"
-        },
+          "url": "https://www.tribalwars.us/page/speed/rounds/p"
+        }
+      ],
+      "error": null,
+      "checked": "2026-12-20T23:41:16.990595+00:00"
+    },
+    "US:upcoming": {
+      "rounds": [
         {
           "id": "733",
           "name": "USS BIG",
@@ -117,25 +108,24 @@
           "start": "Dec 23, 16:00",
           "end": "Dec 23, 20:00",
           "url": "https://www.tribalwars.us/page/speed/rounds/future"
+        },
+        {
+          "id": "742",
+          "name": "USS Smart Farm",
+          "community": "US",
+          "status": "upcoming",
+          "start": "Dec 23, 21:00",
+          "end": "Dec 24, 01:00",
+          "url": "https://www.tribalwars.us/page/speed/rounds/future"
         }
       ],
       "error": null,
-      "checked": "2026-12-20T20:09:47.450044+00:00"
+      "checked": "2026-12-20T23:41:17.295999+00:00"
     },
     "UK:active": {
-      "rounds": [
-        {
-          "id": "13239",
-          "name": "4hr N2",
-          "community": "UK",
-          "status": "active",
-          "start": "Dec 20, 19:00",
-          "end": "Dec 20, 23:00",
-          "url": "https://www.tribalwars.co.uk/page/speed/rounds/p"
-        }
-      ],
+      "rounds": [],
       "error": null,
-      "checked": "2026-12-20T20:09:48.430432+00:00"
+      "checked": "2026-12-20T23:41:17.981149+00:00"
     },
     "UK:upcoming": {
       "rounds": [
@@ -231,32 +221,22 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-20T20:09:49.178671+00:00"
+      "checked": "2026-12-20T23:41:18.577327+00:00"
     },
     "DE:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-20T20:09:50.050556+00:00"
+      "checked": "2026-12-20T23:41:19.344742+00:00"
     },
     "DE:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-20T20:09:50.735317+00:00"
+      "checked": "2026-12-20T23:41:19.896617+00:00"
     },
     "PL:active": {
-      "rounds": [
-        {
-          "id": "20583",
-          "name": "Szybkie niezwykła",
-          "community": "PL",
-          "status": "active",
-          "start": "20.12. 20:00",
-          "end": "20.12. 23:00",
-          "url": "https://www.plemiona.pl/page/speed/rounds/p"
-        }
-      ],
+      "rounds": [],
       "error": null,
-      "checked": "2026-12-20T20:09:51.629804+00:00"
+      "checked": "2026-12-20T23:41:20.577149+00:00"
     },
     "PL:upcoming": {
       "rounds": [
@@ -352,12 +332,12 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-20T20:09:52.335176+00:00"
+      "checked": "2026-12-20T23:41:21.171727+00:00"
     },
     "BR:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-20T20:09:52.949862+00:00"
+      "checked": "2026-12-20T23:41:21.652839+00:00"
     },
     "BR:upcoming": {
       "rounds": [
@@ -417,32 +397,22 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-20T20:09:53.180871+00:00"
+      "checked": "2026-12-20T23:41:21.952791+00:00"
     },
     "FR:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-20T20:09:54.121393+00:00"
+      "checked": "2026-12-20T23:41:22.548279+00:00"
     },
     "FR:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-20T20:09:54.813501+00:00"
+      "checked": "2026-12-20T23:41:23.111568+00:00"
     },
     "NL:active": {
-      "rounds": [
-        {
-          "id": "8090",
-          "name": "NLS (Speed)",
-          "community": "NL",
-          "status": "active",
-          "start": "20.12.26 19:30",
-          "end": "20.12.26 22:30",
-          "url": "https://www.tribalwars.nl/page/speed/rounds/p"
-        }
-      ],
+      "rounds": [],
       "error": null,
-      "checked": "2026-12-20T20:09:55.519400+00:00"
+      "checked": "2026-12-20T23:41:23.713127+00:00"
     },
     "NL:upcoming": {
       "rounds": [
@@ -466,22 +436,22 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-20T20:09:56.239982+00:00"
+      "checked": "2026-12-20T23:41:24.267418+00:00"
     },
     "PT:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-20T20:09:57.162530+00:00"
+      "checked": "2026-12-20T23:41:24.945284+00:00"
     },
     "PT:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-20T20:09:57.823985+00:00"
+      "checked": "2026-12-20T23:41:25.500411+00:00"
     },
     "ES:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-20T20:09:58.734004+00:00"
+      "checked": "2026-12-20T23:41:26.105584+00:00"
     },
     "ES:upcoming": {
       "rounds": [
@@ -541,34 +511,25 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-20T20:09:59.459360+00:00"
+      "checked": "2026-12-20T23:41:26.689659+00:00"
     },
     "CZ:active": {
-      "rounds": [
-        {
-          "id": "25831",
-          "name": "23-1155 Blesk (4)",
-          "community": "CZ",
-          "status": "active",
-          "start": "pro 20, 18:00",
-          "end": "pro 20, 22:00",
-          "url": "https://www.divokekmeny.cz/page/speed/rounds/p"
-        }
-      ],
-      "error": null,
-      "checked": "2026-12-20T20:10:00.518858+00:00"
-    },
-    "CZ:upcoming": {
       "rounds": [
         {
           "id": "25832",
           "name": "26-1156 MiniBlesk (2:40)",
           "community": "CZ",
-          "status": "upcoming",
+          "status": "active",
           "start": "pro 20, 22:20",
           "end": "pro 21, 01:00",
-          "url": "https://www.divokekmeny.cz/page/speed/rounds/future"
-        },
+          "url": "https://www.divokekmeny.cz/page/speed/rounds/p"
+        }
+      ],
+      "error": null,
+      "checked": "2026-12-20T23:41:27.482851+00:00"
+    },
+    "CZ:upcoming": {
+      "rounds": [
         {
           "id": "25833",
           "name": "23-1157 Blesk (4)",
@@ -607,34 +568,25 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-20T20:10:01.235096+00:00"
+      "checked": "2026-12-20T23:41:28.038223+00:00"
     },
     "INT:active": {
-      "rounds": [
-        {
-          "id": "8830",
-          "name": "ENS Noble Madness",
-          "community": "INT",
-          "status": "active",
-          "start": "Dec 20, 18:00",
-          "end": "Dec 20, 22:00",
-          "url": "https://www.tribalwars.net/page/speed/rounds/p"
-        }
-      ],
-      "error": null,
-      "checked": "2026-12-20T20:10:02.546821+00:00"
-    },
-    "INT:upcoming": {
       "rounds": [
         {
           "id": "8843",
           "name": "ENS Cluster",
           "community": "INT",
-          "status": "upcoming",
+          "status": "active",
           "start": "Dec 20, 23:00",
           "end": "Dec 21, 03:00",
-          "url": "https://www.tribalwars.net/page/speed/rounds/future"
-        },
+          "url": "https://www.tribalwars.net/page/speed/rounds/p"
+        }
+      ],
+      "error": null,
+      "checked": "2026-12-20T23:41:28.978758+00:00"
+    },
+    "INT:upcoming": {
+      "rounds": [
         {
           "id": "8856",
           "name": "ENS Classic",
@@ -715,10 +667,19 @@
           "start": "Dec 22, 16:00",
           "end": "Dec 22, 22:00",
           "url": "https://www.tribalwars.net/page/speed/rounds/future"
+        },
+        {
+          "id": "8973",
+          "name": "ENS Cata",
+          "community": "INT",
+          "status": "upcoming",
+          "start": "Dec 22, 23:00",
+          "end": "Dec 23, 03:00",
+          "url": "https://www.tribalwars.net/page/speed/rounds/future"
         }
       ],
       "error": null,
-      "checked": "2026-12-20T20:10:03.692569+00:00"
+      "checked": "2026-12-20T23:41:29.926745+00:00"
     }
   }
 }

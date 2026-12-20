@@ -4302,5 +4302,21 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8960/ranking/player",
     "players": []
+  },
+  "US:742": {
+    "community": "US",
+    "round": "742",
+    "name": "USS Smart Farm",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/742/ranking/player",
+    "players": []
+  },
+  "INT:8973": {
+    "community": "INT",
+    "round": "8973",
+    "name": "ENS Cata",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8973/ranking/player",
+    "players": []
   }
 }
