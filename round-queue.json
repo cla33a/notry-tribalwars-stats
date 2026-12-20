@@ -4230,5 +4230,13 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8947/ranking/player",
     "players": []
+  },
+  "UK:13356": {
+    "community": "UK",
+    "round": "13356",
+    "name": "8hr N1",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13356/ranking/player",
+    "players": []
   }
 }
