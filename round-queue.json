@@ -4174,5 +4174,29 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8908/ranking/player",
     "players": []
+  },
+  "US:740": {
+    "community": "US",
+    "round": "740",
+    "name": "USS No Pain No Gain",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/740/ranking/player",
+    "players": []
+  },
+  "UK:13330": {
+    "community": "UK",
+    "round": "13330",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13330/ranking/player",
+    "players": []
+  },
+  "INT:8921": {
+    "community": "INT",
+    "round": "8921",
+    "name": "ENS - 5hr L8 Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8921/ranking/player",
+    "players": []
   }
 }
