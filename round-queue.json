@@ -4150,5 +4150,29 @@
     "year": null,
     "source": "https://www.tribalwars.co.uk/page/speed/round/13317/ranking/player",
     "players": []
+  },
+  "US:739": {
+    "community": "US",
+    "round": "739",
+    "name": "USS Taste of Speed",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/739/ranking/player",
+    "players": []
+  },
+  "PL:20513": {
+    "community": "PL",
+    "round": "20513",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20513/ranking/player",
+    "players": []
+  },
+  "INT:8908": {
+    "community": "INT",
+    "round": "8908",
+    "name": "ENS Barbler",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8908/ranking/player",
+    "players": []
   }
 }

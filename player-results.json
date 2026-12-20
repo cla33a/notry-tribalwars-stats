@@ -103065,6 +103065,58 @@
         }
       ],
       "completionVerified": false
+    },
+    {
+      "community": "FR",
+      "round": "23157",
+      "name": "103 Duck template :10vs10",
+      "year": null,
+      "source": "https://www.guerretribale.fr/page/speed/round/23157/ranking/player",
+      "players": [
+        {
+          "rank": 1,
+          "player": "Millionaire",
+          "tribe": "Rastik",
+          "gamePoints": 5742,
+          "villages": 1
+        },
+        {
+          "rank": 2,
+          "player": "iamnotMillo",
+          "tribe": "Rastik",
+          "gamePoints": 5247,
+          "villages": 1
+        },
+        {
+          "rank": 3,
+          "player": "Leoplus",
+          "tribe": "Team1",
+          "gamePoints": 3641,
+          "villages": 1
+        },
+        {
+          "rank": 4,
+          "player": "-Java Script*x3?",
+          "tribe": "Team1",
+          "gamePoints": 3381,
+          "villages": 1
+        },
+        {
+          "rank": 5,
+          "player": "Morana Battory",
+          "tribe": "Team1",
+          "gamePoints": 3093,
+          "villages": 1
+        },
+        {
+          "rank": 6,
+          "player": "blackfive11",
+          "tribe": "Rastik",
+          "gamePoints": 2345,
+          "villages": 1
+        }
+      ],
+      "completionVerified": false
     }
   ]
 }
