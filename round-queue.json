@@ -4198,5 +4198,37 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8921/ranking/player",
     "players": []
+  },
+  "UK:13343": {
+    "community": "UK",
+    "round": "13343",
+    "name": "4hr N1",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13343/ranking/player",
+    "players": []
+  },
+  "PL:20518": {
+    "community": "PL",
+    "round": "20518",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20518/ranking/player",
+    "players": []
+  },
+  "INT:8934": {
+    "community": "INT",
+    "round": "8934",
+    "name": "ENS Taste of Speed",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8934/ranking/player",
+    "players": []
+  },
+  "INT:8947": {
+    "community": "INT",
+    "round": "8947",
+    "name": "ENS - Quick Battle (2hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8947/ranking/player",
+    "players": []
   }
 }
