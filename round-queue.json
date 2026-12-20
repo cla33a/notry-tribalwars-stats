@@ -4238,5 +4238,69 @@
     "year": null,
     "source": "https://www.tribalwars.co.uk/page/speed/round/13356/ranking/player",
     "players": []
+  },
+  "US:741": {
+    "community": "US",
+    "round": "741",
+    "name": "USS Double trouble",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/741/ranking/player",
+    "players": []
+  },
+  "UK:13369": {
+    "community": "UK",
+    "round": "13369",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13369/ranking/player",
+    "players": []
+  },
+  "PL:20523": {
+    "community": "PL",
+    "round": "20523",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20523/ranking/player",
+    "players": []
+  },
+  "CZ:25833": {
+    "community": "CZ",
+    "round": "25833",
+    "name": "23-1157 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25833/ranking/player",
+    "players": []
+  },
+  "CZ:25834": {
+    "community": "CZ",
+    "round": "25834",
+    "name": "23-1158 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25834/ranking/player",
+    "players": []
+  },
+  "CZ:25835": {
+    "community": "CZ",
+    "round": "25835",
+    "name": "26-1159 UltraBlesk (6)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25835/ranking/player",
+    "players": []
+  },
+  "CZ:25836": {
+    "community": "CZ",
+    "round": "25836",
+    "name": "26-1160 MiniBlesk (2:40)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25836/ranking/player",
+    "players": []
+  },
+  "INT:8960": {
+    "community": "INT",
+    "round": "8960",
+    "name": "ENS No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8960/ranking/player",
+    "players": []
   }
 }
