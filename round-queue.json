@@ -4350,5 +4350,37 @@
     "year": null,
     "source": "https://www.tribalwars.com.pt/page/speed/round/10243/ranking/player",
     "players": []
+  },
+  "UK:13395": {
+    "community": "UK",
+    "round": "13395",
+    "name": "4hr N1 No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13395/ranking/player",
+    "players": []
+  },
+  "PL:20528": {
+    "community": "PL",
+    "round": "20528",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20528/ranking/player",
+    "players": []
+  },
+  "INT:8986": {
+    "community": "INT",
+    "round": "8986",
+    "name": "ENS - Big Tribe Battle (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8986/ranking/player",
+    "players": []
+  },
+  "INT:8999": {
+    "community": "INT",
+    "round": "8999",
+    "name": "ENS - L7 No Haul (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/8999/ranking/player",
+    "players": []
   }
 }
