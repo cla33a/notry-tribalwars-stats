@@ -4318,5 +4318,37 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8973/ranking/player",
     "players": []
+  },
+  "US:743": {
+    "community": "US",
+    "round": "743",
+    "name": "USS Elimination",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/743/ranking/player",
+    "players": []
+  },
+  "UK:13382": {
+    "community": "UK",
+    "round": "13382",
+    "name": "4hr N3",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13382/ranking/player",
+    "players": []
+  },
+  "BR:13260": {
+    "community": "BR",
+    "round": "13260",
+    "name": "Conquistador Krampus",
+    "year": null,
+    "source": "https://www.tribalwars.com.br/page/speed/round/13260/ranking/player",
+    "players": []
+  },
+  "PT:10243": {
+    "community": "PT",
+    "round": "10243",
+    "name": "Conquistador Krampus",
+    "year": null,
+    "source": "https://www.tribalwars.com.pt/page/speed/round/10243/ranking/player",
+    "players": []
   }
 }
