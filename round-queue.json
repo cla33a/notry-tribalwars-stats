@@ -4382,5 +4382,117 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/8999/ranking/player",
     "players": []
+  },
+  "US:744": {
+    "community": "US",
+    "round": "744",
+    "name": "USS Tournament Settings",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/744/ranking/player",
+    "players": []
+  },
+  "UK:13408": {
+    "community": "UK",
+    "round": "13408",
+    "name": "8hr N4 No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13408/ranking/player",
+    "players": []
+  },
+  "UK:13421": {
+    "community": "UK",
+    "round": "13421",
+    "name": "4hr N5",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13421/ranking/player",
+    "players": []
+  },
+  "PL:20533": {
+    "community": "PL",
+    "round": "20533",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20533/ranking/player",
+    "players": []
+  },
+  "PL:20539": {
+    "community": "PL",
+    "round": "20539",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20539/ranking/player",
+    "players": []
+  },
+  "FR:23159": {
+    "community": "FR",
+    "round": "23159",
+    "name": "TEST 48h",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23159/ranking/player",
+    "players": []
+  },
+  "CZ:25837": {
+    "community": "CZ",
+    "round": "25837",
+    "name": "26-1161 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25837/ranking/player",
+    "players": []
+  },
+  "CZ:25838": {
+    "community": "CZ",
+    "round": "25838",
+    "name": "26-1162 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25838/ranking/player",
+    "players": []
+  },
+  "CZ:25839": {
+    "community": "CZ",
+    "round": "25839",
+    "name": "26-1163 Seznamovací (6)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25839/ranking/player",
+    "players": []
+  },
+  "CZ:25840": {
+    "community": "CZ",
+    "round": "25840",
+    "name": "26-1164 Noční Bash (3)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25840/ranking/player",
+    "players": []
+  },
+  "CZ:25841": {
+    "community": "CZ",
+    "round": "25841",
+    "name": "Sváteční pauza",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25841/ranking/player",
+    "players": []
+  },
+  "CZ:25842": {
+    "community": "CZ",
+    "round": "25842",
+    "name": "26-1165 Bleskový den (24)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25842/ranking/player",
+    "players": []
+  },
+  "INT:9012": {
+    "community": "INT",
+    "round": "9012",
+    "name": "ENS - Barbler (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9012/ranking/player",
+    "players": []
+  },
+  "INT:9025": {
+    "community": "INT",
+    "round": "9025",
+    "name": "ENS - Big Tribe Battle (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9025/ranking/player",
+    "players": []
   }
 }
