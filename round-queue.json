@@ -4474,7 +4474,7 @@
   "CZ:25842": {
     "community": "CZ",
     "round": "25842",
-    "name": "26-1165 Bleskový den (24)",
+    "name": "26-1169 Bleskový den (24)",
     "year": null,
     "source": "https://www.divokekmeny.cz/page/speed/round/25842/ranking/player",
     "players": []
@@ -4653,6 +4653,62 @@
     "name": "ENS - Chaos (2hrs)",
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9078/ranking/player",
+    "players": []
+  },
+  "US:747": {
+    "community": "US",
+    "round": "747",
+    "name": "USS BIG",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/747/ranking/player",
+    "players": []
+  },
+  "UK:13473": {
+    "community": "UK",
+    "round": "13473",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13473/ranking/player",
+    "players": []
+  },
+  "PL:20554": {
+    "community": "PL",
+    "round": "20554",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20554/ranking/player",
+    "players": []
+  },
+  "CZ:25844": {
+    "community": "CZ",
+    "round": "25844",
+    "name": "26-1166 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25844/ranking/player",
+    "players": []
+  },
+  "CZ:25845": {
+    "community": "CZ",
+    "round": "25845",
+    "name": "26-1167 Blesk (5)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25845/ranking/player",
+    "players": []
+  },
+  "CZ:25846": {
+    "community": "CZ",
+    "round": "25846",
+    "name": "26-1168 Blesk (3)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25846/ranking/player",
+    "players": []
+  },
+  "INT:9091": {
+    "community": "INT",
+    "round": "9091",
+    "name": "ENS Taste of Speed",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9091/ranking/player",
     "players": []
   }
 }
