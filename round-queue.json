@@ -4614,5 +4614,45 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9065/ranking/player",
     "players": []
+  },
+  "UK:13447": {
+    "community": "UK",
+    "round": "13447",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13447/ranking/player",
+    "players": []
+  },
+  "UK:13460": {
+    "community": "UK",
+    "round": "13460",
+    "name": "8hr N3 No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13460/ranking/player",
+    "players": []
+  },
+  "PL:20549": {
+    "community": "PL",
+    "round": "20549",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20549/ranking/player",
+    "players": []
+  },
+  "CZ:25843": {
+    "community": "CZ",
+    "round": "25843",
+    "name": "26-1165 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25843/ranking/player",
+    "players": []
+  },
+  "INT:9078": {
+    "community": "INT",
+    "round": "9078",
+    "name": "ENS - Chaos (2hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9078/ranking/player",
+    "players": []
   }
 }

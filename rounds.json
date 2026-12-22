@@ -1,30 +1,20 @@
 {
-  "updated": "2026-12-22T08:01:55.764982+00:00",
+  "updated": "2026-12-22T15:46:11.186203+00:00",
   "sources": {
     "RO:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-22T08:01:36.055665+00:00"
+      "checked": "2026-12-22T15:45:57.113843+00:00"
     },
     "RO:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-22T08:01:36.837311+00:00"
+      "checked": "2026-12-22T15:45:57.600240+00:00"
     },
     "US:active": {
-      "rounds": [
-        {
-          "id": "736",
-          "name": "USS Insomnia",
-          "community": "US",
-          "status": "active",
-          "start": "Dec 21, 22:00",
-          "end": "Dec 22, 04:00",
-          "url": "https://www.tribalwars.us/page/speed/rounds/p"
-        }
-      ],
+      "rounds": [],
       "error": null,
-      "checked": "2026-12-22T08:01:37.323134+00:00"
+      "checked": "2026-12-22T15:45:58.158262+00:00"
     },
     "US:upcoming": {
       "rounds": [
@@ -120,33 +110,25 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-22T08:01:37.786060+00:00"
+      "checked": "2026-12-22T15:45:58.547098+00:00"
     },
     "UK:active": {
-      "rounds": [],
-      "error": null,
-      "checked": "2026-12-22T08:01:38.876948+00:00"
-    },
-    "UK:upcoming": {
       "rounds": [
-        {
-          "id": "13317",
-          "name": "4hr N0",
-          "community": "UK",
-          "status": "upcoming",
-          "start": "Dec 22, 09:00",
-          "end": "Dec 22, 13:00",
-          "url": "https://www.tribalwars.co.uk/page/speed/rounds/future"
-        },
         {
           "id": "13330",
           "name": "4hr N0",
           "community": "UK",
-          "status": "upcoming",
+          "status": "active",
           "start": "Dec 22, 14:00",
           "end": "Dec 22, 18:00",
-          "url": "https://www.tribalwars.co.uk/page/speed/rounds/future"
-        },
+          "url": "https://www.tribalwars.co.uk/page/speed/rounds/p"
+        }
+      ],
+      "error": null,
+      "checked": "2026-12-22T15:45:59.270686+00:00"
+    },
+    "UK:upcoming": {
+      "rounds": [
         {
           "id": "13343",
           "name": "4hr N1",
@@ -218,47 +200,56 @@
           "start": "Dec 24, 14:00",
           "end": "Dec 24, 18:00",
           "url": "https://www.tribalwars.co.uk/page/speed/rounds/future"
+        },
+        {
+          "id": "13447",
+          "name": "4hr N0",
+          "community": "UK",
+          "status": "upcoming",
+          "start": "Dec 24, 19:00",
+          "end": "Dec 24, 23:00",
+          "url": "https://www.tribalwars.co.uk/page/speed/rounds/future"
+        },
+        {
+          "id": "13460",
+          "name": "8hr N3 No Haul",
+          "community": "UK",
+          "status": "upcoming",
+          "start": "Dec 25, 00:00",
+          "end": "Dec 25, 08:00",
+          "url": "https://www.tribalwars.co.uk/page/speed/rounds/future"
         }
       ],
       "error": null,
-      "checked": "2026-12-22T08:01:39.684671+00:00"
+      "checked": "2026-12-22T15:45:59.813838+00:00"
     },
     "DE:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-22T08:01:40.779809+00:00"
+      "checked": "2026-12-22T15:46:00.415730+00:00"
     },
     "DE:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-22T08:01:41.554653+00:00"
+      "checked": "2026-12-22T15:46:00.900784+00:00"
     },
     "PL:active": {
-      "rounds": [
-        {
-          "id": "20493",
-          "name": "Szybkie klasyczne",
-          "community": "PL",
-          "status": "active",
-          "start": "22.12. 09:00",
-          "end": "22.12. 12:00",
-          "url": "https://www.plemiona.pl/page/speed/rounds/p"
-        }
-      ],
-      "error": null,
-      "checked": "2026-12-22T08:01:42.542569+00:00"
-    },
-    "PL:upcoming": {
       "rounds": [
         {
           "id": "20498",
           "name": "Szybkie ekstremalne",
           "community": "PL",
-          "status": "upcoming",
+          "status": "active",
           "start": "22.12. 16:00",
           "end": "22.12. 17:30",
-          "url": "https://www.plemiona.pl/page/speed/rounds/future"
-        },
+          "url": "https://www.plemiona.pl/page/speed/rounds/p"
+        }
+      ],
+      "error": null,
+      "checked": "2026-12-22T15:46:01.735079+00:00"
+    },
+    "PL:upcoming": {
+      "rounds": [
         {
           "id": "20503",
           "name": "Szybkie klasyczne",
@@ -339,10 +330,19 @@
           "start": "25.12. 15:00",
           "end": "25.12. 18:00",
           "url": "https://www.plemiona.pl/page/speed/rounds/future"
+        },
+        {
+          "id": "20549",
+          "name": "Szybkie ekstremalne",
+          "community": "PL",
+          "status": "upcoming",
+          "start": "25.12. 20:00",
+          "end": "25.12. 22:00",
+          "url": "https://www.plemiona.pl/page/speed/rounds/future"
         }
       ],
       "error": null,
-      "checked": "2026-12-22T08:01:43.354035+00:00"
+      "checked": "2026-12-22T15:46:02.278646+00:00"
     },
     "BR:active": {
       "rounds": [
@@ -357,12 +357,12 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-22T08:01:43.851001+00:00"
+      "checked": "2026-12-22T15:46:02.918500+00:00"
     },
     "BR:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-22T08:01:44.031670+00:00"
+      "checked": "2026-12-22T15:46:03.248939+00:00"
     },
     "FR:active": {
       "rounds": [
@@ -377,7 +377,7 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-22T08:01:45.024503+00:00"
+      "checked": "2026-12-22T15:46:03.898775+00:00"
     },
     "FR:upcoming": {
       "rounds": [
@@ -455,12 +455,12 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-22T08:01:45.818795+00:00"
+      "checked": "2026-12-22T15:46:04.433312+00:00"
     },
     "NL:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-22T08:01:46.787678+00:00"
+      "checked": "2026-12-22T15:46:05.135734+00:00"
     },
     "NL:upcoming": {
       "rounds": [
@@ -475,7 +475,7 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-22T08:01:47.563592+00:00"
+      "checked": "2026-12-22T15:46:05.652205+00:00"
     },
     "PT:active": {
       "rounds": [
@@ -490,17 +490,17 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-22T08:01:48.548915+00:00"
+      "checked": "2026-12-22T15:46:06.244019+00:00"
     },
     "PT:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-22T08:01:49.315929+00:00"
+      "checked": "2026-12-22T15:46:06.755586+00:00"
     },
     "ES:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-22T08:01:50.278337+00:00"
+      "checked": "2026-12-22T15:46:07.586720+00:00"
     },
     "ES:upcoming": {
       "rounds": [
@@ -560,43 +560,25 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-22T08:01:51.091721+00:00"
+      "checked": "2026-12-22T15:46:08.137046+00:00"
     },
     "CZ:active": {
       "rounds": [
         {
-          "id": "25837",
-          "name": "26-1161 Blesk (4)",
+          "id": "25839",
+          "name": "26-1163 Seznamovací (6)",
           "community": "CZ",
           "status": "active",
-          "start": "pro 22, 07:00",
-          "end": "pro 22, 11:00",
+          "start": "pro 22, 15:40",
+          "end": "pro 22, 21:40",
           "url": "https://www.divokekmeny.cz/page/speed/rounds/p"
         }
       ],
       "error": null,
-      "checked": "2026-12-22T08:01:52.217776+00:00"
+      "checked": "2026-12-22T15:46:08.751306+00:00"
     },
     "CZ:upcoming": {
       "rounds": [
-        {
-          "id": "25838",
-          "name": "26-1162 Blesk (4)",
-          "community": "CZ",
-          "status": "upcoming",
-          "start": "pro 22, 11:20",
-          "end": "pro 22, 15:20",
-          "url": "https://www.divokekmeny.cz/page/speed/rounds/future"
-        },
-        {
-          "id": "25839",
-          "name": "26-1163 Seznamovací (6)",
-          "community": "CZ",
-          "status": "upcoming",
-          "start": "pro 22, 15:40",
-          "end": "pro 22, 21:40",
-          "url": "https://www.divokekmeny.cz/page/speed/rounds/future"
-        },
         {
           "id": "25840",
           "name": "26-1164 Noční Bash (3)",
@@ -604,6 +586,15 @@
           "status": "upcoming",
           "start": "pro 22, 22:00",
           "end": "pro 23, 01:00",
+          "url": "https://www.divokekmeny.cz/page/speed/rounds/future"
+        },
+        {
+          "id": "25843",
+          "name": "26-1165 Blesk (4)",
+          "community": "CZ",
+          "status": "upcoming",
+          "start": "pro 23, 07:00",
+          "end": "pro 23, 11:00",
           "url": "https://www.divokekmeny.cz/page/speed/rounds/future"
         },
         {
@@ -626,34 +617,15 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-22T08:01:53.002335+00:00"
+      "checked": "2026-12-22T15:46:09.270247+00:00"
     },
     "INT:active": {
-      "rounds": [
-        {
-          "id": "8934",
-          "name": "ENS Taste of Speed",
-          "community": "INT",
-          "status": "active",
-          "start": "Dec 22, 08:00",
-          "end": "Dec 22, 12:00",
-          "url": "https://www.tribalwars.net/page/speed/rounds/p"
-        }
-      ],
+      "rounds": [],
       "error": null,
-      "checked": "2026-12-22T08:01:54.453874+00:00"
+      "checked": "2026-12-22T15:46:10.332450+00:00"
     },
     "INT:upcoming": {
       "rounds": [
-        {
-          "id": "8947",
-          "name": "ENS - Quick Battle (2hr)",
-          "community": "INT",
-          "status": "upcoming",
-          "start": "Dec 22, 13:00",
-          "end": "Dec 22, 15:00",
-          "url": "https://www.tribalwars.net/page/speed/rounds/future"
-        },
         {
           "id": "8960",
           "name": "ENS No Haul",
@@ -734,10 +706,19 @@
           "start": "Dec 24, 12:00",
           "end": "Dec 24, 16:00",
           "url": "https://www.tribalwars.net/page/speed/rounds/future"
+        },
+        {
+          "id": "9078",
+          "name": "ENS - Chaos (2hrs)",
+          "community": "INT",
+          "status": "upcoming",
+          "start": "Dec 24, 17:00",
+          "end": "Dec 24, 19:00",
+          "url": "https://www.tribalwars.net/page/speed/rounds/future"
         }
       ],
       "error": null,
-      "checked": "2026-12-22T08:01:55.764962+00:00"
+      "checked": "2026-12-22T15:46:11.186188+00:00"
     }
   }
 }
