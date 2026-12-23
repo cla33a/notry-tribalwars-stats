@@ -4798,5 +4798,45 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9143/ranking/player",
     "players": []
+  },
+  "US:750": {
+    "community": "US",
+    "round": "750",
+    "name": "USS Insomnia",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/750/ranking/player",
+    "players": []
+  },
+  "UK:13525": {
+    "community": "UK",
+    "round": "13525",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13525/ranking/player",
+    "players": []
+  },
+  "PL:20569": {
+    "community": "PL",
+    "round": "20569",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20569/ranking/player",
+    "players": []
+  },
+  "INT:9156": {
+    "community": "INT",
+    "round": "9156",
+    "name": "ENS - Solo Bash (2 Village)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9156/ranking/player",
+    "players": []
+  },
+  "INT:9169": {
+    "community": "INT",
+    "round": "9169",
+    "name": "ENS Lvl 3 Cluster No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9169/ranking/player",
+    "players": []
   }
 }
