@@ -4734,5 +4734,21 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9104/ranking/player",
     "players": []
+  },
+  "US:749": {
+    "community": "US",
+    "round": "749",
+    "name": "USS Simple Round",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/749/ranking/player",
+    "players": []
+  },
+  "INT:9117": {
+    "community": "INT",
+    "round": "9117",
+    "name": "ENS Bash",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9117/ranking/player",
+    "players": []
   }
 }
