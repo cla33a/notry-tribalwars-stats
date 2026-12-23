@@ -4750,5 +4750,53 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9117/ranking/player",
     "players": []
+  },
+  "UK:13499": {
+    "community": "UK",
+    "round": "13499",
+    "name": "4hr N0 5 village start",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13499/ranking/player",
+    "players": []
+  },
+  "UK:13512": {
+    "community": "UK",
+    "round": "13512",
+    "name": "8hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13512/ranking/player",
+    "players": []
+  },
+  "PL:20559": {
+    "community": "PL",
+    "round": "20559",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20559/ranking/player",
+    "players": []
+  },
+  "PL:20564": {
+    "community": "PL",
+    "round": "20564",
+    "name": "Szybkie niezwykła",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20564/ranking/player",
+    "players": []
+  },
+  "INT:9130": {
+    "community": "INT",
+    "round": "9130",
+    "name": "ENS - Quick Battle (2hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9130/ranking/player",
+    "players": []
+  },
+  "INT:9143": {
+    "community": "INT",
+    "round": "9143",
+    "name": "ENS - Big Tribe Battle (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9143/ranking/player",
+    "players": []
   }
 }
