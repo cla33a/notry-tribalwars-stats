@@ -1,42 +1,23 @@
 {
-  "updated": "2026-12-24T00:45:01.160179+00:00",
+  "updated": "2026-12-24T06:48:50.624610+00:00",
   "sources": {
     "RO:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-24T00:44:42.398629+00:00"
+      "checked": "2026-12-24T06:48:34.600150+00:00"
     },
     "RO:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-24T00:44:43.212378+00:00"
+      "checked": "2026-12-24T06:48:35.164469+00:00"
     },
     "US:active": {
-      "rounds": [
-        {
-          "id": "741",
-          "name": "USS Double trouble",
-          "community": "US",
-          "status": "active",
-          "start": "Dec 23, 16:00",
-          "end": "Dec 23, 20:00",
-          "url": "https://www.tribalwars.us/page/speed/rounds/p"
-        }
-      ],
+      "rounds": [],
       "error": null,
-      "checked": "2026-12-24T00:44:43.568131+00:00"
+      "checked": "2026-12-24T06:48:35.470569+00:00"
     },
     "US:upcoming": {
       "rounds": [
-        {
-          "id": "742",
-          "name": "USS Smart Farm",
-          "community": "US",
-          "status": "upcoming",
-          "start": "Dec 23, 21:00",
-          "end": "Dec 24, 01:00",
-          "url": "https://www.tribalwars.us/page/speed/rounds/future"
-        },
         {
           "id": "743",
           "name": "USS Elimination",
@@ -117,10 +98,19 @@
           "start": "Dec 27, 12:00",
           "end": "Dec 27, 16:00",
           "url": "https://www.tribalwars.us/page/speed/rounds/future"
+        },
+        {
+          "id": "752",
+          "name": "USS Full Build",
+          "community": "US",
+          "status": "upcoming",
+          "start": "Dec 27, 17:00",
+          "end": "Dec 27, 20:00",
+          "url": "https://www.tribalwars.us/page/speed/rounds/future"
         }
       ],
       "error": null,
-      "checked": "2026-12-24T00:44:43.890235+00:00"
+      "checked": "2026-12-24T06:48:35.801962+00:00"
     },
     "UK:active": {
       "rounds": [
@@ -135,7 +125,7 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-24T00:44:44.755181+00:00"
+      "checked": "2026-12-24T06:48:37.055767+00:00"
     },
     "UK:upcoming": {
       "rounds": [
@@ -231,22 +221,22 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-24T00:44:45.610151+00:00"
+      "checked": "2026-12-24T06:48:37.681878+00:00"
     },
     "DE:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-24T00:44:46.480945+00:00"
+      "checked": "2026-12-24T06:48:38.503258+00:00"
     },
     "DE:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-24T00:44:47.279113+00:00"
+      "checked": "2026-12-24T06:48:39.112380+00:00"
     },
     "PL:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-24T00:44:48.127910+00:00"
+      "checked": "2026-12-24T06:48:39.883748+00:00"
     },
     "PL:upcoming": {
       "rounds": [
@@ -342,7 +332,7 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-24T00:44:48.981934+00:00"
+      "checked": "2026-12-24T06:48:40.528303+00:00"
     },
     "BR:active": {
       "rounds": [
@@ -357,17 +347,17 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-24T00:44:49.298494+00:00"
+      "checked": "2026-12-24T06:48:41.133637+00:00"
     },
     "BR:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-24T00:44:49.578098+00:00"
+      "checked": "2026-12-24T06:48:41.403573+00:00"
     },
     "FR:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-24T00:44:50.434246+00:00"
+      "checked": "2026-12-24T06:48:42.171655+00:00"
     },
     "FR:upcoming": {
       "rounds": [
@@ -436,7 +426,7 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-24T00:44:51.251269+00:00"
+      "checked": "2026-12-24T06:48:42.765898+00:00"
     },
     "NL:active": {
       "rounds": [
@@ -451,12 +441,12 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-24T00:44:52.255654+00:00"
+      "checked": "2026-12-24T06:48:43.564847+00:00"
     },
     "NL:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-24T00:44:53.067176+00:00"
+      "checked": "2026-12-24T06:48:44.136784+00:00"
     },
     "PT:active": {
       "rounds": [
@@ -471,17 +461,17 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-24T00:44:54.088011+00:00"
+      "checked": "2026-12-24T06:48:45.019827+00:00"
     },
     "PT:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-24T00:44:54.888080+00:00"
+      "checked": "2026-12-24T06:48:45.592637+00:00"
     },
     "ES:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-24T00:44:55.723732+00:00"
+      "checked": "2026-12-24T06:48:46.453854+00:00"
     },
     "ES:upcoming": {
       "rounds": [
@@ -541,24 +531,25 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-24T00:44:56.568675+00:00"
+      "checked": "2026-12-24T06:48:47.076041+00:00"
     },
     "CZ:active": {
-      "rounds": [],
-      "error": null,
-      "checked": "2026-12-24T00:44:57.553106+00:00"
-    },
-    "CZ:upcoming": {
       "rounds": [
         {
           "id": "25841",
           "name": "Sváteční pauza",
           "community": "CZ",
-          "status": "upcoming",
+          "status": "active",
           "start": "pro 24, 07:00",
           "end": "pro 26, 15:40",
-          "url": "https://www.divokekmeny.cz/page/speed/rounds/future"
-        },
+          "url": "https://www.divokekmeny.cz/page/speed/rounds/p"
+        }
+      ],
+      "error": null,
+      "checked": "2026-12-24T06:48:47.924853+00:00"
+    },
+    "CZ:upcoming": {
+      "rounds": [
         {
           "id": "25842",
           "name": "26-1169 Bleskový den (24)",
@@ -570,7 +561,7 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-24T00:44:58.350887+00:00"
+      "checked": "2026-12-24T06:48:48.488745+00:00"
     },
     "INT:active": {
       "rounds": [
@@ -585,7 +576,7 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-24T00:44:59.812572+00:00"
+      "checked": "2026-12-24T06:48:49.637668+00:00"
     },
     "INT:upcoming": {
       "rounds": [
@@ -681,7 +672,7 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-24T00:45:01.160159+00:00"
+      "checked": "2026-12-24T06:48:50.624580+00:00"
     }
   }
 }

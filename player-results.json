@@ -124233,6 +124233,194 @@
         }
       ],
       "completionVerified": false
+    },
+    {
+      "community": "US",
+      "round": "741",
+      "name": "USS Double trouble",
+      "year": null,
+      "source": "https://www.tribalwars.us/page/speed/round/741/ranking/player",
+      "players": [
+        {
+          "rank": 1,
+          "player": "SERAFIN.",
+          "tribe": "LEGEND",
+          "gamePoints": 115495,
+          "villages": 32
+        },
+        {
+          "rank": 2,
+          "player": "NoTry?",
+          "tribe": "LEGEND",
+          "gamePoints": 26909,
+          "villages": 6
+        },
+        {
+          "rank": 3,
+          "player": "Cashmire11",
+          "tribe": "Death",
+          "gamePoints": 23150,
+          "villages": 5
+        },
+        {
+          "rank": 4,
+          "player": "mike bruce",
+          "tribe": "Death",
+          "gamePoints": 19266,
+          "villages": 6
+        },
+        {
+          "rank": 5,
+          "player": "quenerin",
+          "tribe": "",
+          "gamePoints": 7978,
+          "villages": 2
+        },
+        {
+          "rank": 6,
+          "player": "hide1971",
+          "tribe": "",
+          "gamePoints": 7466,
+          "villages": 2
+        },
+        {
+          "rank": 7,
+          "player": "kenin",
+          "tribe": "",
+          "gamePoints": 4907,
+          "villages": 2
+        },
+        {
+          "rank": 8,
+          "player": "Wolfvanes",
+          "tribe": "",
+          "gamePoints": 4844,
+          "villages": 2
+        },
+        {
+          "rank": 9,
+          "player": "-Zero Cool",
+          "tribe": "",
+          "gamePoints": 4266,
+          "villages": 2
+        },
+        {
+          "rank": 10,
+          "player": "ArnoldWarzenlecker",
+          "tribe": "xDD",
+          "gamePoints": 4266,
+          "villages": 2
+        },
+        {
+          "rank": 11,
+          "player": "panbabka",
+          "tribe": "",
+          "gamePoints": 4266,
+          "villages": 2
+        },
+        {
+          "rank": 12,
+          "player": "Ernie",
+          "tribe": "",
+          "gamePoints": 4266,
+          "villages": 2
+        },
+        {
+          "rank": 13,
+          "player": "John Hakosuka",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 14,
+          "player": "isaacshorten1",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        }
+      ],
+      "completionVerified": false
+    },
+    {
+      "community": "US",
+      "round": "742",
+      "name": "USS Smart Farm",
+      "year": null,
+      "source": "https://www.tribalwars.us/page/speed/round/742/ranking/player",
+      "players": [
+        {
+          "rank": 1,
+          "player": "SugarDAM",
+          "tribe": "",
+          "gamePoints": 44444,
+          "villages": 7
+        },
+        {
+          "rank": 2,
+          "player": "Torvah",
+          "tribe": "",
+          "gamePoints": 799,
+          "villages": 1
+        },
+        {
+          "rank": 3,
+          "player": "Why?",
+          "tribe": "",
+          "gamePoints": 380,
+          "villages": 1
+        },
+        {
+          "rank": 4,
+          "player": "Mandalore the Returned",
+          "tribe": "",
+          "gamePoints": 249,
+          "villages": 1
+        },
+        {
+          "rank": 5,
+          "player": "SERAFIN.",
+          "tribe": "",
+          "gamePoints": 119,
+          "villages": 1
+        },
+        {
+          "rank": 6,
+          "player": "serak1622",
+          "tribe": "",
+          "gamePoints": 97,
+          "villages": 1
+        },
+        {
+          "rank": 7,
+          "player": "-Zero Cool",
+          "tribe": "",
+          "gamePoints": 78,
+          "villages": 1
+        },
+        {
+          "rank": 8,
+          "player": "PatTheCat88",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 9,
+          "player": "Happy14",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        },
+        {
+          "rank": 10,
+          "player": "Wolfvanes",
+          "tribe": "",
+          "gamePoints": 0,
+          "villages": 0
+        }
+      ],
+      "completionVerified": false
     }
   ]
 }

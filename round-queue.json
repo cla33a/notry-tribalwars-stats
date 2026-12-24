@@ -4862,5 +4862,13 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9182/ranking/player",
     "players": []
+  },
+  "US:752": {
+    "community": "US",
+    "round": "752",
+    "name": "USS Full Build",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/752/ranking/player",
+    "players": []
   }
 }
