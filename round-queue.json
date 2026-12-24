@@ -4870,5 +4870,37 @@
     "year": null,
     "source": "https://www.tribalwars.us/page/speed/round/752/ranking/player",
     "players": []
+  },
+  "UK:13551": {
+    "community": "UK",
+    "round": "13551",
+    "name": "3hr OD N7",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13551/ranking/player",
+    "players": []
+  },
+  "UK:13564": {
+    "community": "UK",
+    "round": "13564",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13564/ranking/player",
+    "players": []
+  },
+  "PL:20574": {
+    "community": "PL",
+    "round": "20574",
+    "name": "Szybkie nocne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20574/ranking/player",
+    "players": []
+  },
+  "INT:9195": {
+    "community": "INT",
+    "round": "9195",
+    "name": "ENS - Classic (3hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9195/ranking/player",
+    "players": []
   }
 }
