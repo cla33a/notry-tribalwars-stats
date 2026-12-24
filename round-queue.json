@@ -4838,5 +4838,29 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9169/ranking/player",
     "players": []
+  },
+  "US:751": {
+    "community": "US",
+    "round": "751",
+    "name": "USS Instabuild",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/751/ranking/player",
+    "players": []
+  },
+  "UK:13538": {
+    "community": "UK",
+    "round": "13538",
+    "name": "1 day N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13538/ranking/player",
+    "players": []
+  },
+  "INT:9182": {
+    "community": "INT",
+    "round": "9182",
+    "name": "ENS Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9182/ranking/player",
+    "players": []
   }
 }
