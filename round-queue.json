@@ -4902,5 +4902,53 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9195/ranking/player",
     "players": []
+  },
+  "US:753": {
+    "community": "US",
+    "round": "753",
+    "name": "USS No Pain No Gain",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/753/ranking/player",
+    "players": []
+  },
+  "UK:13577": {
+    "community": "UK",
+    "round": "13577",
+    "name": "8hr N3",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13577/ranking/player",
+    "players": []
+  },
+  "PL:20579": {
+    "community": "PL",
+    "round": "20579",
+    "name": "Szybkie dzienne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20579/ranking/player",
+    "players": []
+  },
+  "PL:20584": {
+    "community": "PL",
+    "round": "20584",
+    "name": "Szybkie niezwykła",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20584/ranking/player",
+    "players": []
+  },
+  "INT:9208": {
+    "community": "INT",
+    "round": "9208",
+    "name": "ENS - Quick Battle (2hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9208/ranking/player",
+    "players": []
+  },
+  "INT:9221": {
+    "community": "INT",
+    "round": "9221",
+    "name": "ENS - L7 No Haul (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9221/ranking/player",
+    "players": []
   }
 }
