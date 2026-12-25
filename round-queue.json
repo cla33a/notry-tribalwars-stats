@@ -5038,5 +5038,37 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9273/ranking/player",
     "players": []
+  },
+  "US:756": {
+    "community": "US",
+    "round": "756",
+    "name": "USS Simple level 3",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/756/ranking/player",
+    "players": []
+  },
+  "UK:13628": {
+    "community": "UK",
+    "round": "13628",
+    "name": "8hr N1",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13628/ranking/player",
+    "players": []
+  },
+  "PL:20489": {
+    "community": "PL",
+    "round": "20489",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20489/ranking/player",
+    "players": []
+  },
+  "INT:9286": {
+    "community": "INT",
+    "round": "9286",
+    "name": "ENS - Solo Bash (2 Village)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9286/ranking/player",
+    "players": []
   }
 }
