@@ -4950,5 +4950,21 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9221/ranking/player",
     "players": []
+  },
+  "US:754": {
+    "community": "US",
+    "round": "754",
+    "name": "USS Smart Farm",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/754/ranking/player",
+    "players": []
+  },
+  "UK:13590": {
+    "community": "UK",
+    "round": "13590",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13590/ranking/player",
+    "players": []
   }
 }
