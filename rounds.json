@@ -1,42 +1,23 @@
 {
-  "updated": "2026-12-25T00:21:32.197301+00:00",
+  "updated": "2026-12-25T06:33:30.852948+00:00",
   "sources": {
     "RO:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-25T00:21:15.397274+00:00"
+      "checked": "2026-12-25T06:33:13.667991+00:00"
     },
     "RO:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-25T00:21:16.052644+00:00"
+      "checked": "2026-12-25T06:33:14.391818+00:00"
     },
     "US:active": {
-      "rounds": [
-        {
-          "id": "744",
-          "name": "USS Tournament Settings",
-          "community": "US",
-          "status": "active",
-          "start": "Dec 24, 16:00",
-          "end": "Dec 24, 20:00",
-          "url": "https://www.tribalwars.us/page/speed/rounds/p"
-        }
-      ],
+      "rounds": [],
       "error": null,
-      "checked": "2026-12-25T00:21:16.531637+00:00"
+      "checked": "2026-12-25T06:33:14.769795+00:00"
     },
     "US:upcoming": {
       "rounds": [
-        {
-          "id": "745",
-          "name": "USS Fast Bash",
-          "community": "US",
-          "status": "upcoming",
-          "start": "Dec 24, 21:00",
-          "end": "Dec 25, 00:00",
-          "url": "https://www.tribalwars.us/page/speed/rounds/future"
-        },
         {
           "id": "746",
           "name": "USS Full Rescources",
@@ -117,10 +98,19 @@
           "start": "Dec 28, 12:00",
           "end": "Dec 28, 16:00",
           "url": "https://www.tribalwars.us/page/speed/rounds/future"
+        },
+        {
+          "id": "755",
+          "name": "USS Double trouble",
+          "community": "US",
+          "status": "upcoming",
+          "start": "Dec 28, 17:00",
+          "end": "Dec 28, 21:00",
+          "url": "https://www.tribalwars.us/page/speed/rounds/future"
         }
       ],
       "error": null,
-      "checked": "2026-12-25T00:21:16.850715+00:00"
+      "checked": "2026-12-25T06:33:15.029731+00:00"
     },
     "UK:active": {
       "rounds": [
@@ -135,7 +125,7 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-25T00:21:17.766685+00:00"
+      "checked": "2026-12-25T06:33:15.913421+00:00"
     },
     "UK:upcoming": {
       "rounds": [
@@ -231,22 +221,22 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-25T00:21:18.452757+00:00"
+      "checked": "2026-12-25T06:33:16.635712+00:00"
     },
     "DE:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-25T00:21:19.273024+00:00"
+      "checked": "2026-12-25T06:33:17.670558+00:00"
     },
     "DE:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-25T00:21:19.904200+00:00"
+      "checked": "2026-12-25T06:33:18.228663+00:00"
     },
     "PL:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-25T00:21:20.854961+00:00"
+      "checked": "2026-12-25T06:33:19.146090+00:00"
     },
     "PL:upcoming": {
       "rounds": [
@@ -342,7 +332,7 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-25T00:21:21.516007+00:00"
+      "checked": "2026-12-25T06:33:19.865847+00:00"
     },
     "BR:active": {
       "rounds": [
@@ -357,17 +347,17 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-25T00:21:22.093481+00:00"
+      "checked": "2026-12-25T06:33:20.249454+00:00"
     },
     "BR:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-25T00:21:22.372925+00:00"
+      "checked": "2026-12-25T06:33:20.433715+00:00"
     },
     "FR:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-25T00:21:23.161703+00:00"
+      "checked": "2026-12-25T06:33:21.330665+00:00"
     },
     "FR:upcoming": {
       "rounds": [
@@ -427,7 +417,7 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-25T00:21:23.806909+00:00"
+      "checked": "2026-12-25T06:33:22.117946+00:00"
     },
     "NL:active": {
       "rounds": [
@@ -442,12 +432,12 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-25T00:21:24.636444+00:00"
+      "checked": "2026-12-25T06:33:22.884335+00:00"
     },
     "NL:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-25T00:21:25.275972+00:00"
+      "checked": "2026-12-25T06:33:23.480704+00:00"
     },
     "PT:active": {
       "rounds": [
@@ -462,17 +452,17 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-25T00:21:26.240931+00:00"
+      "checked": "2026-12-25T06:33:24.489406+00:00"
     },
     "PT:upcoming": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-25T00:21:26.860518+00:00"
+      "checked": "2026-12-25T06:33:25.081581+00:00"
     },
     "ES:active": {
       "rounds": [],
       "error": null,
-      "checked": "2026-12-25T00:21:27.669218+00:00"
+      "checked": "2026-12-25T06:33:25.999084+00:00"
     },
     "ES:upcoming": {
       "rounds": [
@@ -532,7 +522,7 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-25T00:21:28.322312+00:00"
+      "checked": "2026-12-25T06:33:26.706789+00:00"
     },
     "CZ:active": {
       "rounds": [
@@ -547,7 +537,7 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-25T00:21:29.280905+00:00"
+      "checked": "2026-12-25T06:33:27.695507+00:00"
     },
     "CZ:upcoming": {
       "rounds": [
@@ -562,33 +552,25 @@
         }
       ],
       "error": null,
-      "checked": "2026-12-25T00:21:29.947874+00:00"
+      "checked": "2026-12-25T06:33:28.396247+00:00"
     },
     "INT:active": {
-      "rounds": [],
-      "error": null,
-      "checked": "2026-12-25T00:21:31.139074+00:00"
-    },
-    "INT:upcoming": {
       "rounds": [
-        {
-          "id": "9104",
-          "name": "ENS Noble Madness",
-          "community": "INT",
-          "status": "upcoming",
-          "start": "Dec 25, 01:00",
-          "end": "Dec 25, 05:00",
-          "url": "https://www.tribalwars.net/page/speed/rounds/future"
-        },
         {
           "id": "9117",
           "name": "ENS Bash",
           "community": "INT",
-          "status": "upcoming",
+          "status": "active",
           "start": "Dec 25, 06:00",
           "end": "Dec 25, 10:00",
-          "url": "https://www.tribalwars.net/page/speed/rounds/future"
-        },
+          "url": "https://www.tribalwars.net/page/speed/rounds/p"
+        }
+      ],
+      "error": null,
+      "checked": "2026-12-25T06:33:29.707152+00:00"
+    },
+    "INT:upcoming": {
+      "rounds": [
         {
           "id": "9130",
           "name": "ENS - Quick Battle (2hr)",
@@ -660,10 +642,28 @@
           "start": "Dec 26, 19:00",
           "end": "Dec 26, 22:00",
           "url": "https://www.tribalwars.net/page/speed/rounds/future"
+        },
+        {
+          "id": "9234",
+          "name": "ENS - Chaos (2hrs)",
+          "community": "INT",
+          "status": "upcoming",
+          "start": "Dec 26, 23:00",
+          "end": "Dec 27, 01:00",
+          "url": "https://www.tribalwars.net/page/speed/rounds/future"
+        },
+        {
+          "id": "9247",
+          "name": "ENS Barbler",
+          "community": "INT",
+          "status": "upcoming",
+          "start": "Dec 27, 02:00",
+          "end": "Dec 27, 05:00",
+          "url": "https://www.tribalwars.net/page/speed/rounds/future"
         }
       ],
       "error": null,
-      "checked": "2026-12-25T00:21:32.197276+00:00"
+      "checked": "2026-12-25T06:33:30.852928+00:00"
     }
   }
 }
