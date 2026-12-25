@@ -4990,5 +4990,53 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9247/ranking/player",
     "players": []
+  },
+  "UK:13603": {
+    "community": "UK",
+    "round": "13603",
+    "name": "4hr N1",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13603/ranking/player",
+    "players": []
+  },
+  "UK:13616": {
+    "community": "UK",
+    "round": "13616",
+    "name": "4hr N3",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13616/ranking/player",
+    "players": []
+  },
+  "PL:20479": {
+    "community": "PL",
+    "round": "20479",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20479/ranking/player",
+    "players": []
+  },
+  "PL:20484": {
+    "community": "PL",
+    "round": "20484",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20484/ranking/player",
+    "players": []
+  },
+  "INT:9260": {
+    "community": "INT",
+    "round": "9260",
+    "name": "ENS Cluster",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9260/ranking/player",
+    "players": []
+  },
+  "INT:9273": {
+    "community": "INT",
+    "round": "9273",
+    "name": "ENS - L8 24hr Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9273/ranking/player",
+    "players": []
   }
 }
