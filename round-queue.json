@@ -5118,5 +5118,45 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9312/ranking/player",
     "players": []
+  },
+  "UK:13664": {
+    "community": "UK",
+    "round": "13664",
+    "name": "4hr N1 No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13664/ranking/player",
+    "players": []
+  },
+  "PL:20499": {
+    "community": "PL",
+    "round": "20499",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20499/ranking/player",
+    "players": []
+  },
+  "PL:20504": {
+    "community": "PL",
+    "round": "20504",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20504/ranking/player",
+    "players": []
+  },
+  "INT:9325": {
+    "community": "INT",
+    "round": "9325",
+    "name": "ENS - Quick Battle (2hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9325/ranking/player",
+    "players": []
+  },
+  "INT:9338": {
+    "community": "INT",
+    "round": "9338",
+    "name": "ENS Bash",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9338/ranking/player",
+    "players": []
   }
 }
