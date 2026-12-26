@@ -5094,5 +5094,29 @@
     "year": null,
     "source": "https://www.tribalwars.co.uk/page/speed/round/13640/ranking/player",
     "players": []
+  },
+  "UK:13652": {
+    "community": "UK",
+    "round": "13652",
+    "name": "4hr N3",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13652/ranking/player",
+    "players": []
+  },
+  "PL:20494": {
+    "community": "PL",
+    "round": "20494",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20494/ranking/player",
+    "players": []
+  },
+  "INT:9312": {
+    "community": "INT",
+    "round": "9312",
+    "name": "ENS - 5hr L8 Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9312/ranking/player",
+    "players": []
   }
 }
