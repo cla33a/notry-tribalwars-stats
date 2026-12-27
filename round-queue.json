@@ -5182,5 +5182,29 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9351/ranking/player",
     "players": []
+  },
+  "US:759": {
+    "community": "US",
+    "round": "759",
+    "name": "USS Fast Bash",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/759/ranking/player",
+    "players": []
+  },
+  "PL:20514": {
+    "community": "PL",
+    "round": "20514",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20514/ranking/player",
+    "players": []
+  },
+  "INT:9364": {
+    "community": "INT",
+    "round": "9364",
+    "name": "ENS - Big Tribe Battle (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9364/ranking/player",
+    "players": []
   }
 }
