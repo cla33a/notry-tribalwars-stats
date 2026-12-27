@@ -5222,5 +5222,45 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9377/ranking/player",
     "players": []
+  },
+  "PL:20519": {
+    "community": "PL",
+    "round": "20519",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20519/ranking/player",
+    "players": []
+  },
+  "CZ:25847": {
+    "community": "CZ",
+    "round": "25847",
+    "name": "26-1170 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25847/ranking/player",
+    "players": []
+  },
+  "CZ:25848": {
+    "community": "CZ",
+    "round": "25848",
+    "name": "26-1171 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25848/ranking/player",
+    "players": []
+  },
+  "INT:9390": {
+    "community": "INT",
+    "round": "9390",
+    "name": "ENS - Classic (3hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9390/ranking/player",
+    "players": []
+  },
+  "INT:9403": {
+    "community": "INT",
+    "round": "9403",
+    "name": "ENS Barbler",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9403/ranking/player",
+    "players": []
   }
 }
