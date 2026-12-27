@@ -5262,5 +5262,53 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9403/ranking/player",
     "players": []
+  },
+  "US:761": {
+    "community": "US",
+    "round": "761",
+    "name": "USS Blood and Bone",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/761/ranking/player",
+    "players": []
+  },
+  "UK:13676": {
+    "community": "UK",
+    "round": "13676",
+    "name": "8hr N1",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13676/ranking/player",
+    "players": []
+  },
+  "CZ:25849": {
+    "community": "CZ",
+    "round": "25849",
+    "name": "26-1172 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25849/ranking/player",
+    "players": []
+  },
+  "CZ:25850": {
+    "community": "CZ",
+    "round": "25850",
+    "name": "26-1173 Seznamovací (6)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25850/ranking/player",
+    "players": []
+  },
+  "CZ:25851": {
+    "community": "CZ",
+    "round": "25851",
+    "name": "26-1174 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25851/ranking/player",
+    "players": []
+  },
+  "CZ:25852": {
+    "community": "CZ",
+    "round": "25852",
+    "name": "26-1175 MiniBlesk (2)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25852/ranking/player",
+    "players": []
   }
 }
