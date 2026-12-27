@@ -5310,5 +5310,29 @@
     "year": null,
     "source": "https://www.divokekmeny.cz/page/speed/round/25852/ranking/player",
     "players": []
+  },
+  "US:762": {
+    "community": "US",
+    "round": "762",
+    "name": "USS Simple Round",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/762/ranking/player",
+    "players": []
+  },
+  "UK:13688": {
+    "community": "UK",
+    "round": "13688",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13688/ranking/player",
+    "players": []
+  },
+  "PL:20524": {
+    "community": "PL",
+    "round": "20524",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20524/ranking/player",
+    "players": []
   }
 }
