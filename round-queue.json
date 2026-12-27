@@ -5206,5 +5206,21 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9364/ranking/player",
     "players": []
+  },
+  "US:760": {
+    "community": "US",
+    "round": "760",
+    "name": "USS Madness",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/760/ranking/player",
+    "players": []
+  },
+  "INT:9377": {
+    "community": "INT",
+    "round": "9377",
+    "name": "ENS - Chaos (2hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9377/ranking/player",
+    "players": []
   }
 }
