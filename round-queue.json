@@ -5358,5 +5358,21 @@
     "year": null,
     "source": "https://www.tribalwars.nl/page/speed/round/8093/ranking/player",
     "players": []
+  },
+  "UK:13712": {
+    "community": "UK",
+    "round": "13712",
+    "name": "4hr N3",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13712/ranking/player",
+    "players": []
+  },
+  "PL:20529": {
+    "community": "PL",
+    "round": "20529",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20529/ranking/player",
+    "players": []
   }
 }
