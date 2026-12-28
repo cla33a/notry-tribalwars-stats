@@ -5334,5 +5334,29 @@
     "year": null,
     "source": "https://www.plemiona.pl/page/speed/round/20524/ranking/player",
     "players": []
+  },
+  "US:763": {
+    "community": "US",
+    "round": "763",
+    "name": "USS Instabuild",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/763/ranking/player",
+    "players": []
+  },
+  "UK:13700": {
+    "community": "UK",
+    "round": "13700",
+    "name": "4hr N1 No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13700/ranking/player",
+    "players": []
+  },
+  "NL:8093": {
+    "community": "NL",
+    "round": "8093",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8093/ranking/player",
+    "players": []
   }
 }
