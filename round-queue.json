@@ -5374,5 +5374,101 @@
     "year": null,
     "source": "https://www.plemiona.pl/page/speed/round/20529/ranking/player",
     "players": []
+  },
+  "US:764": {
+    "community": "US",
+    "round": "764",
+    "name": "USS No Pain No Gain",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/764/ranking/player",
+    "players": []
+  },
+  "UK:13720": {
+    "community": "UK",
+    "round": "13720",
+    "name": "5hr N7",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13720/ranking/player",
+    "players": []
+  },
+  "UK:13728": {
+    "community": "UK",
+    "round": "13728",
+    "name": "12hr N0 No Haul",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/13728/ranking/player",
+    "players": []
+  },
+  "PL:20534": {
+    "community": "PL",
+    "round": "20534",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20534/ranking/player",
+    "players": []
+  },
+  "PL:20540": {
+    "community": "PL",
+    "round": "20540",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20540/ranking/player",
+    "players": []
+  },
+  "CZ:25853": {
+    "community": "CZ",
+    "round": "25853",
+    "name": "26-1176 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25853/ranking/player",
+    "players": []
+  },
+  "CZ:25854": {
+    "community": "CZ",
+    "round": "25854",
+    "name": "26-1177 RetroBlesk (5)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25854/ranking/player",
+    "players": []
+  },
+  "CZ:25855": {
+    "community": "CZ",
+    "round": "25855",
+    "name": "26-1178 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25855/ranking/player",
+    "players": []
+  },
+  "CZ:25856": {
+    "community": "CZ",
+    "round": "25856",
+    "name": "26-1179 Noční Blesk (3)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25856/ranking/player",
+    "players": []
+  },
+  "INT:9416": {
+    "community": "INT",
+    "round": "9416",
+    "name": "ENS - L7 No Haul (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9416/ranking/player",
+    "players": []
+  },
+  "INT:9429": {
+    "community": "INT",
+    "round": "9429",
+    "name": "ENS - Big Tribe Battle (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9429/ranking/player",
+    "players": []
+  },
+  "INT:9442": {
+    "community": "INT",
+    "round": "9442",
+    "name": "ENS Cata",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9442/ranking/player",
+    "players": []
   }
 }
