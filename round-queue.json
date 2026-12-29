@@ -5502,5 +5502,37 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9455/ranking/player",
     "players": []
+  },
+  "UK:11537": {
+    "community": "UK",
+    "round": "11537",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/11537/ranking/player",
+    "players": []
+  },
+  "PL:20545": {
+    "community": "PL",
+    "round": "20545",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20545/ranking/player",
+    "players": []
+  },
+  "INT:9468": {
+    "community": "INT",
+    "round": "9468",
+    "name": "ENS - L8 24hr Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9468/ranking/player",
+    "players": []
+  },
+  "INT:9481": {
+    "community": "INT",
+    "round": "9481",
+    "name": "ENS Multi Village (2 Villages)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9481/ranking/player",
+    "players": []
   }
 }
