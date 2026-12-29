@@ -5534,5 +5534,173 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9481/ranking/player",
     "players": []
+  },
+  "US:767": {
+    "community": "US",
+    "round": "767",
+    "name": "USS BIG",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/767/ranking/player",
+    "players": []
+  },
+  "UK:11550": {
+    "community": "UK",
+    "round": "11550",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/11550/ranking/player",
+    "players": []
+  },
+  "DE:3416": {
+    "community": "DE",
+    "round": "3416",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3416/ranking/player",
+    "players": []
+  },
+  "DE:3417": {
+    "community": "DE",
+    "round": "3417",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3417/ranking/player",
+    "players": []
+  },
+  "DE:3418": {
+    "community": "DE",
+    "round": "3418",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3418/ranking/player",
+    "players": []
+  },
+  "DE:3419": {
+    "community": "DE",
+    "round": "3419",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3419/ranking/player",
+    "players": []
+  },
+  "DE:3420": {
+    "community": "DE",
+    "round": "3420",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3420/ranking/player",
+    "players": []
+  },
+  "DE:3421": {
+    "community": "DE",
+    "round": "3421",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3421/ranking/player",
+    "players": []
+  },
+  "DE:3422": {
+    "community": "DE",
+    "round": "3422",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3422/ranking/player",
+    "players": []
+  },
+  "DE:3423": {
+    "community": "DE",
+    "round": "3423",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3423/ranking/player",
+    "players": []
+  },
+  "DE:3424": {
+    "community": "DE",
+    "round": "3424",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3424/ranking/player",
+    "players": []
+  },
+  "DE:3425": {
+    "community": "DE",
+    "round": "3425",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3425/ranking/player",
+    "players": []
+  },
+  "PL:20550": {
+    "community": "PL",
+    "round": "20550",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20550/ranking/player",
+    "players": []
+  },
+  "PL:20555": {
+    "community": "PL",
+    "round": "20555",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20555/ranking/player",
+    "players": []
+  },
+  "NL:8094": {
+    "community": "NL",
+    "round": "8094",
+    "name": "NLS (Bash)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8094/ranking/player",
+    "players": []
+  },
+  "NL:8095": {
+    "community": "NL",
+    "round": "8095",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8095/ranking/player",
+    "players": []
+  },
+  "NL:8096": {
+    "community": "NL",
+    "round": "8096",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8096/ranking/player",
+    "players": []
+  },
+  "CZ:25857": {
+    "community": "CZ",
+    "round": "25857",
+    "name": "26-1180 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25857/ranking/player",
+    "players": []
+  },
+  "CZ:25858": {
+    "community": "CZ",
+    "round": "25858",
+    "name": "26-1181 Blesk (5)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25858/ranking/player",
+    "players": []
+  },
+  "CZ:25859": {
+    "community": "CZ",
+    "round": "25859",
+    "name": "26-1182 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25859/ranking/player",
+    "players": []
+  },
+  "INT:9494": {
+    "community": "INT",
+    "round": "9494",
+    "name": "ENS Ultra",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9494/ranking/player",
+    "players": []
   }
 }
