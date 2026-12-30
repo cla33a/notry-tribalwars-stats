@@ -5822,5 +5822,85 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9572/ranking/player",
     "players": []
+  },
+  "US:770": {
+    "community": "US",
+    "round": "770",
+    "name": "USS Double trouble",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/770/ranking/player",
+    "players": []
+  },
+  "UK:11615": {
+    "community": "UK",
+    "round": "11615",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/11615/ranking/player",
+    "players": []
+  },
+  "DE:3427": {
+    "community": "DE",
+    "round": "3427",
+    "name": "Speed | Katta-Runde",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3427/ranking/player",
+    "players": []
+  },
+  "PL:20570": {
+    "community": "PL",
+    "round": "20570",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20570/ranking/player",
+    "players": []
+  },
+  "CZ:25860": {
+    "community": "CZ",
+    "round": "25860",
+    "name": "26-1183 MiniBlesk (2:40)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25860/ranking/player",
+    "players": []
+  },
+  "CZ:25861": {
+    "community": "CZ",
+    "round": "25861",
+    "name": "24-1184 Blesk (4)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25861/ranking/player",
+    "players": []
+  },
+  "CZ:25862": {
+    "community": "CZ",
+    "round": "25862",
+    "name": "24-1185 Blesk (3)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25862/ranking/player",
+    "players": []
+  },
+  "CZ:25863": {
+    "community": "CZ",
+    "round": "25863",
+    "name": "Sváteční pauza",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25863/ranking/player",
+    "players": []
+  },
+  "CZ:25864": {
+    "community": "CZ",
+    "round": "25864",
+    "name": "27-1 Blesk (5)",
+    "year": null,
+    "source": "https://www.divokekmeny.cz/page/speed/round/25864/ranking/player",
+    "players": []
+  },
+  "INT:9585": {
+    "community": "INT",
+    "round": "9585",
+    "name": "ENS - Barbler (4hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9585/ranking/player",
+    "players": []
   }
 }
