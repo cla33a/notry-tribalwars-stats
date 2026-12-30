@@ -5766,5 +5766,61 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9546/ranking/player",
     "players": []
+  },
+  "UK:11589": {
+    "community": "UK",
+    "round": "11589",
+    "name": "4hr N1",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/11589/ranking/player",
+    "players": []
+  },
+  "UK:11602": {
+    "community": "UK",
+    "round": "11602",
+    "name": "8hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/11602/ranking/player",
+    "players": []
+  },
+  "DE:3426": {
+    "community": "DE",
+    "round": "3426",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3426/ranking/player",
+    "players": []
+  },
+  "PL:20560": {
+    "community": "PL",
+    "round": "20560",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20560/ranking/player",
+    "players": []
+  },
+  "PL:20565": {
+    "community": "PL",
+    "round": "20565",
+    "name": "Szybkie niezwykła",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20565/ranking/player",
+    "players": []
+  },
+  "INT:9559": {
+    "community": "INT",
+    "round": "9559",
+    "name": "ENS - Chaos (2hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9559/ranking/player",
+    "players": []
+  },
+  "INT:9572": {
+    "community": "INT",
+    "round": "9572",
+    "name": "ENS - 5hr L8 Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9572/ranking/player",
+    "players": []
   }
 }
