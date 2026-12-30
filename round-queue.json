@@ -5702,5 +5702,45 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9494/ranking/player",
     "players": []
+  },
+  "US:768": {
+    "community": "US",
+    "round": "768",
+    "name": "USS Elimination",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/768/ranking/player",
+    "players": []
+  },
+  "UK:11563": {
+    "community": "UK",
+    "round": "11563",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/11563/ranking/player",
+    "players": []
+  },
+  "UK:11576": {
+    "community": "UK",
+    "round": "11576",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/11576/ranking/player",
+    "players": []
+  },
+  "INT:9507": {
+    "community": "INT",
+    "round": "9507",
+    "name": "ENS Goin' Solo",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9507/ranking/player",
+    "players": []
+  },
+  "INT:9520": {
+    "community": "INT",
+    "round": "9520",
+    "name": "ENS - Big Tribe Battle (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9520/ranking/player",
+    "players": []
   }
 }
