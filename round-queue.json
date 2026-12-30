@@ -5742,5 +5742,29 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9520/ranking/player",
     "players": []
+  },
+  "US:769": {
+    "community": "US",
+    "round": "769",
+    "name": "USS Classic 400sp",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/769/ranking/player",
+    "players": []
+  },
+  "INT:9533": {
+    "community": "INT",
+    "round": "9533",
+    "name": "ENS - Quick Battle (2hr)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9533/ranking/player",
+    "players": []
+  },
+  "INT:9546": {
+    "community": "INT",
+    "round": "9546",
+    "name": "ENS Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9546/ranking/player",
+    "players": []
   }
 }
