@@ -5982,5 +5982,29 @@
     "year": null,
     "source": "https://www.plemiona.pl/page/speed/round/20580/ranking/player",
     "players": []
+  },
+  "US:774": {
+    "community": "US",
+    "round": "774",
+    "name": "USS Smart Farm",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/774/ranking/player",
+    "players": []
+  },
+  "UK:11654": {
+    "community": "UK",
+    "round": "11654",
+    "name": "6hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/11654/ranking/player",
+    "players": []
+  },
+  "PL:20585": {
+    "community": "PL",
+    "round": "20585",
+    "name": "Szybkie niezwykła",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20585/ranking/player",
+    "players": []
   }
 }
