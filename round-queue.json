@@ -5902,5 +5902,29 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9585/ranking/player",
     "players": []
+  },
+  "US:771": {
+    "community": "US",
+    "round": "771",
+    "name": "USS Taste of Speed",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/771/ranking/player",
+    "players": []
+  },
+  "UK:11628": {
+    "community": "UK",
+    "round": "11628",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/11628/ranking/player",
+    "players": []
+  },
+  "INT:9598": {
+    "community": "INT",
+    "round": "9598",
+    "name": "ENS - Big Tribe Battle (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9598/ranking/player",
+    "players": []
   }
 }
