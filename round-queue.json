@@ -5926,5 +5926,37 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9598/ranking/player",
     "players": []
+  },
+  "US:772": {
+    "community": "US",
+    "round": "772",
+    "name": "USS Full Build",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/772/ranking/player",
+    "players": []
+  },
+  "UK:11641": {
+    "community": "UK",
+    "round": "11641",
+    "name": "4hr N7",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/11641/ranking/player",
+    "players": []
+  },
+  "DE:3428": {
+    "community": "DE",
+    "round": "3428",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3428/ranking/player",
+    "players": []
+  },
+  "PL:20575": {
+    "community": "PL",
+    "round": "20575",
+    "name": "Szybkie nocne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20575/ranking/player",
+    "players": []
   }
 }
