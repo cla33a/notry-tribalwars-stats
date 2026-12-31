@@ -5958,5 +5958,29 @@
     "year": null,
     "source": "https://www.plemiona.pl/page/speed/round/20575/ranking/player",
     "players": []
+  },
+  "US:773": {
+    "community": "US",
+    "round": "773",
+    "name": "USS Blood and Bone",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/773/ranking/player",
+    "players": []
+  },
+  "DE:3429": {
+    "community": "DE",
+    "round": "3429",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3429/ranking/player",
+    "players": []
+  },
+  "PL:20580": {
+    "community": "PL",
+    "round": "20580",
+    "name": "Szybkie dzienne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20580/ranking/player",
+    "players": []
   }
 }
