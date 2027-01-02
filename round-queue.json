@@ -6310,5 +6310,53 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9702/ranking/player",
     "players": []
+  },
+  "UK:12746": {
+    "community": "UK",
+    "round": "12746",
+    "name": "4hr N2",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12746/ranking/player",
+    "players": []
+  },
+  "DE:3432": {
+    "community": "DE",
+    "round": "3432",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3432/ranking/player",
+    "players": []
+  },
+  "PL:20500": {
+    "community": "PL",
+    "round": "20500",
+    "name": "Szybkie ekstremalne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20500/ranking/player",
+    "players": []
+  },
+  "FR:23189": {
+    "community": "FR",
+    "round": "23189",
+    "name": "002_BASH_4_PROD_X2_1H",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23189/ranking/player",
+    "players": []
+  },
+  "FR:23173": {
+    "community": "FR",
+    "round": "23173",
+    "name": "103 Duck template :10vs10",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23173/ranking/player",
+    "players": []
+  },
+  "INT:9715": {
+    "community": "INT",
+    "round": "9715",
+    "name": "ENS Bash",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9715/ranking/player",
+    "players": []
   }
 }
