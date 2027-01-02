@@ -6278,5 +6278,37 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9676/ranking/player",
     "players": []
+  },
+  "UK:12733": {
+    "community": "UK",
+    "round": "12733",
+    "name": "4hr N0",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12733/ranking/player",
+    "players": []
+  },
+  "PL:20495": {
+    "community": "PL",
+    "round": "20495",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20495/ranking/player",
+    "players": []
+  },
+  "INT:9689": {
+    "community": "INT",
+    "round": "9689",
+    "name": "ENS Taste of Speed",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9689/ranking/player",
+    "players": []
+  },
+  "INT:9702": {
+    "community": "INT",
+    "round": "9702",
+    "name": "ENS Goin' Solo",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9702/ranking/player",
+    "players": []
   }
 }
