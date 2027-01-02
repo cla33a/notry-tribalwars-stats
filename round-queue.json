@@ -6206,5 +6206,77 @@
     "year": null,
     "source": "https://www.tribalwars.net/page/speed/round/9650/ranking/player",
     "players": []
+  },
+  "US:777": {
+    "community": "US",
+    "round": "777",
+    "name": "USS Simple level 3",
+    "year": null,
+    "source": "https://www.tribalwars.us/page/speed/round/777/ranking/player",
+    "players": []
+  },
+  "UK:12720": {
+    "community": "UK",
+    "round": "12720",
+    "name": "8hr N3",
+    "year": null,
+    "source": "https://www.tribalwars.co.uk/page/speed/round/12720/ranking/player",
+    "players": []
+  },
+  "DE:3431": {
+    "community": "DE",
+    "round": "3431",
+    "name": "Speed",
+    "year": null,
+    "source": "https://www.die-staemme.de/page/speed/round/3431/ranking/player",
+    "players": []
+  },
+  "PL:20490": {
+    "community": "PL",
+    "round": "20490",
+    "name": "Szybkie klasyczne",
+    "year": null,
+    "source": "https://www.plemiona.pl/page/speed/round/20490/ranking/player",
+    "players": []
+  },
+  "FR:23181": {
+    "community": "FR",
+    "round": "23181",
+    "name": "013 Speed Production level 2_3h",
+    "year": null,
+    "source": "https://www.guerretribale.fr/page/speed/round/23181/ranking/player",
+    "players": []
+  },
+  "NL:8097": {
+    "community": "NL",
+    "round": "8097",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8097/ranking/player",
+    "players": []
+  },
+  "NL:8098": {
+    "community": "NL",
+    "round": "8098",
+    "name": "NLS (Speed)",
+    "year": null,
+    "source": "https://www.tribalwars.nl/page/speed/round/8098/ranking/player",
+    "players": []
+  },
+  "INT:9663": {
+    "community": "INT",
+    "round": "9663",
+    "name": "ENS - L7 No Haul (3hrs)",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9663/ranking/player",
+    "players": []
+  },
+  "INT:9676": {
+    "community": "INT",
+    "round": "9676",
+    "name": "ENS - 5hr L8 Classic",
+    "year": null,
+    "source": "https://www.tribalwars.net/page/speed/round/9676/ranking/player",
+    "players": []
   }
 }
